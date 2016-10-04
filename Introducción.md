@@ -13,7 +13,6 @@ Tabla de contenido
 * [Proceso de compilación](#proceso-de-compilaci%C3%B3n)
 * [Tipos de datos](#tipos-de-datos)
 * [Entrada / salida en C](#entrada--salida-en-c)
-
 * [Operadores](#operadores)
 
 ## Estructura general de un programa en C
@@ -60,13 +59,13 @@ En el código aparece la instrucción  **return 0;*, que indica que se devuelve 
 # Proceso de compilación
 
 
-* Compilación para generar desde el código fuente (hola.c) el archivo objeto (hola.o) se compila con la opción *-c*, 
+* Compilación para generar desde el código fuente (*hola.c*) el archivo objeto (*hola.o*) se compila con la opción *-c*, 
 
 ```
 $ gcc -c hola.c
 ```
 
-* y comprobamos la lista de archivos que hay dentro de la carpeta
+* y comprobamos la lista de archivos que hay dentro de la carpeta, el archivo objeto *hola.o* debe estar en la carpeta actual si no se generaron errores.
 
 ```
 $ ls 
