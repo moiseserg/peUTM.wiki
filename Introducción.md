@@ -16,12 +16,17 @@ Tabla de contenido
 
 ## Entrada / salida en C
 
-```python
-s = "Python syntax highlighting"
-print s
+### Salida
+Muestra el mensaje **Mensaje a imprmir** en pantalla
+
+```C
+printf("Mensaje a imprimir");
 ```
 
-`int printf(char *cadena, const char *formato, ...);`
+
+Se pueden usar caracteres especiales como:
+
+
 
 ### Entrada 
 
