@@ -54,14 +54,22 @@ En el código aparece la instrucción  **return 0;*, que indica que se devuelve 
 ### Tipos enteros
 |Tipo	| Tamaño en bytes | Rango de valores |
 | ----- | ------ | ------- | 
-| char	       | 1 byte	  |-128 to 127 or 0 to 255| 
-| unsigned char| 1 byte	  |0 to 255| 
-| signed char  | 1 byte   |-128 to 127| 
-| int	       |  4 bytes | -2,147,483,648 to 2,147,483,647| 
-| unsigned int | 4 bytes  | 0 to 4,294,967,295| 
+| char	       | 1 byte	  |-128 to 127  | 
+| unsigned char| 1 byte	  |0  a 255| 
+| signed char  | 1 byte   |-128 a 127| 
+| int	       |  4 bytes | -2,147,483,648 a 2,147,483,647| 
+| unsigned int | 4 bytes  | 0 a 4,294,967,295| 
 | long long | 	8 bytes	|  |
 | long long | 	8 bytes	|  |
 
+
+
+### Tipos de punto flotante 
+|Tipo	| Tamaño en bytes | Rango de valores |
+| ----- | ------ | ------- | 
+|float	|4 bytes |	1.2E-38 a 3.4E+38	6 posiciones decimales|
+|double	|8 bytes	|2.3E-308 a 1.7E+308	15 posiciones decimales|
+|long double |	10 bytes| 	3.4E-4932 a 1.1E+4932	19 posiciones decimales |
 
 
 ## Entrada / salida en C
