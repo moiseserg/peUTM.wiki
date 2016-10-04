@@ -16,6 +16,11 @@ Tabla de contenido
 
 ## Entrada / salida en C
 
+```python
+s = "Python syntax highlighting"
+print s
+```
+
 `int printf(char *cadena, const char *formato, ...);`
 
 ### Entrada 
