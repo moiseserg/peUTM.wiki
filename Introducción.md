@@ -43,7 +43,7 @@ int main(){
   return 0;
 }
 ```
-todas las funciones regresan un dato o en caso de no hacerlo se especifica mediante la palabra reservada **void*. El tipo de dato que regresa **main** en el ejemplo es **int**. La función puede recibir parámetros que deben ser definidos en los paréntesis; y el código inicia después de las llaves que abren ({) y termina con las llaves que cierran (}).
+todas las funciones regresan un dato o en caso de no hacerlo se especifica mediante la palabra reservada **void**. El tipo de dato que regresa **main** en el ejemplo es **int**. La función puede recibir parámetros que deben ser definidos en los paréntesis; y el código inicia después de las llaves que abren ({) y termina con las llaves que cierran (}).
 
 
 
