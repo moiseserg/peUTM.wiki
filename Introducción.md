@@ -121,13 +121,33 @@ Mensaje a
 ### Entrada 
 
 La función *scanf* regresa en un entero el número de datos de entrada leídos, que puede ser menor que la cantidad de parámetros recibidos por referencia (incuso 0), en el caso de un error de asignación. 
-
 Si un error de entrada ocurre antes de cualquier conversión, la función *fscanf* retorna la constante EOF.
 
+Los datos que se deben leer son recibidos en dos partes:
+* En una cadena de caracteres, se indica con los especificadores de formato los tipos y el formato de los datos a capturar.
+* Después de cerrar la cadena, se listan en el mismo orden en que aparecen en la cadena de caracteres indicada en el punto anterior la dirección de todas las variables que deberán leerse. Por ejemplo:
 
+```C
+#include <stdio.h>
+  int main() {
+      int a;
+      printf ("a ?");
+      scanf("%i",&a);
+      printf ("El valor de a es %i\n",a);
+      return 0;
+  }
+```
 
-## Tipos de datos
+Para la instrucción *scanf*, 
+* La cadena de caracteres *"%i"*, indica que se leerá un valor entero.
+* *&a* indica la dirección de memoria donde se escribirán los datos que se leerán. *&* permite obtener la dirección de memoria de la variable.
 
+En la ejecución del programa, si se introduce el valor 5, produce como salida el mensaje *El valor de a es 5*:
+
+```
+a ? 5
+El valor de a es 5
+```
 
 
 ## Operadores
