@@ -84,6 +84,22 @@ hola  hola.c  hola.o
 $ ./hola
 hello, world
 ```
+
+
+Los pasos de compilación anteriores pueden hacerse en uno solo:
+```
+$ g++ hola.c -o hola
+```
+
+de la misma forma, se genera el archivo ejecutable **hola**
+
+```
+$ ./hola
+hello, world
+```
+
+
+
 ## Tipos de datos
 
 ### Tipos enteros
