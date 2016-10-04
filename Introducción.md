@@ -54,7 +54,7 @@ Es importante notar que:
 Se pueden usar caracteres especiales como:
 
 | Secuencia | Hex | Significado|
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| ----- |
 | <tt>\b</tt> | 08 | Retroceso|
 | <tt>\f</tt> | 0C | Formfeed |
 | <tt>\n</tt> | 0A | Nueva línea|
@@ -62,7 +62,7 @@ Se pueden usar caracteres especiales como:
 | <tt>\t</tt> | 09 | Tabulación horizontal|
 | <tt>\v</tt> | 0B | Tabulación vertical |
 | <tt>\\</tt> | 5C | Backslash |
-| <tt>\'</tt> | 27 | Apóstrofe|
+| <tt>\'</tt> | 27 | Apóstrofe o comilla simple|
 | <tt>\"</tt> | 22 | Doble comilla |
 | <tt>\?</tt> | 3F | Pregunta |
  
