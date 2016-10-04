@@ -102,6 +102,18 @@ hello, world
 
 ## Tipos de datos
 
+Las variables en C son definidas según alguno de los tipos de datos disponibles en C. Los tipos de datos primitivos (existentes en el lenguaje) son los tipos enteros, caracteres y de punto flotante. 
+
+A partir de estos tipos de datos se pueden crear tipos más complejos, pero este es un tema que se abarcará al final del curso.
+
+
+### Variables e identificadores
+Las variables se utilizan para almacenar datos que "varían" durante la ejecución del programa. Los nombres de las variables deben cumplir con las siguiente reglas:
+* Las variables deben ser declaradas inmediatamente después de la  { (llave que abre alguna región de código).
+* Los caracteres para formar los nombres de las variables son las letras del alfabeto inglés, dígitos y el guión * bajo, con la restricción de que ningún nombre puede empezar con un dígito.
+* Se puede utilizar como máximo 31 caracteres para los nombres, en caso de haber más, se ignorarán.
+
+
 ### Tipos enteros
 |Tipo	| Tamaño en bytes | Rango de valores |
 | ----- | ------ | ------- | 
