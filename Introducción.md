@@ -50,13 +50,21 @@ Es importante notar que:
 
 
 
+
 Se pueden usar caracteres especiales como:
 
-| Tables        | Are           | Cool  |
+| Secuencia | Hex | Significado|
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| <tt>\b</tt> | 08 | Retroceso|
+| <tt>\f</tt> | 0C | Formfeed |
+| <tt>\n</tt> | 0A | Nueva línea|
+| <tt>\r</tt> | 0D | Retorno de carro |
+| <tt>\t</tt> | 09 | Tabulación horizontal|
+| <tt>\v</tt> | 0B | Tabulación vertical |
+| <tt>\\</tt> | 5C | Backslash |
+| <tt>\'</tt> | 27 | Apóstrofe|
+| <tt>\"</tt> | 22 | Doble comilla |
+| <tt>\?</tt> | 3F | Pregunta |
  
 ### Entrada 
 
