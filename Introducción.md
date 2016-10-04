@@ -59,13 +59,13 @@ En el código aparece la instrucción  **return 0;*, que indica que se devuelve 
 | signed char  | 1 byte   |-128 a 127| 
 | int	       |  4 bytes | -2,147,483,648 a 2,147,483,647| 
 | unsigned int | 4 bytes  | 0 a 4,294,967,295| 
-| long long | 	8 bytes	|  |
-| long long | 	8 bytes	|  |
+| long long  int| 	8 bytes	|  –9,223,372,036,854,775,808 a 9,223,372,036,854,775,807 |
+| unsigned long long int | 	8 bytes	|  0 a 18,446,744,073,709,551,615 |
 
 
 
 ### Tipos de punto flotante 
-|Tipo	| Tamaño en bytes | Rango de valores |
+|Tipo	| Tamaño en bytes | Rango de valores / precisión |
 | ----- | ------ | ------- | 
 |float	|4 bytes |	1.2E-38 a 3.4E+38	6 posiciones decimales|
 |double	|8 bytes	|2.3E-308 a 1.7E+308	15 posiciones decimales|
