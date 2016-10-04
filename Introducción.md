@@ -48,6 +48,12 @@ todas las funciones regresan un dato o en caso de no hacerlo se especifica media
 En el código aparece la instrucción  **return 0;*, que indica que se devuelve al sistema operativo un estado de éxito, o que el programa se ejecutó exitosamente. 
 
 
+### Detalles importantes al momento de escribir su código
+* Después de cada instrucción debe escribir ; (punto y coma).
+* La indentación es importante para la lectura de los códigos,  sin embargo el compilador la ignora.
+* El lenguaje C es sensible a letras mayúsculas y minúsculas. Es diferente escribir **int main** a escribir **Int Main**
+* Las cadenas de texto se encierran en dobles comillas "
+* Al momento de terminar, los programas deben regresar un valor al sistema operativo. Un valor de 0, indica éxito.
 
 ## Tipos de datos
 
