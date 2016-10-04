@@ -206,23 +206,23 @@ Una tabla y ejemplos de este apartado pueden consultarse en  [Referencia printf]
 
 |Especificador	Tipo de dato | 	Ejemplo de respuesta |
 | :-------:| --------- | ---------: |
-|d or i |Entero con signo	|392|
-|u	|Entero sin signo 	|7235|
-|o	|Octal sin signo	| 610|
-|x	|Entero en hexadecimal sin signo |	7fa|
-|X	|Entero en hexadecimal sin signo (mayúscula)	|7FA|
-|f	|Valor en punto decimal, minúscula	|392.65|
-|F	|Valor en punto decimal, mayúscula	|392.65|
-|e	|Notación científica (mantissa/exponent), *e* minúscula	|3.9265e+2|
-|E	|Notación científica (mantissa/exponent), *E* mayúscula	|3.9265E+2|
-|g	|Usar la representación más corta entre: %e or %f	|392.65|
-|G	|Usar la representación más corta entre: %E or %F	|392.65|
-|a	|Hexadecimal en punto flotante, lowercase |	-0xc.90fep-2|
-|A	|Hexadecimal en punto flotante, uppercase | 	-0XC.90FEP-2|
-|c	|Caracter	| a|
-|s	|Cadena de caracteres	|sample|
-|p	|Apuntador a una dirección	|b8000000|
-|%	| Dos % mostrarán en pantalla un único  %  |%|
+|%d o %i |Entero con signo	|392|
+|%u	|Entero sin signo 	|7235|
+|%o	|Octal sin signo	| 610|
+|%x	|Entero en hexadecimal sin signo |	7fa|
+|%X	|Entero en hexadecimal sin signo (mayúscula)	|7FA|
+|%f	|Valor en punto decimal, minúscula	|392.65|
+|%F	|Valor en punto decimal, mayúscula	|392.65|
+|%e	|Notación científica (mantissa/exponent), *e* minúscula	|3.9265e+2|
+|%E	|Notación científica (mantissa/exponent), *E* mayúscula	|3.9265E+2|
+|%g	|Usar la representación más corta entre: %e or %f	|392.65|
+|%G	|Usar la representación más corta entre: %E or %F	|392.65|
+|%a	|Hexadecimal en punto flotante, lowercase |	-0xc.90fep-2|
+|%A	|Hexadecimal en punto flotante, uppercase | 	-0XC.90FEP-2|
+|%c	|Caracter	| a|
+|%s	|Cadena de caracteres	|sample|
+|%p	|Apuntador a una dirección	|b8000000|
+|%%	| Dos % mostrarán en pantalla un único  %  |%|
 
 
 
