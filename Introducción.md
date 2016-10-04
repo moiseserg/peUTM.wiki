@@ -10,7 +10,7 @@ Además, con el paso del tiempo se han desarrollado cientos de bibliotecas que p
 
 * [#Entrada / salida en C|Entrada / salida en C]
 * [#Tipos de datos|Tipos de datos]
-* [#Operadores|Operadores]
+* [[Operadores|Operadores]]
 
 
 
