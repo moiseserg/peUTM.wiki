@@ -106,14 +106,7 @@ Las variables en C son definidas según alguno de los tipos de datos disponibles
 
 A partir de estos tipos de datos se pueden crear tipos más complejos, pero este es un tema que se abarcará al final del curso.
 
-
-### Variables e identificadores
-Las variables se utilizan para almacenar datos que "varían" durante la ejecución del programa. Los nombres de las variables deben cumplir con las siguiente reglas:
-* Las variables deben ser declaradas inmediatamente después de la  { (llave que abre alguna región de código).
-* Los caracteres para formar los nombres de las variables son las letras del alfabeto inglés, dígitos y el guión * bajo, con la restricción de que ningún nombre puede empezar con un dígito.
-* Se puede utilizar como máximo 31 caracteres para los nombres, en caso de haber más, se ignorarán.
-
-
+A continuación se listan  los más comúnmente usados: 
 ### Tipos enteros
 |Tipo	| Tamaño en bytes | Rango de valores |
 | ----- | ------ | ------- | 
@@ -133,6 +126,14 @@ Las variables se utilizan para almacenar datos que "varían" durante la ejecuci�
 |float	|4 bytes |	1.2E-38 a 3.4E+38	6 posiciones decimales|
 |double	|8 bytes	|2.3E-308 a 1.7E+308	15 posiciones decimales|
 |long double |	10 bytes| 	3.4E-4932 a 1.1E+4932	19 posiciones decimales |
+
+
+### Variables e identificadores
+Las variables se utilizan para almacenar datos de algún tipo que "varían" durante la ejecución del programa. Los nombres de las variables deben cumplir con las siguiente reglas:
+* Las variables deben ser declaradas inmediatamente después de la  { (llave que abre alguna región de código).
+* Los caracteres para formar los nombres de las variables son las letras del alfabeto inglés, dígitos y el guión * bajo, con la restricción de que ningún nombre puede empezar con un dígito.
+* Se puede utilizar como máximo 31 caracteres para los nombres, en caso de haber más, se ignorarán.
+
 
 
 ## Entrada / salida en C
