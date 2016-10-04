@@ -65,7 +65,21 @@ Se pueden usar caracteres especiales como:
 | <tt>\'</tt> | 27 | Apóstrofe o comilla simple|
 | <tt>\"</tt> | 22 | Doble comilla |
 | <tt>\?</tt> | 3F | Pregunta |
+
+Por ejemplo el siguiente código
+```C
+printf("Mensaje a \n imprimir");
+```
+
+Genera un mensaje con el texto con un salto de línea después de la palabra **a**. Note que el salto de  línea se colocó antes de la palabra imprimir, antecedida con un espacio, por lo que se generará la siguiente salida.
  
+```
+Mensaje a
+ imprimir
+
+```
+
+
 ### Entrada 
 
 La función *scanf* regresa en un entero el número de datos de entrada leídos, que puede ser menor que la cantidad de parámetros recibidos por referencia (incuso 0), en el caso de un error de asignación. 
