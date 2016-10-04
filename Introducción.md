@@ -10,8 +10,9 @@ Además, con el paso del tiempo se han desarrollado cientos de bibliotecas que p
 Tabla de contenido
 
 * [Estructura general de un programa en C](#estructura-general-de-un-programa-en-c)
-* [Entrada / salida en C](#entrada--salida-en-c)
 * [Tipos de datos](#tipos-de-datos)
+* [Entrada / salida en C](#entrada--salida-en-c)
+
 * [Operadores](#operadores)
 
 ## Estructura general de un programa en C
@@ -31,6 +32,11 @@ int main(){
 ```
 
 Elementos:
+
+
+
+## Tipos de datos
+
 
 
 
@@ -97,3 +103,13 @@ Si un error de entrada ocurre antes de cualquier conversión, la función *fscan
 
 
 
+<syntaxhighlight lang="python" line>
+def quickSort(arr):
+	less = []
+	pivotList = []
+	more = []
+	if len(arr) <= 1:
+		return arr
+	else:
+		pass
+</syntaxhighlight>
