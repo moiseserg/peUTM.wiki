@@ -38,17 +38,29 @@ int main(){
 * Función principal: todos los programas inician en la función **main**, y a partir de esta función se pueden invocar a más funciones de ser necesario. Todos los programas en C deben tener esta función.
 
 ```C
-#include <stdio.h>
 int main(){
   return 0;
 }
 ```
 todas las funciones regresan un dato o en caso de no hacerlo se especifica mediante la palabra reservada **void**. El tipo de dato que regresa **main** en el ejemplo es **int**. La función puede recibir parámetros que deben ser definidos en los paréntesis; y el código inicia después de las llaves que abren ({) y termina con las llaves que cierran (}).
 
+** Valor de retorno
+En el código aparece la instrucción  **return 0;*, que indica que se devuelve al sistema operativo un estado de éxito, o que el programa se ejecutó exitosamente. 
+
 
 
 ## Tipos de datos
 
+### Tipos enteros
+|Tipo	| Tamaño en bytes | Rango de valores |
+| ----- | ------ | ------- | 
+| char	       | 1 byte	  |-128 to 127 or 0 to 255| 
+| unsigned char| 1 byte	  |0 to 255| 
+| signed char  | 1 byte   |-128 to 127| 
+| int	       |  4 bytes |-32,768 to 32,767 or -2,147,483,648 to 2,147,483,647| 
+| unsigned int | 4 bytes  |0 to 65,535 or 0 to 4,294,967,295| 
+| long long | 	8 bytes	|  |
+| long long | 	8 bytes	|  |
 
 
 
