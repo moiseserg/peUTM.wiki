@@ -55,6 +55,35 @@ En el código aparece la instrucción  **return 0;*, que indica que se devuelve 
 * Las cadenas de texto se encierran en dobles comillas "
 * Al momento de terminar, los programas deben regresar un valor al sistema operativo. Un valor de 0, indica éxito.
 
+
+## Proceso de compilación
+
+
+* Compilación para generar desde el código fuente (hola.c) el archivo objeto (hola.o) se compila con la opción *-c*, 
+
+```
+$ gcc -c hola.c
+```
+
+* y comprobamos la lista de archivos que hay dentro de la carpeta
+
+```
+$ ls 
+hola.c  hola.o
+```
+
+* A partir del archivo objeto, se crea el ejecutable
+```
+$ gcc hola.o -o hola
+$ ls 
+hola  hola.c  hola.o
+```
+* Para ejecutar el archivo, se escribe el nombre del archivo ejecutable antecedido por ./
+
+```
+$ ./hola
+hello, world
+```
 ## Tipos de datos
 
 ### Tipos enteros
