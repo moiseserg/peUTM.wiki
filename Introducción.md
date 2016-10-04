@@ -10,6 +10,7 @@ Además, con el paso del tiempo se han desarrollado cientos de bibliotecas que p
 Tabla de contenido
 
 * [Estructura general de un programa en C](#estructura-general-de-un-programa-en-c)
+* [Proceso de compilación]
 * [Tipos de datos](#tipos-de-datos)
 * [Entrada / salida en C](#entrada--salida-en-c)
 
@@ -56,7 +57,7 @@ En el código aparece la instrucción  **return 0;*, que indica que se devuelve 
 * Al momento de terminar, los programas deben regresar un valor al sistema operativo. Un valor de 0, indica éxito.
 
 
-## Proceso de compilación
+# Proceso de compilación
 
 
 * Compilación para generar desde el código fuente (hola.c) el archivo objeto (hola.o) se compila con la opción *-c*, 
