@@ -9,7 +9,7 @@ Además, con el paso del tiempo se han desarrollado cientos de bibliotecas que p
 
 Tabla de contenido
 
-* [Estructura general de un programa en C](Estructura general de un programa en C)
+* [Estructura general de un programa en C](#estructura-general-de-un-programa-en-c)
 * [Entrada / salida en C](#entrada--salida-en-c)
 * [Tipos de datos](#tipos-de-datos)
 * [Operadores](#operadores)
