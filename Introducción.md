@@ -12,7 +12,12 @@ Además, con el paso del tiempo se han desarrollado cientos de bibliotecas que p
 * [#Tipos de datos|Tipos de datos]
 * [[Operadores|Operadores]]
 
-
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+...snip...    
+<a name="headers"/>
+## Headers
 
 
 ## Entrada / salida en C
