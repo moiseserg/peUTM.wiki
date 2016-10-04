@@ -16,6 +16,10 @@ Tabla de contenido
 
 ## Entrada / salida en C
 
+`int printf(char *cadena, const char *formato, ...);`
+
+### Entrada 
+
 La función *scanf* regresa en un entero el número de datos de entrada leídos, que puede ser menor que la cantidad de parámetros recibidos por referencia (incuso 0), en el caso de un error de asignación. 
 
 Si un error de entrada ocurre antes de cualquier conversión, la función fscanf retorna la constante EOF.
