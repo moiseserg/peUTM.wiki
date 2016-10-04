@@ -9,9 +9,12 @@ Además, con el paso del tiempo se han desarrollado cientos de bibliotecas que p
 
 Tabla de contenido
 
+* [Estructura general de un programa en C](Estructura general de un programa en C)
 * [Entrada / salida en C](#entrada--salida-en-c)
 * [Tipos de datos](#tipos-de-datos)
 * [Operadores](#operadores)
+
+## Estructura general de un programa en C
 
 
 ## Entrada / salida en C
@@ -37,7 +40,7 @@ Se pueden usar caracteres especiales como:
 
 La función *scanf* regresa en un entero el número de datos de entrada leídos, que puede ser menor que la cantidad de parámetros recibidos por referencia (incuso 0), en el caso de un error de asignación. 
 
-Si un error de entrada ocurre antes de cualquier conversión, la función fscanf retorna la constante EOF.
+Si un error de entrada ocurre antes de cualquier conversión, la función *fscanf* retorna la constante EOF.
 
 
 
