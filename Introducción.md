@@ -21,23 +21,29 @@ El siguiente código manda el mensaje **Hola mundo** a pantalla al ser ejecutado
 
 ```C
 #include <stdio.h>
-
 int main(){
-
   printf("Hola mundo\n");
-  
   return 0;
-
 }
 ```
 
 
 * Inclusión de bibliotecas: se realiza usando el comando **#include ** y el nombre de la librería. En este caso en particular se invoca a *stdio.h*, que significa  *standard input output*. 
-*stdio.h* Tiene funciones que permiten mostrar información hacia los dispositivos de salida y para leer información desde dispositivos de entrada (pantalla y teclado, como los más comúnes).
+*stdio.h* Tiene funciones que permiten mostrar información hacia los dispositivos de salida y para leer información desde dispositivos de entrada (pantalla y teclado, como los más comunes).
 
 ```C
 #include <stdio.h>
 ```
+
+* Función principal: todos los programas inician en la función **main**, y a partir de esta función se pueden invocar a más funciones de ser necesario. Todos los programas en C deben tener esta función.
+
+```C
+#include <stdio.h>
+int main(){
+  return 0;
+}
+```
+todas las funciones regresan un dato o en caso de no hacerlo se especifica mediante la palabra reservada **void*. El tipo de dato que regresa **main** en el ejemplo es **int**. La función puede recibir parámetros que deben ser definidos en los paréntesis; y el código inicia después de las llaves que abren ({) y termina con las llaves que cierran (}).
 
 
 
