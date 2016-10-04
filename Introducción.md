@@ -44,7 +44,7 @@ int main(){
 ```
 todas las funciones regresan un dato o en caso de no hacerlo se especifica mediante la palabra reservada **void**. El tipo de dato que regresa **main** en el ejemplo es **int**. La función puede recibir parámetros que deben ser definidos en los paréntesis; y el código inicia después de las llaves que abren ({) y termina con las llaves que cierran (}).
 
-** Valor de retorno
+* Valor de retorno:
 En el código aparece la instrucción  **return 0;*, que indica que se devuelve al sistema operativo un estado de éxito, o que el programa se ejecutó exitosamente. 
 
 
