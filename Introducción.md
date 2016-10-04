@@ -10,7 +10,7 @@ Además, con el paso del tiempo se han desarrollado cientos de bibliotecas que p
 Tabla de contenido
 
 * [Estructura general de un programa en C](#estructura-general-de-un-programa-en-c)
-* [Proceso de compilación]
+* [Proceso de compilación](#proceso-de-compilaci%C3%B3n)
 * [Tipos de datos](#tipos-de-datos)
 * [Entrada / salida en C](#entrada--salida-en-c)
 
