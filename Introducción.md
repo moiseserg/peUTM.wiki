@@ -16,6 +16,23 @@ Tabla de contenido
 
 ## Estructura general de un programa en C
 
+El siguiente código manda el mensaje **Hola mundo** a pantalla al ser ejecutado.
+
+```C
+#include <stdio.h>
+
+int main(){
+
+  printf("Hola mundo\n");
+  
+  return 0;
+
+}
+```
+
+Elementos:
+
+
 
 ## Entrada / salida en C
 
