@@ -57,8 +57,8 @@ En el código aparece la instrucción  **return 0;*, que indica que se devuelve 
 | char	       | 1 byte	  |-128 to 127 or 0 to 255| 
 | unsigned char| 1 byte	  |0 to 255| 
 | signed char  | 1 byte   |-128 to 127| 
-| int	       |  4 bytes |-32,768 to 32,767 or -2,147,483,648 to 2,147,483,647| 
-| unsigned int | 4 bytes  |0 to 65,535 or 0 to 4,294,967,295| 
+| int	       |  4 bytes | -2,147,483,648 to 2,147,483,647| 
+| unsigned int | 4 bytes  | 0 to 4,294,967,295| 
 | long long | 	8 bytes	|  |
 | long long | 	8 bytes	|  |
 
