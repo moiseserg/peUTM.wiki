@@ -31,7 +31,13 @@ int main(){
 }
 ```
 
-Elementos:
+
+* Inclusión de bibliotecas: se realiza usando el comando **#include ** y el nombre de la librería. En este caso en particular se invoca a *stdio.h*, que significa  *standard input output*. 
+*stdio.h* Tiene funciones que permiten mostrar información hacia los dispositivos de salida y para leer información desde dispositivos de entrada (pantalla y teclado, como los más comúnes).
+
+```C
+#include <stdio.h>
+```
 
 
 
@@ -102,14 +108,3 @@ Si un error de entrada ocurre antes de cualquier conversión, la función *fscan
 
 
 
-
-<syntaxhighlight lang="python" line>
-def quickSort(arr):
-	less = []
-	pivotList = []
-	more = []
-	if len(arr) <= 1:
-		return arr
-	else:
-		pass
-</syntaxhighlight>
