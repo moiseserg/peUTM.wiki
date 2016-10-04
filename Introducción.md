@@ -8,9 +8,9 @@ Contar con un lenguaje de alto nivel permitió el avance de los sistemas operati
 Además, con el paso del tiempo se han desarrollado cientos de bibliotecas que permiten a los programadores de C utilizar el código desarrollado por otros para la realización de tareas comunes. Esto, a su vez, ha propiciado el desarrollo de aplicaciones en lenguaje C (Fuente: [wikipedia](https://es.wikibooks.org/wiki/Programaci%C3%B3n_en_C/Historia_de_C) ).
 
 
-* [Entrada / salida en C]
-* [Tipos de datos]
-* [Operadores]
+* [#Entrada / salida en C|Entrada / salida en C]
+* [#Tipos de datos|Tipos de datos]
+* [#Operadores|Operadores]
 
 
 
