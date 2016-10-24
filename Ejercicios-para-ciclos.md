@@ -300,8 +300,7 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
 ***
 ```
 
-
-11. Dibujar un rombo usando ciclos anidados
+* **P11.**  Dibujar un rombo usando ciclos anidados
 ```
  ./a.out 
 15
@@ -368,8 +367,7 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
             ***
              *
 ```
-
-12. Espacio + Triángulo
+* **P12.**  Espacio + Triángulo
 ```
   ./a.out 
 15
@@ -410,8 +408,7 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
 ```
 
 
-
-13. Espacio  + Triangulo (v 2) 
+* **P13.**  Espacio  + Triangulo (v 2) 
 ```
  $ ./a.out 
 12
@@ -473,7 +470,7 @@ $ ./a.out
 ```
 
 
-14. Tablero de ajedrez de m x n
+* **P14.** Tablero de ajedrez de m x n
 ```
  ./a.out 
 10
@@ -498,7 +495,7 @@ $ ./a.out
 ```
 
 
-15.   Rombo vacío
+* **P15.**   Rombo vacío
 ```
   ./a.out 
 11
@@ -533,7 +530,7 @@ $ ./a.out
     *
 ```
 
-16. Línea de rombos
+* **P16.**  Línea de rombos
 ```
   ./a.out 
 Dame el tamaño del rombo (impar>0) 1
@@ -572,7 +569,7 @@ Dame de rombos en la fila 3
 ```
 
 
-17. Matriz de Rombos
+* **P17.** Matriz de Rombos
 
 ```
   ./a.out 
@@ -659,7 +656,7 @@ Dame el columnas 2
 
 
 
-18. Cuadrado con rombo vacío 
+* **P18.** Cuadrado con rombo vacío 
 ``` 
 ./a.out 
 15
@@ -713,7 +710,7 @@ Dame el columnas 2
 ```
 
 
-19. Triángulo vacío 
+* **P19.** Triángulo vacío 
 
 ``` 
 ./a.out 
@@ -755,7 +752,7 @@ Dame el columnas 2
 
 
 
-20. Serie  de números  en tríangulo
+* **P20.** Serie  de números  en tríangulo
 
 ```
 ./a.out 
@@ -795,7 +792,7 @@ Dame un número  11
 
 
 
-21. Serie de números en triángulo (orden inverso)
+* **P21.** Serie de números en triángulo (orden inverso)
 
  ```
 $ ./a.out 
@@ -835,7 +832,7 @@ Dame un número  12
 
 
 
-22. Invertir un número usando módulos y divisiones 
+* **P22.** Invertir un número usando módulos y divisiones 
 ```
  
 ./a.out 
@@ -852,7 +849,7 @@ Dame un número  12
 ```
 
 
-23 Suma de dígitos de un número hasta obtener un dígito 
+* **P23.** Suma de dígitos de un número hasta obtener un dígito 
  ```
 
 ./a.out 
@@ -872,7 +869,7 @@ sol: 1
 
 
 
-24. Cambio de un cajero automático 
+* **P24.** Cambio de un cajero automático 
  
 ```
  ./a.out 
@@ -914,7 +911,7 @@ dame el monto del retiro (multiplo de 50)   3350
 ```
 
 
-25. Convertir un texto de minúsculas a mayúsculas 
+* **P25.** Convertir un texto de minúsculas a mayúsculas 
  
 ```
 $ more entrada.txt 
@@ -949,7 +946,7 @@ PARA ASEGURAR QUE EL SOFTWARE GNU PERMANECIERA LIBRE PARA QUE TODOS LOS USUARIOS
 
 
 
-26. Mostrar las vocales de un texto 
+* **P26.** Mostrar las vocales de un texto 
 dado un archivo de entrada, en el ejemplo es "entrada.txt", para cada línea deben imprimir las vocales
  
 ```
@@ -975,7 +972,7 @@ aaaeuaueeoaeUeaeieaieaaueooouuaiouieaeeuaooiaooiiaoiiuioeoeoeaeieaoaouaieiaieaaa
 
 
 
-27. Serie de Letras y números, obtener los primeros N
+* **P27.** Serie de Letras y números, obtener los primeros N
  
 ```
 emmanuel@iec05:~/Projects/pEst/037SerieLetrasNums$ ./a.out 
@@ -990,7 +987,7 @@ Az09 Cw16 Et23 Gq30 In47 Kk54 Mh61 Oe78 Qb85 Sy92 Uv09 Ws16 Yp23 Am30 Cj47 Eg54 
 ```
 
 
-28. contar los dígitos en un número binario. 
+* **P28.** contar los dígitos en un número binario. 
 Noten en los ejemplos que el número en binario está invertido, esto es para mayor facilidad,  pero usando corrimientos y máscaras también se puede invertir el número para imprimirlo en forma correcta.
  
 ```
@@ -1026,7 +1023,7 @@ emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out
 
 
 
-29. Obtención de la parte decimal de un número. 
+* **P29.** Obtención de la parte decimal de un número. 
 
  ```
 
@@ -1100,7 +1097,7 @@ $ more entrada2.txt
 
 
 
-30. Uso de XOR para encriptamiento
+* **P30.** Uso de XOR para encriptamiento
  ```
 
 $ ./a.out <in.txt > salida.txt 
@@ -1155,6 +1152,7 @@ hen a new message arrives. Anywhere, and any time - for free.
     * No need to refresh your inbox: Push email will keep your Gmail up to date at all times.
     * Same useful features and interface that you love on your computer. Use labels, stars and conversation view, just like you're used to.
 ```
+
 
 
 
