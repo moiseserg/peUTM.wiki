@@ -513,20 +513,24 @@ a > b   1
 a <= b   0
 a >= b   1
 a != b   1
+a & b   0
+a | b   31
 a && b   1
 a || b   1
 !(a == b)   1
 
 
-a= 10  b=10
-a == b   1
-a < b   0
+a= 5  b=6
+a == b   0
+a < b   1
 a > b   0
 a <= b   1
-a >= b   1
-a != b   0
+a >= b   0
+a != b   1
+a & b   4
+a | b   7
 a && b   1
 a || b   1
-!(a == b)   0
+!(a == b)   1
 
 ```
