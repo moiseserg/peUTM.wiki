@@ -18,7 +18,6 @@ Tabla de contenido
 * [[Problemas propuestos| https://github.com/moiseserg/peUTM/wiki/Problemas-para-estructuras-condicionales]]
 
 # [[Estructuras de repetición]]
-
-
+* [Ciclo para](#ciclo-para-for)
 
 
