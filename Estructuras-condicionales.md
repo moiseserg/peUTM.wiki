@@ -100,19 +100,21 @@ Evalúa una expresión que pueda tomar n valores (enteros, caracteres y lógicos
 
 ![](https://github.com/moiseserg/peUTM/blob/master/images/switch.jpg)
 
-Las expresiones switch-case se utilizan normalmente para sustituir una gran cantidad de expresiones IF-ELSE, los valores que pueden usarse son enteros o carácteres, nunca valores en punto flotante. La sintaxis es la siguiente:
+Las expresiones **switch-case** se utilizan normalmente para sustituir una gran cantidad de expresiones **if-else**, los valores que pueden usarse son enteros o caracteres, nunca valores en punto flotante. 
+
+La sintaxis es la siguiente:
 
 ```C
 switch ( <variable> ) {
-case this-value:
-  Code to execute if <variable> == this-value
+case un_valor:
+   //código a ejecutar si  <variable> == un_valor
   break;
-case that-value:
-  Code to execute if <variable> == that-value
+case algun_valor:
+  //código a ejecutar si  <variable> == algun_valor
   break;
 ...
 default:
-  Code to execute if <variable> does not equal the value following any of the cases
+  // código a ejecutar si  <variable> no es igual a alguno de los casos anteriores
   break;
 }
 ```
@@ -136,6 +138,6 @@ default:
   // Codigo en caso que a no sea ni b, ni c
   break;
 }
-```C
+```
 
 **default* es opcional pero se aconseja utilizarlo para detectar casos inesperados.
