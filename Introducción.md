@@ -286,6 +286,7 @@ Valor de c =   900 (base 10) = 1604 (oct)
 
 Los operadores son los símbolos que indican a la computadora la  ejecución de ciertas operaciones matemáticas o lógicas. Una expresión matemática o lógica se forma generalmente con la ayuda de un operador.
 
+### Operadores aritméticos
 Para los siguientes ejemplos, se asume que A = 5, B = 3 (ambos enteros). Los paréntesis tienen las más alta prioridad y sirven para agrupar las operaciones a realizar. Enseguida, los operadores de más alta prioridad son: %, / y *, los de menor prioridad son: + y -.
 
 
@@ -306,6 +307,17 @@ Ejemplos de operaciones combinadas
 | x = 3*A+B | x = 18 |
 | x = A+B*(A+2) | x = 26 |
 | x = A+B*A+2 | x = 22 |
+
+
+### Operadores de post-incremento, pre-incremento, pos-tdecremento y pre-decremento.
+
+| Operador| Descripción | 
+| :---: | :----- |
+| A++ | Post-incremento: si se usa en una expresión, la variable se reemplaza por el valor actual, pero al terminar la expresión, se incrementa el valor. |
+| ++A | Pre-incremento: si se usa en una expresión, la variable se reemplaza por el valor actual incrementado en 1, es decir se cambia el valor antes de su uso. |
+| A-- | Post-decremento |
+| --A | Pre-decremento |
+
 
 
 
