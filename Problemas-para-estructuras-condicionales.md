@@ -10,7 +10,7 @@ Ingrese un número: 5
 5 es impar
 ```
 
-1. Ingresar un número (suponer que está en el rango de 0 a 15) e imprimir su valor en hexadecimal usando printf("%c", ???); aprovechando su codificación ASCII
+**P02.** Ingresar un número (suponer que está en el rango de 0 a 15) e imprimir su valor en hexadecimal usando printf("%c", ???); aprovechando su codificación ASCII
 Ingrese un número: 15
 
 ```
@@ -18,7 +18,7 @@ Ingrese un número: 15
 ```
 
 
-3. Obtener el mayor de 3 números (tipo double) ingresados por teclado.
+**P03.** Obtener el mayor de 3 números (tipo double) ingresados por teclado.
 
 ```
 Ingrese un número: 4
@@ -28,7 +28,7 @@ Ingrese otro número: 1
 
 El mayor es 15
 
-4. Leer 3 números (tipo double) e imprimirlos ordenados
+**P04.** Leer 3 números (tipo double) e imprimirlos ordenados
 ```
 Ingrese un número: 4.3
 Ingrese otro número: -5.15
@@ -37,7 +37,7 @@ Ingrese otro número: 10
 Ordenados, los números son:  10.000  4.300 -5.150
 ```
 
-5. Leer dos horas en el formato HH:MM:SS e imprimir la suma correspondiente. Para las horas no es necesario imprimirlas en el rango de 0 a 23, es decir si la suma da más de 23 imprimirla como tal.
+**P05.** Leer dos horas en el formato HH:MM:SS e imprimir la suma correspondiente. Para las horas no es necesario imprimirlas en el rango de 0 a 23, es decir si la suma da más de 23 imprimirla como tal.
 
 ```
 Ingrese una hora: 02:25:30
@@ -47,7 +47,7 @@ La suma es: 04:51:00
 ```
 
 
-6.  leer un número entre 1 y 99, y mostrar su equivalente en Romano
+**P06.**  leer un número entre 1 y 99, y mostrar su equivalente en Romano
 Ingrese un número: 23
 
 ```
@@ -55,7 +55,7 @@ Ingrese un número: 23
 ```
 
 
-7. Leer un número en base 10 e imprimirlo en base 4 usando operadores de bits y corrimientos.
+**P07.** Leer un número en base 10 e imprimirlo en base 4 usando operadores de bits y corrimientos.
 Ingrese un número: 27
 
 ```
@@ -63,14 +63,14 @@ Ingrese un número: 27
 ```
 
 
-8. Leer un número en base 10 e imprimirlo en base 32 usando operadores de bits y corrimientos.
+**P08.** Leer un número en base 10 e imprimirlo en base 32 usando operadores de bits y corrimientos.
 ```
 Ingrese un número: 16
 
 16 en base 32 es G
 ```
 
-9. Leer 3 valores enteros e indicar si dichos valores corresponden a los lados de un triángulo escaleno, isosceles o equilatero. En caso de no poder corresponder a ninguno, imprimir inválido.
+**P09.** Leer 3 valores enteros e indicar si dichos valores corresponden a los lados de un triángulo escaleno, isosceles o equilatero. En caso de no poder corresponder a ninguno, imprimir inválido.
 ```
 Ingrese tres valores: 5 3 5
 
@@ -78,11 +78,12 @@ Es un tríangulo isósceles!
 ```
 
 
-10. Leer 3 números por teclado: a,b y c  mismos que corresponden a los coeficientes de una equación cuadrática de 2 grado. A partir de estos datos imprimir cuales quiera de los 3 casos: 
+**P10.** Leer 3 números por teclado: a,b y c  mismos que corresponden a los coeficientes de una equación cuadrática de 2 grado. A partir de estos datos imprimir cuales quiera de los 3 casos: 
 *  2 raíces 
 *  1 raíz 
 *  No existe raíz entera
 ```
 Ingrese a, b y c: 1.0  0.0  -1
-```
+
 Tiene 2 raíces: -1.000 y 1.000
+```
