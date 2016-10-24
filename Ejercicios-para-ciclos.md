@@ -24,7 +24,7 @@ la suma es: 14
 ```
 
 
-2. Imprimir los primeros N (N<100) números romanos 
+* **P02.** Imprimir los primeros N (N<100) números romanos 
 
 ```
 
@@ -38,7 +38,7 @@ IV
 V
 ```
 
-3.  Calcular el factorial de N
+* **P03.** Calcular el factorial de N
 por ejemplo el factorial de 5 se calcula como:
 5! = 5*4*3*2*1
 ```
@@ -54,7 +54,7 @@ Ingrese un número: 8
 8! = 40320
 ```
 
-4. Calcular xn usando multiplicaciones. Suponga n entera.
+* **P04.** Calcular xn usando multiplicaciones. Suponga n entera.
 ```
 ./a.out 
 8
@@ -84,7 +84,7 @@ Ingrese un número: 8
 ```
 
 
-5. Calcular el cociente y residuo de la división de dos enteros usando restas.
+* **P05.** Calcular el cociente y residuo de la división de dos enteros usando restas.
 ```
 ./a.out 
 12
@@ -103,7 +103,7 @@ Residuo 1
 ```
 
 
-6. Calcular los factores primos de N
+* **P06.** Calcular los factores primos de N
 ```
 ./a.out 
 120
@@ -129,7 +129,7 @@ Residuo 1
 ```
 
 
-7.     Multiplicación usando sumas
+* **P07.**     Multiplicación usando sumas
 ```
 ./a.out 
 8
@@ -151,7 +151,7 @@ El producto es  300
 El producto es  1872 
 ```
 
-8. Secuencia de Collatz
+* **P08.** Secuencia de Collatz
 
 La secuencia se calcula de la siguiente manera, iniciando en n,
 si n es impar, el siguiente valor es 3n
@@ -209,7 +209,7 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
 101 304 152 76 38 19 58 29 88 44 22 11 34 17 52 26 13 40 20 10 5 16 8 4 2 1 
 ```
 
-9. Dibujar un triángulo de *'s usando ciclos anidados de n a 1:
+* **P09.** Dibujar un triángulo de *'s usando ciclos anidados de n a 1:
 ```
 ./a.out 
 9
@@ -258,7 +258,9 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
 
 
 
-10. Dibujar un triángulo de *'s usando ciclos anidados de 1 a n:
+* **P10.** Dibujar un triángulo de *'s usando ciclos anidados de 1 a n:
+
+```
  ./a.out 
 15
 *
@@ -276,6 +278,11 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
 *************
 **************
 ***************
+```
+
+
+
+```
  ./a.out 
 8
 *
@@ -291,8 +298,11 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
 *
 **
 ***
+```
+
 
 11. Dibujar un rombo usando ciclos anidados
+```
  ./a.out 
 15
        *
@@ -310,6 +320,9 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
      *****
       ***
        *
+```
+
+```
  ./a.out 
 9
     *
@@ -321,6 +334,10 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
   *****
    ***
     *
+```
+
+
+```
  ./a.out 
 27
              *
@@ -350,8 +367,10 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
            *****
             ***
              *
+```
 
 12. Espacio + Triángulo
+```
   ./a.out 
 15
 ***************
@@ -388,10 +407,12 @@ por ser impar el siguiente valor es 3*5 + 1 = 16
    ***
     **
      *
+```
 
 
 
 13. Espacio  + Triangulo (v 2) 
+```
  $ ./a.out 
 12
            *
@@ -449,9 +470,11 @@ $ ./a.out
   ***********************
  ************************
 *************************
+```
 
 
 14. Tablero de ajedrez de m x n
+```
  ./a.out 
 10
 -*-*-*-*-*
@@ -472,8 +495,11 @@ $ ./a.out
 *-*-*-
 -*-*-*
 *-*-*-
+```
+
 
 15.   Rombo vacío
+```
   ./a.out 
 11
      *
@@ -505,8 +531,10 @@ $ ./a.out
   *   *
    * *
     *
+```
 
 16. Línea de rombos
+```
   ./a.out 
 Dame el tamaño del rombo (impar>0) 1
 Dame de rombos en la fila 9
@@ -541,9 +569,12 @@ Dame de rombos en la fila 3
      *****          *****          *****
       ***            ***            ***
        *              *              *
+```
 
 
 17. Matriz de Rombos
+
+```
   ./a.out 
 Dame el tamaño del rombo (impar>0) 9
 Dame el numero de filas  3
@@ -624,11 +655,12 @@ Dame el columnas 2
 **********
  ***  ***
   *    *
+```
 
 
 
 18. Cuadrado con rombo vacío 
-  
+``` 
 ./a.out 
 15
 ***************
@@ -678,10 +710,12 @@ Dame el columnas 2
 ********   ********
 ********* *********
 *******************
+```
 
 
 19. Triángulo vacío 
-  
+
+``` 
 ./a.out 
 16
 ****************
@@ -717,10 +751,13 @@ Dame el columnas 2
 ***
  **
   *
+```
 
 
 
 20. Serie  de números  en tríangulo
+
+```
 ./a.out 
 Dame un número  5
   1
@@ -753,13 +790,14 @@ Dame un número  11
  37 38 39 40 41 42 43 44 45
  46 47 48 49 50 51 52 53 54 55
  56 57 58 59 60 61 62 63 64 65 66
+```
 
 
 
 
 21. Serie de números en triángulo (orden inverso)
 
- 
+ ```
 $ ./a.out 
 Dame un número  9
   1
@@ -793,10 +831,12 @@ Dame un número  12
  55 54 53 52 51 50 49 48 47 46
  66 65 64 63 62 61 60 59 58 57 56
  78 77 76 75 74 73 72 71 70 69 68 67
+```
 
 
 
 22. Invertir un número usando módulos y divisiones 
+```
  
 ./a.out 
 123456789
@@ -809,10 +849,12 @@ Dame un número  12
 ./a.out 
 15236478952
 7 4 6 3 8 4 7 4 1 2 
+```
 
 
 23 Suma de dígitos de un número hasta obtener un dígito 
- 
+ ```
+
 ./a.out 
 Dame un número  123456789
 Valores temporales: 45 9 
@@ -825,12 +867,14 @@ sol: 3
 Dame un número  9999999999
 Valores temporales: 46 10 1 
 sol: 1
+```
 
 
 
 
 24. Cambio de un cajero automático 
  
+```
  ./a.out 
 dame el monto del retiro (multiplo de 50)   2750
  1 billetes de  1000
@@ -867,10 +911,12 @@ dame el monto del retiro (multiplo de 50)   3350
  3 billetes de    200
  1 billetes de    100
  3 billetes de     50
+```
 
 
 25. Convertir un texto de minúsculas a mayúsculas 
  
+```
 $ more entrada.txt 
 El proyecto GNU fue iniciado por Richard Stallman con el objetivo de crear un sistema operativo completamente libre: el sistema GNU . El 27 de septiembre de 
 1983 se anunció públicamente el proyecto por primera vez en el grupo de noticias net.unix-wizards. Al anuncio original, siguieron otros ensayos escritos por 
@@ -897,6 +943,7 @@ EL PROYECTO GNU FUE INICIADO POR RICHARD STALLMAN CON EL OBJETIVO DE CREAR UN SI
 UNIX ES UN SISTEMA OPERATIVO NO LIBRE MUY POPULAR, PORQUE ESTá BASADO EN UNA ARQUITECTURA QUE HA DEMOSTRADO SER TéCNICAMENTE ESTABLE. EL SISTEMA GNU FUE DISEñADO PARA SER TOTALMENTE COMPATIBLE CON UNIX. EL HECHO DE SER COMPATIBLE CON LA ARQUITECTURA DE UNIX IMPLICA QUE GNU ESTé COMPUESTO DE PEQUEñAS PIEZAS INDIVIDUALES DE SOFTWARE, MUCHAS DE LAS CUALES YA ESTABAN DISPONIBLES, COMO EL SISTEMA DE EDICIóN DE TEXTOS TEX Y EL SISTEMA GRáFICO X WINDOW, QUE PUDIERON SER ADAPTADOS Y REUTILIZADOS; OTROS EN CAMBIO TUVIERON QUE SER REESCRITOS.
 
 PARA ASEGURAR QUE EL SOFTWARE GNU PERMANECIERA LIBRE PARA QUE TODOS LOS USUARIOS PUDIERAN "EJECUTARLO, COPIARLO, MODIFICARLO Y DISTRIBUIRLO", EL PROYECTO DEBíA SER LIBERADO BAJO UNA LICENCIA DISEñADA PARA GARANTIZAR ESOS DERECHOS AL TIEMPO QUE EVITASE RESTRICCIONES POSTERIORES DE LOS MISMOS. LA IDEA SE CONOCE EN INGLéS COMO COPYLEFT -'COPIA PERMITIDA'- (EN CLARA OPOSICIóN A COPYRIGHT -'DERECHO DE COPIA'-), Y ESTá CONTENIDA EN LA LICENCIA GENERAL PúBLICA DE GNU (GPL).
+```
 
 
 
@@ -905,6 +952,7 @@ PARA ASEGURAR QUE EL SOFTWARE GNU PERMANECIERA LIBRE PARA QUE TODOS LOS USUARIOS
 26. Mostrar las vocales de un texto 
 dado un archivo de entrada, en el ejemplo es "entrada.txt", para cada línea deben imprimir las vocales
  
+```
 
 $ more entrada.txt 
 El proyecto GNU fue iniciado por Richard Stallman con el objetivo de crear un sistema operativo completamente libre: el sistema GNU . El 27 de septiembre de 1983 se anunció públicamente el proyecto por primera vez en el grupo de noticias net.unix-wizards. Al anuncio original, siguieron otros ensayos escritos por Richard Stallman como el "Manifiesto GNU", que establecieron sus motivaciones para realizar el proyecto GNU, entre las que destaca "volver al espíritu de cooperación que prevaleció en los tiempos iniciales de la comunidad de usuarios de computadoras".
@@ -923,11 +971,13 @@ ioia
 UIeuieaOeaiooieuouaoueeaaoeuaauieuaueaeoaoeiaeeeaeEieaUueieaoaaeoaeeoaieoUIEeoeeoaieoaauieuaeUIiiaueUeoueoeeueaieaiiiuaeeoaeuaeauaeaeaaioieooeieaeeiieeoeeieaioioueuieoeaaaoeuiiaoooeaiouieoueeeeio
 
 aaaeuaueeoaeUeaeieaieaaueooouuaiouieaeeuaooiaooiiaoiiuioeoeoeaeieaoaouaieiaieaaaaaaiaeoeeoaieoueeiaeeiioeoeioeeoioaieaeooeeIoooeoiaeiiaeaaooiiaoieeoeoiaeoeiaeaieiaeeaiaeU
+```
 
 
 
 27. Serie de Letras y números, obtener los primeros N
  
+```
 emmanuel@iec05:~/Projects/pEst/037SerieLetrasNums$ ./a.out 
 10
 Az09 Cw16 Et23 Gq30 In47 Kk54 Mh61 Oe78 Qb85 Sy92 
@@ -937,11 +987,14 @@ Az09 Cw16 Et23 Gq30 In47
 emmanuel@iec05:~/Projects/pEst/037SerieLetrasNums$ ./a.out 
 25
 Az09 Cw16 Et23 Gq30 In47 Kk54 Mh61 Oe78 Qb85 Sy92 Uv09 Ws16 Yp23 Am30 Cj47 Eg54 Gd61 Ia78 Kx85 Mu92 Or09 Qo16 Sl23 Ui30 Wf47
+```
 
 
 28. contar los dígitos en un número binario. 
 Noten en los ejemplos que el número en binario está invertido, esto es para mayor facilidad,  pero usando corrimientos y máscaras también se puede invertir el número para imprimirlo en forma correcta.
  
+```
+
 $ ./a.out 
 100
 100 00100110000000000000000000000000 tiene 3 unos y 29 ceros 
@@ -969,12 +1022,14 @@ emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out
 emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out 
 123456789
 123456789 10101000101100111101101011100000 tiene 16 unos y 16 ceros 
+```
 
 
 
 29. Obtención de la parte decimal de un número. 
 
- 
+ ```
+
 $ ./a.out <entrada2.txt 
   1) 0.500000000000
   2) 0.500000000000
@@ -1039,13 +1094,15 @@ $ more entrada2.txt
 9.1
 10.1
 
+```
 
 
 
 
 
 30. Uso de XOR para encriptamiento
- 
+ ```
+
 $ ./a.out <in.txt > salida.txt 
 
 $ ./a.out <salida.txt >recuperada.txt
@@ -1097,6 +1154,7 @@ hen a new message arrives. Anywhere, and any time - for free.
     * Get real phone to computer syncronization: Changes on your computer will appear on your phone and vice versa.
     * No need to refresh your inbox: Push email will keep your Gmail up to date at all times.
     * Same useful features and interface that you love on your computer. Use labels, stars and conversation view, just like you're used to.
+```
 
 
 
