@@ -421,9 +421,116 @@ Existen tres operadores lógicos en C, se listan a continuación de mayor a meno
 
 
 |Operador | Descripción  |Ejemplo|Resultado|
-| ---- | ---- |  ---- | ---- |
+| :----: | :---- |  :----: | :----: |
 | !  | Negación | !(A>B) |  1 |
 | && | AND lógico | (A==4) && B<=6 | 1 |
 | \|\| | OR lógico | (A==5) \|\| B<=6  | 1 |
 
 
+### Operador ternario 
+
+El operador ternario o condicional tiene la siguiente sintaxis:
+
+```C
+expression1 ? expression2 : expression3 ;
+```
+Que puede ser usada como sustituto de la sentencia de control **if** (a revisar en próximas secciones).  
+
+```C
+int a=2,b=8, x;
+
+//Se asigna a x el valor mayor entre a y b
+x = a>b ? a: b;
+
+//Si a*a es menor que b, a x se le asigna 1, en caso contrario 0
+x = a*a>b ? 1: 0;
+
+//Este ejemplo particular puede escribirse también sin el operador ternario como:
+x = a*a>b;
+
+```
+
+
+La primer expresión generalmente es lógica, después del operador **?** se escribe el código que se ejecutará si la *expression1* es verdadera; y finalmente, después del operador **:** lo que se ejecutará si la *expression1* es falsa.
+
+
+### operadores a nivel de bits
+
+
+| Operador| Descripción| Ejemplo | Resultado |
+| :----: | :---- |  :----: | :----: |
+| & |  AND  a nivel de bits  |  5 & 6  |  4  |   
+| \| |  OR  a nivel de bits  |  5 | 6  |  7  |   
+| ^ |  XOR  a nivel de bits  |  5 ^ 6  | 3   |   
+| >> |  Desplazamiento en bits a la derecha  |  5 >>  1 | 2  |   
+| << |  Desplazamiento en bits a la izquierda  |  5 << 1 | 10   |   
+
+
+
+
+```C
+ #include <stdio.h>
+ 
+ int main()
+ {
+     int a = 21;
+     int b = 10;
+ 
+     printf("a= %d  b=%d\n", a, b);
+     printf("a == b   %d\n", a==b);
+     printf("a < b   %d\n", a<b);
+     printf("a > b   %d\n", a>b);
+     printf("a <= b   %d\n", a<=b);
+     printf("a >= b   %d\n", a>=b);
+     printf("a != b   %d\n", a!=b);
+     printf("a && b   %d\n", a&&b);
+     printf("a || b   %d\n", a||b);
+     printf("!(a == b)   %d\n", !(a==b));
+ 
+     a = 10;
+     b = 10;
+     printf("\n\na= %d  b=%d\n", a, b);
+     printf("a == b   %d\n", a==b);
+     printf("a < b   %d\n", a<b);
+     printf("a > b   %d\n", a>b);
+     printf("a <= b   %d\n", a<=b);
+     printf("a >= b   %d\n", a>=b);
+     printf("a != b   %d\n", a!=b);
+     printf("a && b   %d\n", a&&b);
+     printf("a || b   %d\n", a||b);
+     printf("!(a == b)   %d\n", !(a==b));
+ 
+ 
+ 
+ }
+
+```
+
+
+
+
+``` 
+a= 21  b=10
+a == b   0
+a < b   0
+a > b   1
+a <= b   0
+a >= b   1
+a != b   1
+a && b   1
+a || b   1
+!(a == b)   1
+
+
+a= 10  b=10
+a == b   1
+a < b   0
+a > b   0
+a <= b   1
+a >= b   1
+a != b   0
+a && b   1
+a || b   1
+!(a == b)   0
+
+```
