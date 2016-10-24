@@ -18,6 +18,8 @@ Tabla de contenido
 * [[Problemas propuestos| https://github.com/moiseserg/peUTM/wiki/Problemas-para-estructuras-condicionales]]
 
 # [[Estructuras de repetición]]
-* [Ciclo para](#ciclo-para-for)
+* [[Ciclo para | https://github.com/moiseserg/peUTM/wiki/Estructuras-de-repetici%C3%B3n#ciclo-para-for]]
+* [[Ciclo mientas | https://github.com/moiseserg/peUTM/wiki/Estructuras-de-repetici%C3%B3n#ciclo-mientras-while]]
+* [[Ciclo hacer-mientras | https://github.com/moiseserg/peUTM/wiki/Estructuras-de-repetici%C3%B3n#ciclo-hacer--mientras-do-while]]
 
 
