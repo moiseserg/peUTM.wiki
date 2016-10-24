@@ -21,6 +21,6 @@ Tabla de contenido
 * [[Ciclo para | https://github.com/moiseserg/peUTM/wiki/Estructuras-de-repetici%C3%B3n#ciclo-para-for]]
 * [[Ciclo mientas | https://github.com/moiseserg/peUTM/wiki/Estructuras-de-repetici%C3%B3n#ciclo-mientras-while]]
 * [[Ciclo hacer-mientras | https://github.com/moiseserg/peUTM/wiki/Estructuras-de-repetici%C3%B3n#ciclo-hacer--mientras-do-while]]
-* [[Problemas propuestos| https://github.com/moiseserg/peUTM/wiki/Problemas-para-estructuras-condicionales]]
+* [[Problemas propuestos| https://github.com/moiseserg/peUTM/wiki/Ejercicios-para-ciclos#ejercicios-propuestos]]
 
 
