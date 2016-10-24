@@ -9,12 +9,12 @@ Tabla de contenido
 * [Entrada / salida en C](#entrada--salida-en-c)
 * [Operadores](#operadores)
 
-# [[Introducción]]
+# [[Estructuras condicionales]]
 * [Estructuras condicionales](#Estructuras-condicionales)
 * [Condición simple](#condici%C3%B3n-simple)
 * [Condición doble](#condici%C3%B3n--doble)
 * [Condición doble](#condici%C3%B3n--doble)
 * [Condición múltiple](#alternativa-multiple)
-* [Ejercicios propuestos](#Problemas-para-estructuras-condicionales)
+* [Ejercicios propuestos](#https://github.com/moiseserg/peUTM/wiki/Problemas-para-estructuras-condicionales)
 
 
