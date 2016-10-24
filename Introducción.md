@@ -413,4 +413,4 @@ En los ejemplos, asumir  que **A = 4** y **B = 9**
 | ---- | ---- |  ---- | ---- |
 | !  | Negación | !(A>B) |  1 |
 | && | AND lógico | (A==4) && B<=6 | 1 |
-| || | OR lógico | (A==5) || B<=6  | 1 |
+| \|\| | OR lógico | (A==5) \|\| B<=6  | 1 |
