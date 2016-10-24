@@ -15,6 +15,6 @@ Tabla de contenido
 * [Condición doble](#condici%C3%B3n--doble)
 * [Condición doble](#condici%C3%B3n--doble)
 * [Condición múltiple](#alternativa-multiple)
-* [Ejercicios propuestos](#https://github.com/moiseserg/peUTM/wiki/Problemas-para-estructuras-condicionales)
+* [Ejercicios propuestos](#Problemas-para-estructuras-condicionales)
 
 
