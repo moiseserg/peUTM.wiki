@@ -408,9 +408,13 @@ Los operadores lógicos se usan cuando más de una condición debe ser probada y
 
 Las tablas de verdad de los operadores son:
 
-| A | B| A && B  | A \|\| B|  !A |
-| --- | --- |  --- |  --- |  --- | 
+| A | B | A && B  | A \|\| B |  !A |
+| :-----: | :-----: | :-----: | :-----: | :-----: |
 | 0 | 0  |  0 |0  | 1 |
+| 0 | 1  |  0 |1  | 1 |
+| 1 | 0  |  0 |1  | 0 |
+| 1 | 1  |  1 |1  | 0 |
+
 
 
 Existen tres operadores lógicos en C, se listan a continuación de mayor a menor precedencia. En los ejemplos, asumir  que **A = 4** y **B = 9**
