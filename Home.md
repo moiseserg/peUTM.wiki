@@ -13,6 +13,8 @@ Tabla de contenido
 * [Estructuras condicionales](#Estructuras-condicionales)
 * [Condición simple](#condici%C3%B3n-simple)
 * [Condición doble](#condici%C3%B3n--doble)
-** [Condiciones más complejas](#condiciones-m%C3%A1s-complejas-usando-operaciones-booleanas)
 * [Condición doble](#condici%C3%B3n--doble)
 * [Condición múltiple](#alternativa-multiple)
+* [Ejercicios propuestos](#Problemas-para-estructuras-condicionales)
+
+
