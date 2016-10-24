@@ -466,13 +466,9 @@ La primer expresión generalmente es lógica, después del operador **?** se esc
 | << |  Desplazamiento en bits a la izquierda  |  5 << 1 | 10   |   
 
 
-
+Fragmento de código en C que muestra diferentes tipos de operadores
 
 ```C
- #include <stdio.h>
- 
- int main()
- {
      int a = 21;
      int b = 10;
  
@@ -483,12 +479,14 @@ La primer expresión generalmente es lógica, después del operador **?** se esc
      printf("a <= b   %d\n", a<=b);
      printf("a >= b   %d\n", a>=b);
      printf("a != b   %d\n", a!=b);
-     printf("a && b   %d\n", a&&b);
-     printf("a || b   %d\n", a||b);
+     printf("a & b   %d\n", a&b);
+     printf("a | b   %d\n", a|b);
+      printf("a && b   %d\n", a&&b);
+     printf("a || b   %d\n", a||b);   
      printf("!(a == b)   %d\n", !(a==b));
  
-     a = 10;
-     b = 10;
+     a = 5;
+     b = 6;
      printf("\n\na= %d  b=%d\n", a, b);
      printf("a == b   %d\n", a==b);
      printf("a < b   %d\n", a<b);
@@ -496,18 +494,16 @@ La primer expresión generalmente es lógica, después del operador **?** se esc
      printf("a <= b   %d\n", a<=b);
      printf("a >= b   %d\n", a>=b);
      printf("a != b   %d\n", a!=b);
+     printf("a & b   %d\n", a&b);
+     printf("a | b   %d\n", a|b);
      printf("a && b   %d\n", a&&b);
-     printf("a || b   %d\n", a||b);
+     printf("a || b   %d\n", a||b);     
      printf("!(a == b)   %d\n", !(a==b));
- 
- 
- 
- }
 
 ```
 
 
-
+Resultado de ejecución.
 
 ``` 
 a= 21  b=10
