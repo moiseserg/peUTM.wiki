@@ -286,6 +286,24 @@ Valor de c =   900 (base 10) = 1604 (oct)
 
 Los operadores son los símbolos que indican a la computadora la  ejecución de ciertas operaciones matemáticas o lógicas. Una expresión matemática o lógica se forma generalmente con la ayuda de un operador.
 
+### Operador de asignación.
+
+El operador de asignación permite establecer un valor a una variable, la operación de asignación se ejecuta con el operador **=**.
+
+```C
+ Variable = expresion;
+```
+
+Donde expresión puede ser un valor constante o una expresión aritmético-lógica. Algunos ejemplos son:
+
+
+```C
+ X = 5;
+ X = 5+a*b;
+```
+
+
+
 ### Operadores aritméticos
 Para los siguientes ejemplos, se asume que A = 5, B = 3 (ambos enteros). Los paréntesis tienen las más alta prioridad y sirven para agrupar las operaciones a realizar. Enseguida, los operadores de más alta prioridad son: %, / y *, los de menor prioridad son: + y -.
 
@@ -384,3 +402,15 @@ el valor en **x** sería 1, y el valor en **y** quedaría como 0.
 
 
 
+### Operadores lógicos
+
+Los operadores lógicos se usan cuando más de una condición debe ser probada y basada en sus resultados se puede tomar la decisión de realizar o no alguna secuencia de operaciones. Existen tres operadores lógicos en C, se listan a continuación de mayor a menor precedencia. 
+
+En los ejemplos, asumir  que **A = 4** y **B = 9**
+
+
+|Operador | Descripción  |Ejemplo|Resultado|
+| ---- | ---- |  ---- | ---- |
+| !  | Negación | !(A>B) |  1 |
+| && | AND lógico | (A==4) && B<=6 | 1 |
+| || | OR lógico | (A==5) || B<=6  | 1 |
