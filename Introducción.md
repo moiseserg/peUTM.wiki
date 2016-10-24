@@ -271,8 +271,7 @@ La salida generada al ingresar los valores: 250, 350 y 900, es:
 
 ```
 Valor de a? 250
-Valor de b y c? 350
-900
+Valor de b y c? 350 900
 Valor de a = 250 (base 10)
 Valor de b = 350 (base 10) = 15e (hex)
 Valor de c = 900 (base 10) = 1604 (oct)
