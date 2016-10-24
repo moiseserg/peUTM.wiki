@@ -286,3 +286,9 @@ Valor de c =   900 (base 10) = 1604 (oct)
 
 Los operadores son los símbolos que indican a la computadora la  ejecución de ciertas operaciones matemáticas o lógicas. Una expresión matemática o lógica se forma generalmente con la ayuda de un operador.
 
+Para los siguientes ejemplos, se asume que A = 5, B = 3.
+
+
+|Operador | 	Descripción | 	Ejemplo | Respuesta |
+| :-------:| --------- | ---------: |   -------------: |
+| %  |Módulo o residuo	|  x = A%B |  x = 2 |
