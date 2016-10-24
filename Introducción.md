@@ -361,5 +361,26 @@ Variables una instrucción después del Pre y Post-incremento
 a= 4  b= 9
 ```
 
+### Operadores relacionales
+
+Los operadores relacionales generan como resultado un valor **1** (verdadero) o **0** (falso). Los operadores relacionales en C, se muestran en la siguiente tabla:
+
+|Operador | Descripción  |Ejemplo|Resultado|
+| ---- | ---- |  ---- | ---- |
+| < | Menor que | 5 < 7 |  1 |
+| > | Mayor que | 5 > 7 | 0 |
+| <= | Menor o igual  que | 15 <= 7 |  0 |
+| >= | Mayor o igual  que | 5 >= 5 | 1 |
+| != | Diferente | 5 != 7 |  1 |
+| == | Igual | 5 == 7 | 0 |
+
+El resultado de una operación de comparación también se puede asignar a una variable, por ejemplo, asumiendo que **A = 4** y **B = 9**:
+
+```C
+x = A<B;
+y = A>=B;
+```
+el valor en **x** sería 1, y el valor en **y** quedaría como 0.
+
 
 
