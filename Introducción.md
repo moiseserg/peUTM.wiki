@@ -345,9 +345,9 @@ int main(){
 
 ```
 
-En el primer bloque de código, los valores de a y b cambian hasta el segundo printf. Por lo que se muestran los valores 3 y 8 en el primero;  y 4 y 9 en  el segundo printf.
+En el primer bloque de código, los valores de **a** y **b** cambian hasta el segundo printf. Por lo que se muestran los valores 3 y 8 en el primero;  y, 4 y 9 en  el segundo *printf*.
 
-En el segundo bloque note que el valor de a cambia desde el primer uso; b en cambio, cambia hasta el segundo uso en el printf.
+En el segundo bloque note que el valor de **a** cambia desde el primer uso; **b** en cambio, cambia hasta el segundo uso en el *printf*.
 
 ``` 
 Post-incremento
