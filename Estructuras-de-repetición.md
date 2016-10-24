@@ -19,6 +19,7 @@ El incremento define la manera en que la variable de control de ciclo debe cambi
 
 Ejemplo:
 Este programa imprime los números de 0 a 4 usando el ciclo FOR en varias ocasiones, el objetivo es mostrar que un ciclo se puede escribir de diferentes maneras, inclusive en el último agregamos la instrucción IF para detectar cuándo terminar el ciclo.
+
 ```C
  #include <stdio.h>
  
@@ -55,7 +56,7 @@ Este programa imprime los números de 0 a 4 usando el ciclo FOR en varias ocasio
 ```
 
 
-La instrucción break se usa para romper los ciclos, cuando se utiliza en ciclos anidados únicamente rompe el ciclo más internos en que se encuentra.
+La instrucción *break* se usa para romper los ciclos, cuando se utiliza en ciclos anidados únicamente rompe el ciclo más interno en que se encuentra.
 
 
 
@@ -85,7 +86,7 @@ while (i<4);
 siendo éste no un error de sintaxis sino de lógica. ¿Qué comportamiento tiene el código anterior?
 
 
-El siguiente código tiene el mismo comportamiento que el ejemplo en que se usaba la instrucción FOR, 
+El siguiente código tiene el mismo comportamiento que el ejemplo en que se usaba la instrucción **for**, 
 
 ```
  #include <stdio.h>
@@ -122,11 +123,13 @@ El siguiente código tiene el mismo comportamiento que el ejemplo en que se usab
 
 ```
 
-Note que al igual que en el IF o el FOR, en el WHILE si se escribe una sola instrucción como cuerpo de dichas instrucciones de control no son necesarias las llaves, pero en caso de haber más de una instrucción en dicho cuerpo deberán encerrarse entre las llaves. 
+Note que al igual que en el **if** o el **for**, en el **while* si se escribe una sola instrucción como cuerpo de dichas instrucciones de control no son necesarias las llaves, pero en caso de haber más de una instrucción en dicho cuerpo deberán encerrarse entre las llaves. 
 
-Es un error común de lógica (y dificil de encontrar) cuando no se ponen las llaves de manera adecuada. También es importante usar sangrías para el cuerpo de los ciclos ya que permite detectar errores y analizar el comportamiento de manera más fácil.
+Es un error común de lógica (y difícil de encontrar) cuando no se ponen las llaves de manera adecuada. También es importante usar sangrías para el cuerpo de los ciclos ya que permite detectar errores y analizar el comportamiento de manera más fácil.
 
-Ciclo DO ...  WHILE
+
+# Ciclo Hacer ... mientras (do-while)
+
 Su diferencia básica con el ciclo while es que la prueba de condición es hecha al finalizar el ciclo, es decir las instrucciones se ejecutan cuando menos una vez porque primero ejecuta las instrucciones y al final evalúa la condición. También se le conoce por esta razón como ciclo de condición de salida.
 
 Su formato general es :
@@ -137,10 +140,13 @@ do
    Instruccion(es) del cuerpo;
    condiciones de terminación del ciclo;
 } while(condición);
-A diferencia del FOR o del WHILE, esta instrucción sí lleva punto y coma al final (marcado en rojo)
+```
+
+A diferencia del FOR o del WHILE, esta instrucción **sí lleva punto y coma al final**.
 
 El siguiente código tiene un comportamiento similar a los ejemplos anteriores  con el objetivo de mostrar que puede hacerse un código buscando un comportamiento pero usando cualquiera de las instrucciones de repetición indistintamente.
 
+```C
  #include <stdio.h>
  
  int main()
