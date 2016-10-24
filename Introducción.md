@@ -408,7 +408,7 @@ Los operadores lógicos se usan cuando más de una condición debe ser probada y
 
 Las tablas de verdad de los operadores son:
 
-
+| A |  B  | A AND B  | A OR B |  NOT A |
 | ---- | ---- |  ---- | ---- | ---- | 
 | 0 | 0  |  0 | 0  | 1 |
 | 0 | 1  |  0 | 1  | 1 |
