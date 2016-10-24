@@ -15,6 +15,6 @@ Tabla de contenido
 * [Condición doble](#condici%C3%B3n--doble)
 * [Condición doble](#condici%C3%B3n--doble)
 * [Condición múltiple](#alternativa-multiple)
-* [Ejercicios propuestos](#Problemas-para-estructuras-condicionales)
+* [Ejercicios propuestos](#problemas-propuestos-para-reforzar-lo-visto-en-clase)
 
 
