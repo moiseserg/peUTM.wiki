@@ -319,9 +319,47 @@ Ejemplos de operaciones combinadas
 | --A | Pre-decremento |
 
 
+El siguiente ejemplo muestra el uso de estos operadores
+
+```C
+#include <stdio.h>
+
+int main(){
 
 
+	int a=3,b=8;
 
+	printf("Post-incremento\n");
+	printf("a= %d  b= %d\n", a++, b++ );
+	printf("Variables una instrucción después del Post-incremento\n");
+	printf("a= %d  b= %d\n", a, b );
+
+	a=3,b=8;
+	printf("\nPre-incremento y Post-incremento \n");
+	printf("a= %d  b= %d\n", ++a, b++ );
+	printf("Variables una instrucción después del Pre y Post-incremento\n");
+	printf("a= %d  b= %d\n", a, b );
+
+	return 0;
+}
+
+```
+
+En el primer bloque de código, los valores de a y b cambian hasta el segundo printf. Por lo que se muestran los valores 3 y 8 en el primero;  y 4 y 9 en  el segundo printf.
+
+En el segundo bloque note que el valor de a cambia desde el primer uso; b en cambio, cambia hasta el segundo uso en el printf.
+
+``` 
+Post-incremento
+a= 3  b= 8
+Variables una instrucción después del Post-incremento
+a= 4  b= 9
+
+Pre-incremento y Post-incremento 
+a= 4  b= 8
+Variables una instrucción después del Pre y Post-incremento
+a= 4  b= 9
+```
 
 
 
