@@ -1025,7 +1025,7 @@ emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out
 
 * **P29.** Obtención de la parte decimal de un número. 
 
- ```
+```
 $ ./a.out <entrada2.txt 
   1) 0.500000000000
   2) 0.500000000000
@@ -1089,7 +1089,6 @@ $ more entrada2.txt
 8.1
 9.1
 10.1
-
 ```
 
 
@@ -1099,7 +1098,7 @@ $ more entrada2.txt
 * **P30.** Uso de XOR para encriptamiento
 
 
- ```
+```
 $ ./a.out <in.txt > salida.txt 
 
 $ ./a.out <salida.txt >recuperada.txt
