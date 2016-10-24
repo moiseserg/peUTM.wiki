@@ -286,9 +286,30 @@ Valor de c =   900 (base 10) = 1604 (oct)
 
 Los operadores son los símbolos que indican a la computadora la  ejecución de ciertas operaciones matemáticas o lógicas. Una expresión matemática o lógica se forma generalmente con la ayuda de un operador.
 
-Para los siguientes ejemplos, se asume que A = 5, B = 3.
+Para los siguientes ejemplos, se asume que A = 5, B = 3 (ambos enteros). Los paréntesis tienen las más alta prioridad y sirven para agrupar las operaciones a realizar. Enseguida, los operadores de más alta prioridad son: %, / y *, los de menor prioridad son: + y -.
 
 
 |Operador | 	Descripción | 	Ejemplo | Respuesta |
 | :-------:| --------- | ---------: |   -------------: |
-| %  |Módulo o residuo	|  x = A%B |  x = 2 |
+| %  |Módulo o residuo	|  x = A%B; |  x = 2 |
+| /  |División	|  x = A / B; |  x = 1 |
+| *  |Producto	|  x = A * B; |  x = 15 |
+| -  |Resta	|  x = A - B; |  x = 2 |
+| +  |Suma	|  x = A + B; |  x = 8 |
+
+
+Ejemplos de operaciones combinadas
+
+| Operación | Resultado |
+| :-----: | -----: |
+| x = 3*(A+B) | x = 24 |
+| x = 3*A+B | x = 18 |
+| x = A+B*(A+2) | x = 26 |
+| x = A+B*A+2 | x = 22 |
+
+
+
+
+
+
+
