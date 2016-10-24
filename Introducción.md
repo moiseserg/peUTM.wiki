@@ -404,9 +404,16 @@ el valor en **x** sería 1, y el valor en **y** quedaría como 0.
 
 ### Operadores lógicos
 
-Los operadores lógicos se usan cuando más de una condición debe ser probada y basada en sus resultados se puede tomar la decisión de realizar o no alguna secuencia de operaciones. Existen tres operadores lógicos en C, se listan a continuación de mayor a menor precedencia. 
+Los operadores lógicos se usan cuando más de una condición debe ser probada y basada en sus resultados se puede tomar la decisión de realizar o no alguna secuencia de operaciones. 
 
-En los ejemplos, asumir  que **A = 4** y **B = 9**
+Las tablas de verdad de los operadores son:
+
+| A | B| A && B  | A \|\| B|  !A |
+| --- | --- |  --- |  --- |  --- | 
+| 0 | 0  |  0 |0  | 1 |
+
+
+Existen tres operadores lógicos en C, se listan a continuación de mayor a menor precedencia. En los ejemplos, asumir  que **A = 4** y **B = 9**
 
 
 |Operador | Descripción  |Ejemplo|Resultado|
@@ -414,3 +421,5 @@ En los ejemplos, asumir  que **A = 4** y **B = 9**
 | !  | Negación | !(A>B) |  1 |
 | && | AND lógico | (A==4) && B<=6 | 1 |
 | \|\| | OR lógico | (A==5) \|\| B<=6  | 1 |
+
+
