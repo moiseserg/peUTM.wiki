@@ -54,7 +54,7 @@ Ingrese un número: 8
 8! = 40320
 ```
 
-* **P04.** Calcular xn usando multiplicaciones. Suponga n entera.
+* **P04.** Calcular x<sup>n</sup> usando multiplicaciones. Suponga n entera.
 ```
 ./a.out 
 8
@@ -975,13 +975,13 @@ aaaeuaueeoaeUeaeieaieaaueooouuaiouieaeeuaooiaooiiaoiiuioeoeoeaeieaoaouaieiaieaaa
 * **P27.** Serie de Letras y números, obtener los primeros N
  
 ```
-emmanuel@iec05:~/Projects/pEst/037SerieLetrasNums$ ./a.out 
+$ ./a.out 
 10
 Az09 Cw16 Et23 Gq30 In47 Kk54 Mh61 Oe78 Qb85 Sy92 
-emmanuel@iec05:~/Projects/pEst/037SerieLetrasNums$ ./a.out 
+$ ./a.out 
 5
 Az09 Cw16 Et23 Gq30 In47 
-emmanuel@iec05:~/Projects/pEst/037SerieLetrasNums$ ./a.out 
+$ ./a.out 
 25
 Az09 Cw16 Et23 Gq30 In47 Kk54 Mh61 Oe78 Qb85 Sy92 Uv09 Ws16 Yp23 Am30 Cj47 Eg54 Gd61 Ia78 Kx85 Mu92 Or09 Qo16 Sl23 Ui30 Wf47
 ```
@@ -996,27 +996,27 @@ $ ./a.out
 100
 100 00100110000000000000000000000000 tiene 3 unos y 29 ceros 
 
-emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out 
+$ ./a.out 
 10
 10 01010000000000000000000000000000 tiene 2 unos y 30 ceros 
 
-emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out 
+$ ./a.out 
 1024
 1024 00000000001000000000000000000000 tiene 1 unos y 31 ceros 
 
-emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out 
+ $ ./a.out 
 1001001
 1001001 10010100011000101111000000000000 tiene 10 unos y 22 ceros 
 
-emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out 
+$ ./a.out 
 2020201
 2020201 10010110110010110111100000000000 tiene 13 unos y 19 ceros 
 
-emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out 
+$ ./a.out 
 1010101001   
 1010101001 10010000110101110010110000111100 tiene 15 unos y 17 ceros 
 
-emmanuel@iec05:~/Projects/pEst/033ContarDigitosBinarios$ ./a.out 
+$ ./a.out 
 123456789
 123456789 10101000101100111101101011100000 tiene 16 unos y 16 ceros 
 ```
@@ -1154,4 +1154,23 @@ hen a new message arrives. Anywhere, and any time - for free.
 
 
 
+
+* **P31.** Usando ciclos generar los valores de 1 a 999. Escribir con palabras en español cada uno de los valores. 
+
+```
+    1: uno
+    2: dos
+    3: tres
+    4: cuatro
+    5: cinco
+    6: seis
+    7: siete
+    8: ocho
+
+  995: novecientos noventa y cinco
+  996: novecientos noventa y seis
+  997: novecientos noventa y siete
+  998: novecientos noventa y ocho
+  999: novecientos noventa y nueve
+```
 
