@@ -1156,7 +1156,7 @@ hen a new message arrives. Anywhere, and any time - for free.
 
 
 
-* **P31.** Usando ciclos generar los valores de 1 a 999. Escribir con palabras en español cada uno de los valores. 
+* **P31.** Usando ciclos generar los valores de 1 a 999. Escribir con palabras en español cada uno de los valores.  [archivo de salida](https://github.com/moiseserg/peUTM/blob/e7cdb408bf7682dcc4da3387eafaf395cc848483/funciones/numLetrasSalida.txt)
 
 ```
     1: uno
