@@ -1,5 +1,6 @@
 #ejercicios propuestos
 
+**Para Entregar**: 2, 11, 16, 17, 20, 21, 25, 26, 28, 31 (en equipos de máx 2)
 
 * **P01.** Calcular la suma de todos los números positivos enteros inferiores o igual a N (N>0) que son múltiplos de 3 o de 5.
 ```
