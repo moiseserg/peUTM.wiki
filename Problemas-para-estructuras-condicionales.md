@@ -76,6 +76,9 @@ Ingrese tres valores: 5 3 5
 
 Es un tríangulo isósceles!
 ```
+[https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2474](UVA 11479 is this the easiest problem )
+
+
 
 
 **P10.** Leer 3 números por teclado: a,b y c  mismos que corresponden a los coeficientes de una equación cuadrática de 2 grado. A partir de estos datos imprimir cuales quiera de los 3 casos: 
