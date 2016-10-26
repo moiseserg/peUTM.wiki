@@ -136,6 +136,34 @@ Otro ejemplo:
 
 
 
+* **P07. ** Secuencias saltarinas
+Una secuencia de *N* enteros se llama una secuencia saltarina si el valor absoluto de las diferencias entre elementos consecutivos toman todos los posibles valores desde 1 hasta N-1. 
+
+Por ejemplo, la secuencia de 4 enteros 1, 4, 2, 3 es una secuencia saltarina porque las diferencias absolutas son 3 (\|1-4\|=3), 2 y 1, respectivamente. 
+
+Por otro lado, la secuencia de 5 enteros 3, 1, 5, 1, 2 no es una secuencia saltarina porque las diferencias absolutas son 2, 4, 4 y 1, respectivamente, es decir, falta el número 3.
+ 
+Dado un número *N* y una secuencia de *N* números X<sub>1</sub>, ..., X<sub>N</sub> podemos decidir si esta secuencia es saltarina o, si no lo es.
+
+Especificación:
+La entrada consiste de un número entero *N*, que tendrá un valor entre 2 y 1000, seguido de *N* números enteros X<sub>1</sub>, X<sub>2</sub>, ..., X<sub>N</sub> cada uno con valor entre -999 y 999. El programa se detiene al encontrar {{math|''N'' =0 }}. La salida consiste en mostrar un mensaje diciendo si la secuencia es o no saltarina
+
+
+Ejemplos:
+```
+4 
+1 4 2 3
+La secuencia es saltarina
+
+5 
+1 4 2 -1 6
+La secuencia no es saltarina
+
+0
+```
+
+
+
 ## Problemas con recursividad
 
 * **P01.** Leer un número en base 10 y convertirlo a otra base usando recursividad
