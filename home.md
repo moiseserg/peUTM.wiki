@@ -24,3 +24,6 @@ Tabla de contenido
 * [[Problemas propuestos| https://github.com/moiseserg/peUTM/wiki/Ejercicios-para-ciclos#ejercicios-propuestos]]
 
 
+# [[Funciones]]
+[[Problemas propuestos| https://github.com/moiseserg/peUTM/wiki/Ejercicios-de-funciones#funciones-en-c]]
+
