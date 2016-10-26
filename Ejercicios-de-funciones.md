@@ -304,6 +304,28 @@ i u c i e i u r o n
 d n o s s c c t d u 
 ```
 
+Para facilitar las pruebas, lea los datos desde un archivo (redireccionamiento) donde la primer línea indica el número de cadenas que continuan en cada línea.
+
+```
+$ more vectorCadenas.in 
+10
+uno
+dos  
+trece
+cuatro
+cinco mil
+seis
+siete 
+ocho 
+nueve mil
+diez
+
+$ ./a.out < vectorCadenas.in 
+
+   Salida de su programa
+```
+
+
 * **P10.**  El siguiente es un código que hace uso de algunas funciones para manejo de cadenas
 usando la biblioteca de `string.h`, su trabajo es: sin usar la biblioteca de `string.h`, hacer
 las funciones necesarias para que dicho programa siga funcionando.
@@ -418,6 +440,65 @@ when
 
   **Nota:** use las funciones para manejo de cadenas de `<string.h>` (si lo considera). Tome en cuenta que  las palabras no tendrán una longitud mayor a 20 caracteres.
 
+
+* **P12.** Intersección de conjuntos
+
+Este programa deberá leer por teclado N que corresponde al los siguientes valores v<sub>0</sub>, v<sub>1</sub>, v<sub>2</sub>... v<sub>N</sub>. 
+Posteriormente leera otro número M que corresponde al los siguientes valores  v<sub>0</sub>, v<sub>1</sub>, v<sub>2</sub>... v<sub>M</sub>. 
+
+
+El programa deberá mostrar únicamente los números que están en ambos arreglos, es decir la intersección de ambos conjuntos. En la salida, los datos deberán estar ordenados de menor a mayor. 
+Tome en cuenta las siguientes suposiciones:
+
+
+* Los arreglos no están ordenados necesariamente.
+* El número de elementos del arreglo es como máximo 1000.
+* Los datos en los vectores de entrada no contienen elementos repetidos.
+
+Como ejemplo de entrada:
+```
+$ more entrada.in 
+6
+3 4 10 6 8 7
+9
+2 4 6 8 10 12 14 16 5
+```
+Al ejecutar el programa, la salida es:
+
+``` 
+$ ./a.out < entrada.in 
+4 6 8 10
+```
+
+
+
+* **P13.** Unión de conjuntos
+
+Este programa deberá leer por teclado N que corresponde al los siguientes valores v<sub>0</sub>, v<sub>1</sub>, v<sub>2</sub>... v<sub>N</sub>. 
+Posteriormente leera otro número M que corresponde al los siguientes valores v<sub>0</sub>, v<sub>1</sub>, v<sub>2</sub>... v<sub>M</sub>. 
+
+El programa deberá mostrar los números que están al menos uno de los dos arreglos, es decir la unión de ambos conjuntos. En la salida, los datos deberán estar ordenados de menor a mayor. 
+
+Tome en cuenta las siguientes suposiciones:
+* Los arreglos no están ordenados necesariamente.
+* El número de elementos del arreglo es como máximo 1000.
+* Los datos en los vectores de entrada no contienen elementos repetidos.
+
+Como ejemplo de entrada:
+```
+$ more entrada.in 
+6
+3 4 10 6 8 7
+9
+2 4 6 8 10 12 14 16 5 
+```
+
+ 
+Al ejecutar el programa, la salida es:
+```
+$ ./a.out < entrada.in 
+2 3 4 5 6 7 8 10 12 14 16
+```
 
 
 
