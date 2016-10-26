@@ -394,6 +394,8 @@ int main()
 [Código para descargar ](https://github.com/moiseserg/peUTM/blob/master/cadenasCaracteres/ejemploStringH.cpp)
 
 
+***
+
 * **P11.** El programa deberá reconocer de un texto todas las palabras y mostrarlas ordenadas en orden ascendente (A a Z).
 
 En el ejemplo del archivo de entrada se tiene un texto como el que se muestra.
@@ -441,6 +443,10 @@ when
   **Nota:** use las funciones para manejo de cadenas de `<string.h>` (si lo considera). Tome en cuenta que  las palabras no tendrán una longitud mayor a 20 caracteres.
 
 
+
+***
+
+
 * **P12.** Intersección de conjuntos
 
 Este programa deberá leer por teclado N que corresponde al los siguientes valores v<sub>0</sub>, v<sub>1</sub>, v<sub>2</sub>... v<sub>N</sub>. 
@@ -472,6 +478,10 @@ $ ./a.out < entrada.in
 
 
 
+***
+
+
+
 * **P13.** Unión de conjuntos
 
 Este programa deberá leer por teclado N que corresponde al los siguientes valores v<sub>0</sub>, v<sub>1</sub>, v<sub>2</sub>... v<sub>N</sub>. 
@@ -499,6 +509,15 @@ Al ejecutar el programa, la salida es:
 $ ./a.out < entrada.in 
 2 3 4 5 6 7 8 10 12 14 16
 ```
+
+
+
+***
+
+
+
+***
+
 
 
 
