@@ -332,9 +332,9 @@ int main()
 	puts(t3);
 
 	//longitud de la cadena
-	printf("La longitud de la cadena %s es %d \n", t1, strlen(t1));	
-	printf("La longitud de la cadena %s es %d \n", t2, strlen(t2));	
-	printf("La longitud de la cadena %s es %d \n", t3, strlen(t3));	
+	printf("La longitud de la cadena %s es %d \n", t1, (int)strlen(t1));	
+	printf("La longitud de la cadena %s es %d \n", t2, (int)strlen(t2));	
+	printf("La longitud de la cadena %s es %d \n", t3, (int)strlen(t3));	
 
 	
 	//orden alfabetico
@@ -369,6 +369,55 @@ int main()
 	return 0;
 }
 ```
+[Código para descargar ](https://github.com/moiseserg/peUTM/blob/master/cadenasCaracteres/ejemploStringH.cpp)
+
+
+* **P11.** El programa deberá reconocer de un texto todas las palabras y mostrarlas ordenadas en orden ascendente (A a Z).
+
+En el ejemplo del archivo de entrada se tiene un texto como el que se muestra.
+
+```
+$ more disney.in 
+Adventures in Disneyland
+
+Two blondes were going to Disneyland when they came to a fork in the
+road. The sign read: Disneyland Left.
+
+So they went home.
+
+```
+
+Al enviar dicho archivo como entrada a su programa deberá mostrar las  palabras encontradas (sin repetirlas) en orden ascendente.
+
+```
+./a.out < disney.in 
+a
+adventures
+blondes
+came
+disneyland
+fork
+going
+home
+in
+left
+read
+road
+sign
+so
+the
+they
+to
+two
+went
+were
+when
+```
+
+
+
+  **Nota:** use las funciones para manejo de cadenas de `<string.h>` (si lo considera). Tome en cuenta que  las palabras no tendrán una longitud mayor a 20 caracteres.
+
 
 
 
