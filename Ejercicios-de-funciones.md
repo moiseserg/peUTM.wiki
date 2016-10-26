@@ -146,8 +146,8 @@ Por otro lado, la secuencia de 5 enteros 3, 1, 5, 1, 2 no es una secuencia salta
 Dado un número *N* y una secuencia de *N* números X<sub>1</sub>, ..., X<sub>N</sub> podemos decidir si esta secuencia es saltarina o, si no lo es.
 
 Especificación:
-La entrada consiste de un número entero *N*, que tendrá un valor entre 2 y 1000, seguido de *N* números enteros X<sub>1</sub>, X<sub>2</sub>, ..., X<sub>N</sub> cada uno con valor entre -999 y 999. El programa se detiene al encontrar {{math|''N'' =0 }}. La salida consiste en mostrar un mensaje diciendo si la secuencia es o no saltarina
-
+La entrada consiste de un número entero *N*, que tendrá un valor entre 2 y 1000, seguido de *N* números enteros X<sub>1</sub>, X<sub>2</sub>, ..., X<sub>N</sub> cada uno con valor entre -999 y 999. El programa se detiene al encontrar <math display="block"> N = 0 </math>. La salida consiste en mostrar un mensaje diciendo si la secuencia es o no saltarina
+<math display="block">\text{geometric series:}\quad \sum_{i=0}^\infty 2^{-i}=2 </math>
 
 Ejemplos:
 ```
