@@ -76,7 +76,8 @@ Ingrese tres valores: 5 3 5
 
 Es un tríangulo isósceles!
 ```
-[https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2474](UVA 11479 is this the easiest problem )
+
+[UVA 11479 - Is this the easiest problem?](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=2474)
 
 
 
