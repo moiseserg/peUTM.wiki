@@ -155,11 +155,18 @@ Otro ejemplo:
 1000 (b10) = 33220 (b4)
 ```
 
+***
+
 * **P02.** La conjetura de Collatz se indica de la siguiente manera:
 Sea la siguiente operación, aplicable a cualquier número entero positivo:
-* Si el número es par, se divide entre 2.
-* Si el número es impar, se multiplica por 3 y se suma 1.
-Leer un número entero e imprimir los valores de la serie usando una función recursiva.
+
+a) Si el número es par, se divide entre 2.
+
+b) Si el número es impar, se multiplica por 3 y se suma 1.
+
+c) Detenerse cuando el valor es 1.
+
+Leer un número entero e imprimir los valores de la serie usando una *función recursiva*.
 
 ```
 17
@@ -174,4 +181,51 @@ Leer un número entero e imprimir los valores de la serie usando una función re
 ```
 22
 22 11 34 17 52 26 13 40 20 10 5 16 8 4 2 1 
+```
+
+* **P03.** Usar el algoritmo de euclides para calcular el máximo común divisor  de dos números enteros (ver pág 119 del libro de Estructuras de datos de Osvaldo Cairó, para los detalles)
+
+```
+2353 1651
+mcd es 13
+```
+
+```
+12 18
+mcd es 6
+```
+
+
+Encontrar el valor de f(x) que está dada como:
+
+```
+	f(0) = 0
+	f(x) = x + f(x-1)     para x>=0
+```
+
+por ejemplo para x=3
+
+```
+f(3) = 3 + f(2)
+f(2) = 2 + f(1)
+f(1) = 1 + f(0)
+f(0) = 0             <-- caso base
+```
+
+Nota: usar recursividad para este problema
+
+```
+2
+  suma = 3
+```
+
+
+```
+3
+  suma = 6
+```
+
+```
+10
+  suma = 55
 ```
