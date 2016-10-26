@@ -25,5 +25,6 @@ Tabla de contenido
 
 
 # [[Funciones]]
-[[Problemas propuestos| https://github.com/moiseserg/peUTM/wiki/Ejercicios-de-funciones#funciones-en-c]]
+* [[Problemas propuestos| https://github.com/moiseserg/peUTM/wiki/Ejercicios-de-funciones#funciones-en-c]]
+* [[Problemas propuestos con recursividad| https://github.com/moiseserg/peUTM/wiki/Ejercicios-de-funciones#problemas-con-recursividad]]
 
