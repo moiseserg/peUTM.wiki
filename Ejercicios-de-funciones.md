@@ -12,7 +12,7 @@ El producto es  300
 ***
 
 
-* **P02. ** Calcular X<sup>n</sup> usando multiplicaciones.
+* **P02.** Calcular X<sup>n</sup> usando multiplicaciones.
 Escriba una función que reciba dos números enteros positivos y calcule X<sup>n</sup> usando la función de multiplicaciones del ejercicio anterior.  Desde la función principal lea con el formato *Valor ^ exponente*, e invoque a la función para calcular la potencia. 
 
 ```
@@ -26,7 +26,7 @@ Respuesta 512
 
 ***
 
-* **P03. **  Ingresar un valor entero (entre 0 y 999) e imprimir el valor en palabras. Usar funciones a) Unidades, b) decenas, c) centenas  y otras funciones que considere para casos especiales como el once, doce, ...
+* **P03.**  Ingresar un valor entero (entre 0 y 999) e imprimir el valor en palabras. Usar funciones a) Unidades, b) decenas, c) centenas  y otras funciones que considere para casos especiales como el once, doce, ...
 
 En la función principal únicamente haga la lectura y cálculos que requiera y la(s) llamada(s) a la(s) función(es) que impriman lo solicitado.
 
@@ -41,7 +41,7 @@ En la función principal únicamente haga la lectura y cálculos que requiera y 
 
 ***
 
-* **P04. **  Leer desde un archivo redireccionado una lista de fracciones (cualquier cantidad de parejas de números hasta llegar al final de archivo). Calcule e imprima  la suma de las fracciones en formato reducido:
+* **P04.**  Leer desde un archivo redireccionado una lista de fracciones (cualquier cantidad de parejas de números hasta llegar al final de archivo). Calcule e imprima  la suma de las fracciones en formato reducido:
 
 Por ejemplo suponga que el archivo a redireccionar tiene las siguientes parejas de fracciones:
 ```
@@ -69,7 +69,7 @@ siendo este el resultado esperado.
 
 ***
 
-* **P05. ** Operaciones con números complejos
+* **P05.** Operaciones con números complejos
 Se pedirán 2 números complejos, es decir 2 parejas de números. Todos los operandos son de tipo double. El programa toma los dos números complejos y muestra el resultado de la realización de las 4 operaciones básicas: suma, resta, multiplicación y división. 
 
 Por ejemplo para suma puede hacer la siguiente función: 
@@ -104,7 +104,7 @@ Otro ejemplo de ejecución:
 
 *** 
 
-* **P06. **   Evaluación de polinomios, el programa debe recibir un valor para la variable **X**, el grado del polinomio **G** y la lista de coeficientes que conforman el polinomio.
+* **P06.**   Evaluación de polinomios, el programa debe recibir un valor para la variable **X**, el grado del polinomio **G** y la lista de coeficientes que conforman el polinomio.
 
 
 | Elemento | Descripción |
@@ -138,7 +138,7 @@ Otro ejemplo:
 
 ## Problemas con recursividad
 
-Leer un número en base 10 y convertirlo a otra base usando recursividad
+* **P01.** Leer un número en base 10 y convertirlo a otra base usando recursividad
 ```
 10101
 10101 (b10) = 2775 (b16)
@@ -155,7 +155,7 @@ Leer un número en base 10 y convertirlo a otra base usando recursividad
 1000 (b10) = 33220 (b4)
 ```
 
-La conjetura de Collatz se indica de la siguiente manera:
+* **P02.** La conjetura de Collatz se indica de la siguiente manera:
 Sea la siguiente operación, aplicable a cualquier número entero positivo:
 * Si el número es par, se divide entre 2.
 * Si el número es impar, se multiplica por 3 y se suma 1.
