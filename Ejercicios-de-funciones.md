@@ -1,6 +1,6 @@
 # Funciones en C
 
-* **P01. ** Productos usando sumas. Escriba una función que reciba dos números enteros positivos y regrese el producto de ambos. El producto debe ser calculado usando exclusivamente sumas. Desde la función principal lea con el formato *valor1 * valor2*, e invoque a la función para calcular el producto. 
+* **P01.** Productos usando sumas. Escriba una función que reciba dos números enteros positivos y regrese el producto de ambos. El producto debe ser calculado usando exclusivamente sumas. Desde la función principal lea con el formato *valor1 * valor2*, e invoque a la función para calcular el producto. 
 
 ``` 
 8 * 9
@@ -106,12 +106,15 @@ Otro ejemplo de ejecución:
 
 * **P06. **   Evaluación de polinomios, el programa debe recibir un valor para la variable **X**, el grado del polinomio **G** y la lista de coeficientes que conforman el polinomio.
 
-* X            = valor de X en el polinomio
-* G            = grado del polinomio (recuerde que un polinomio grado 2  tiene 3 coeficientes: a0 + a1 * x + a2  x^2  
-* Coeficientes = Coeficientes del polinomio empezando por el coeficiente de grado mayor (G+1 coeficientes)
 
+| Elemento | Descripción |
+| :----: |  -----  |
+| X            | valor de X en el polinomio |
+| G            | grado del polinomio (recuerde que un polinomio grado 2  tiene 3 coeficientes: a0 + a1 * x + a2  x^2  |
+| Coeficientes | Coeficientes del polinomio empezando por el coeficiente de grado mayor (G+1 coeficientes)| 
  
-En el siguiente ejemplo se muestra la salida y los productos que deben ser generados en cada paso para evaluar el polinomio.
+
+En el siguiente ejemplo se muestra en las primeras 3 líneas la entrada, y enseguida, la salida con los productos que deben ser generados en cada paso para evaluar el polinomio.
 ```
 2.0
 4
@@ -131,3 +134,44 @@ Otro ejemplo:
 1521.0000000
 ```
 
+
+
+## Problemas con recursividad
+
+Leer un número en base 10 y convertirlo a otra base usando recursividad
+```
+10101
+10101 (b10) = 2775 (b16)
+```
+
+
+```
+1024
+1024 (b10) = 400 (b16)
+```
+
+```
+1000
+1000 (b10) = 33220 (b4)
+```
+
+La conjetura de Collatz se indica de la siguiente manera:
+Sea la siguiente operación, aplicable a cualquier número entero positivo:
+* Si el número es par, se divide entre 2.
+* Si el número es impar, se multiplica por 3 y se suma 1.
+Leer un número entero e imprimir los valores de la serie usando una función recursiva.
+
+```
+17
+17 52 26 13 40 20 10 5 16 8 4 2 1 
+```
+
+```
+5
+5 16 8 4 2 1 
+```
+
+```
+22
+22 11 34 17 52 26 13 40 20 10 5 16 8 4 2 1 
+```
