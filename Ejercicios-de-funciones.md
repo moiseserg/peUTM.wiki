@@ -68,3 +68,66 @@ siendo este el resultado esperado.
 
 
 ***
+
+* **P05. ** Operaciones con números complejos
+Se pedirán 2 números complejos, es decir 2 parejas de números. Todos los operandos son de tipo double. El programa toma los dos números complejos y muestra el resultado de la realización de las 4 operaciones básicas: suma, resta, multiplicación y división. 
+
+Por ejemplo para suma puede hacer la siguiente función: 
+
+```C
+void suma( double r[2], double a[], double b[] )
+{
+  /*  código para la suma ...  r = a+b*/
+}
+```
+
+Un ejemplo de ejecución
+
+```
+1 2
+1 2
+(1.000 + 2.000i) + (1.000 + 2.000i) = (2.000 + 4.000i)
+(1.000 + 2.000i) - (1.000 + 2.000i) = (0.000 + 0.000i)
+(1.000 + 2.000i) * (1.000 + 2.000i) = (-3.000 + 4.000i)
+(1.000 + 2.000i) / (1.000 + 2.000i) = (1.000 + 0.000i)
+```
+
+Otro ejemplo de ejecución:
+```
+2 4
+1 2
+(2.000 + 4.000i) + (1.000 + 2.000i) = (3.000 + 6.000i)
+(2.000 + 4.000i) - (1.000 + 2.000i) = (1.000 + 2.000i)
+(2.000 + 4.000i) * (1.000 + 2.000i) = (-6.000 + 8.000i)
+(2.000 + 4.000i) / (1.000 + 2.000i) = (2.000 + 0.000i)
+```
+
+*** 
+
+* **P06. **   Evaluación de polinomios, el programa debe recibir un valor para la variable **X**, el grado del polinomio **G** y la lista de coeficientes que conforman el polinomio.
+
+* X            = valor de X en el polinomio
+* G            = grado del polinomio (recuerde que un polinomio grado 2  tiene 3 coeficientes: a0 + a1 * x + a2  x^2  
+* Coeficientes = Coeficientes del polinomio empezando por el coeficiente de grado mayor (G+1 coeficientes)
+
+ 
+En el siguiente ejemplo se muestra la salida y los productos que deben ser generados en cada paso para evaluar el polinomio.
+```
+2.0
+4
+1 1 1 1 1
+
+[0] 1.00 * 1.00   [1] 2.00 * 1.00    [2] 4.00 * 1.00    [3] 8.00 * 1.00    [4] 16.00 * 1.00 
+31.00000000
+```
+
+
+Otro ejemplo:
+```
+10.0
+3
+1.5 0 2.0 1
+[0] 1.00 * 1.00   [1] 10.00 * 2.00     [2] 100.00 * 0.00    [3] 1000.00 * 1.50 
+1521.0000000
+```
+
