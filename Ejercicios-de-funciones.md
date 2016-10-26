@@ -134,9 +134,9 @@ Otro ejemplo:
 1521.0000000
 ```
 
+***
 
-
-* **P07. ** Secuencias saltarinas
+* **P07.** Secuencias saltarinas
 Una secuencia de *N* enteros se llama una secuencia saltarina si el valor absoluto de las diferencias entre elementos consecutivos toman todos los posibles valores desde 1 hasta N-1. 
 
 Por ejemplo, la secuencia de 4 enteros 1, 4, 2, 3 es una secuencia saltarina porque las diferencias absolutas son 3 (\|1-4\|=3), 2 y 1, respectivamente. 
@@ -149,7 +149,7 @@ Especificación:
 La entrada consiste de un número entero *N*, que tendrá un valor entre 2 y 1000, seguido de *N* números enteros X<sub>1</sub>, X<sub>2</sub>, ..., X<sub>N</sub> cada uno con valor entre -999 y 999. El programa se detiene al encontrar   N = 0 . La salida consiste en mostrar un mensaje diciendo si la secuencia es o no saltarina
 
 
-Ejemplos:
+Ejemplo de ejecución:
 ```
 4 
 1 4 2 3
@@ -161,6 +161,148 @@ La secuencia no es saltarina
 
 0
 ```
+
+***
+
+
+* **P08.** Multiplicación de matrices.
+Este programa deberá leer por teclado N que corresponde al número de filas y de columnas para dos matrices de *N x N*, que leerá enseguida. El programa deberá mostrar el resultado de multiplicar las dos matrices. 
+
+Ejemplo de ejecución:
+```
+3
+
+1 0 0
+0 1 0
+0 0 1
+
+1 2 3
+4 5 6
+7 8 9
+
+Resultado:
+1 2 3
+4 5 6
+7 8 9
+```
+Otro  ejemplo de entrada:
+
+```
+3
+
+1 0 0
+0 2 0
+0 0 3
+
+1 2 3
+4 5 6
+7 8 9
+
+Resultado
+ 1  2   3
+ 8 10  12
+21 24  27
+```
+
+***
+
+Este programa deberá leer un arreglo de cadenas, que podemos verlo como una matriz de caracteres:
+
+```C
+#include <stdio.h>
+#define C 10
+#define F 10
+
+int main(){
+ char palabras[F][C];
+ int i;
+
+ for(i=0; i<F; i++)
+ gets(palabras[i]); 
+
+ for(i=0; i<F; i++)
+ printf("%s\n", palabras[i]);
+        return 0;
+}
+```
+
+Como se puede ver en el ejemplo, `palabras[i]`, es "como si fuera una variable" sólo que deben verlo como un arreglo de variables donde cada variable administra una cadena.
+
+El problema consiste en leer *N* cadenas, todas las cadenas a lo más son de *C* caracteres. y deberán imprimirlas como se muestra en el ejemplo:
+
+Considere:
+
+| 3<F<50 |    numero de lineas de texto|
+| 3<C<50 |    (numero de caracteres en cada línea |
+
+Las cadenas se leerán desde la entrada estándar  donde la primer línea indica el número de cadenas que se leerán enseguida. Ver el siguiente ejemplo:
+
+Ejemplo de entrada
+```
+10
+uno
+dos  
+trece
+cuatro
+cinco mil
+seis
+siete 
+ocho 
+nueve mil
+diez
+```
+
+
+Salida para el ejemplo:
+```
+Texto de arriba hacia abajo 
+u d t c c s s o n d 
+n o r u i e i c u i 
+o s e a n i e h e e 
+    c t c s t o v z 
+    e r o   e   e   
+      o             
+        m       m   
+        i       i   
+        l       l   
+                    
+Texto de arriba hacia abajo (invertido) 
+d n o s s c c t d u 
+i u c i e i u r o n 
+e e h e i n a e s o 
+z v o t s c t c     
+  e   e   o r e     
+            o       
+  m       m         
+  i       i         
+  l       l         
+                    
+Texto de abajo hacia arriba 
+                    
+        l       l   
+        i       i   
+        m       m   
+      o             
+    e r o   e   e   
+    c t c s t o v z 
+o s e a n i e h e e 
+n o r u i e i c u i 
+u d t c c s s o n d 
+
+Texto de abajo hacia arriba (invertido) 
+                    
+  l       l         
+  i       i         
+  m       m         
+            o       
+  e   e   o r e     
+z v o t s c t c     
+e e h e i n a e s o 
+i u c i e i u r o n 
+d n o s s c c t d u 
+```
+
+
 
 
 
