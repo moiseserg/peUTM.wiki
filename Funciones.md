@@ -316,5 +316,63 @@ Después de llamar a la función: 1
 
 Al inicio del `main` se imprime el valor de la variable `a`: `Antes de llamar a la función 1` . Se puede apreciar que la función recibe `a=1`,  al inicio de la función se  imprime el valor `Antes de incrementar  1 (dentro de la función)` y lo incrementa, para después imprimirlo nuevamente con su nuevo valor `Después de incrementar 2 (dentro de la función)`.
 
-Después de ejecutar la función se vuelve a imprimir la variable original desde el `main`, mostrando que aunque el valor de la variable cambio dentro de la función, ésta se perdió al ser una copia, sin afectar el valor original en el `main`.
+Después de ejecutar la función se vuelve a imprimir la variable original desde el `main`, mostrando que aunque el valor de la variable cambio dentro de la función, ésta se perdió al ser una copia, sin afectar el valor original en el `main`, generando el mensaje: `Después de llamar a la función: 1`.
 
+
+Ejemplos de paso por valor:
+
+```C
+int valorRomano(char c){
+  /// código que depende de la variable c
+}
+```
+
+```C
+void imprimeSecuencia(int n){
+ /// código que depende de la variable n
+}
+```
+
+***
+
+## Paso por referencia de una variable
+
+Tomando el siguiente ejemplo:
+
+```C
+void porReferencia(int *a){
+	printf("Antes de incrementar:  %d (dentro de la función)\n", *a);
+	(*a)++;
+	printf("Después de incrementar: %d (dentro de la función)\n", *a);
+}
+int main(){
+	int a = 1;
+	printf("Antes de llamar a la función: %d\n",a);
+	porReferencia(&a);
+	printf("Después de llamar a la función: %d\n", a);
+
+}
+```
+
+Su ejecución es:
+```
+./pasoPorReferencia 
+Antes de llamar a la función: 1
+Antes de incrementar:  1 (dentro de la función)
+Después de incrementar: 2 (dentro de la función)
+Después de llamar a la función: 2
+```
+
+***
+
+## Los vectores y matrices se pasan por referencia
+
+. . . . 
+
+Ejemplos de paso por referencia:
+ 
+```C
+int getArabigo(char r[]); 
+  /// código que depende de la variable r
+}
+```
