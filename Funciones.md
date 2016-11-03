@@ -122,3 +122,31 @@ Dame un número  9
  29 30 31 32 33 34 35 36
  37 38 39 40 41 42 43 44 45
 ```
+
+
+### Análisis del problema
+
+Se propone analizar el problema identificando el primer y último valor en cada línea. Analizando el valor inicial:
+
+```
+1
+2
+4
+7
+11
+16
+22
+29
+37
+```
+Se aprecian las diferencias entre el primer y segundo valor como 1 (2-1 = 1), entre el segundo y tercero como 2 (4-2=2), entre el tercer y cuarto valor como 3 (7-4 = 3), ...
+
+De manera análoga, las diferencias respectivas para los valores finales son:
+* 3-1  = 2
+* 6-3 = 3
+* 10 -6 = 4
+* 15-10 = 5
+* etc.
+
+Por lo que se puede escribir un ciclo de la siguiente manera:
+
