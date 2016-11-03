@@ -150,3 +150,13 @@ De manera análoga, las diferencias respectivas para los valores finales son:
 
 Por lo que se puede escribir un ciclo de la siguiente manera:
 
+
+int main(){
+ 	int i, j, n, incI, incJ;
+ 	scanf("%d", &n);
+
+ 	for( i=1, j= 1, incI=1, incJ=2; 
+ 		n>0; 
+ 		i+= incI, j+=incJ, incI++, incJ++, n--  )
+ 		imprimeIniFin(i, j);
+}
