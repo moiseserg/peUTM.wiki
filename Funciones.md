@@ -277,6 +277,6 @@ int getArabigo(char r[]){
 ¿Qué pasa con el último caracter?, ¿con quien se compara?, ¿Por qué funciona, aún con ese caso particular?
 
 
-Aquí el  [https://github.com/moiseserg/peUTM/blob/master/funciones/conVectores/romanosArabigos.cpp](código completo)
+Aquí el  [código completo](https://github.com/moiseserg/peUTM/blob/master/funciones/conVectores/romanosArabigos.cpp)
 
 
