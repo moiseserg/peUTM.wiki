@@ -83,6 +83,8 @@ void imprimeIniFin(int ini, int fin){
 }
 ```
 
+## Función que imprime una secuencia de números desde un valor inicial hasta otro final
+
 Note que ahora se usan dos parámetros: `ini` y `fin`, éstos indican el inicio y final de la secuencia, una llamada desde el main sería:
 
 ```C
@@ -150,6 +152,36 @@ De manera análoga, las diferencias respectivas para los valores finales son:
 
 Por lo que se puede escribir un ciclo de la siguiente manera:
 
+```C
+int main(){
+ 	int i, j, n, incI, incJ;
+ 	scanf("%d", &n);
+
+ 	for( i=1, j= 1, incI=1, incJ=2; 
+ 		n>0; 
+ 		i+= incI, j+=incJ, incI++, incJ++, n--  )
+ 		imprimeIniFin(i, j);
+}
+```
+
+Donde:
+* **i** es la variable que controla el valor inicial de la línea en cada iteración. **i** cambia en incrementos controlados por **incI**. Su primer valor es 1.
+* **j** es la variable que controla el valor final de la línea en cada iteración. **j** cambia en incrementos controlados por **incJ**. Su primer valor también es 1.
+* **incI** tiene como **valor inicial 1**, la segunda vez debe valer 2, etc. 
+* **incJ** tiene como **valor inicial 2**, la segunda vez debe valer 3, etc.
+
+El programa completo es:
+
+
+```C
+#include <stdio.h>
+
+void imprimeIniFin(int ini, int fin){
+  int i;
+  for(i = ini ; i <= fin ;  i++)
+     printf("%4d", i);
+  printf("\n");
+}
 
 int main(){
  	int i, j, n, incI, incJ;
@@ -160,3 +192,91 @@ int main(){
  		i+= incI, j+=incJ, incI++, incJ++, n--  )
  		imprimeIniFin(i, j);
 }
+```
+
+Algunas ejecuciones:
+```
+5
+   1
+   2   3
+   4   5   6
+   7   8   9  10
+  11  12  13  14  15
+
+7
+   1
+   2   3
+   4   5   6
+   7   8   9  10
+  11  12  13  14  15
+  16  17  18  19  20  21
+  22  23  24  25  26  27  28
+```
+
+## Función que toma un número romano y lo muestra en arábigo.
+
+Se simplifica el problema si se realiza una función que reciba como parámetro un valor entero `char c`. Dependiendo de `c`, se deberá generar un valor entero que corresponde con la letra identificada, y 0 en caso de que sea inválido.
+
+```C
+int valorRomano(char c){
+	
+	switch(c){
+		case 'I': return 1;
+		case 'V': return 5;
+		case 'X': return 10;
+		case 'L': return 50;
+		case 'C': return 100;
+		case 'D': return 500;
+		case 'M': return 1000;		
+	}
+	return 0;
+}
+``` 
+
+Usando la función `valorRomano(char c)` se puede obtener caracter a caracter de alguna función, por ejemplo denominada:
+
+```C
+int getArabigo(char r[]);
+```
+
+ésta recibe una cadena de caracteres y regresa un valor entero. En este problema es importante observar que si el valor de la letra que está a la derecha es menor que el valor del caracter actual, entonces el valor se está restando en lugar de sumarse, como se haría en el caso contrario.
+
+Por lo que hay que recorrer caracter a caracter de la cadena:
+
+
+```C 
+for( i=0; r[i]!='\0' ; i++){
+///////
+}
+```
+
+y dependiendo del valor que está a la derecha tomar la decisión de sumar o restar:
+
+```C 
+if(valorRomano(r[i])<valorRomano(r[i+1]))
+   suma -= valorRomano(r[i]);
+else
+   suma += valorRomano(r[i]); 
+```
+
+La función completa se muestra a continuación.
+
+```C
+int getArabigo(char r[]){
+	int i, suma=0;
+	
+	for( i=0; r[i]!='\0' ; i++)
+		if(valorRomano(r[i])<valorRomano(r[i+1]))
+			suma -= valorRomano(r[i]);
+		else
+			suma += valorRomano(r[i]);
+
+	return suma;
+}
+```
+¿Qué pasa con el último caracter?, ¿con quien se compara?, ¿Por qué funciona, aún con ese caso particular?
+
+
+Aquí el  [https://github.com/moiseserg/peUTM/blob/master/funciones/conVectores/romanosArabigos.cpp](código completo)
+
+
