@@ -280,3 +280,41 @@ int getArabigo(char r[]){
 Aquí el  [código completo](https://github.com/moiseserg/peUTM/blob/master/funciones/conVectores/romanosArabigos.cpp)
 
 
+# Paso por valor y por referencia
+
+En las funciones se pueden enviar variables por valor o por referencia. Cuando se hace paso por valor se crea una copia en una variable  temporal (mientras se ejecuta la función) del valor que se envía a la función desde la llamada. En el paso por referencia se envía realmente la dirección donde está la variable original de manera física.
+
+Ejemplo de paso por valor:
+
+
+```C
+#include <stdio.h>
+
+void porValor(int a){
+	printf("Antes de incrementar:  %d (dentro de la función)\n", a);
+	a++;
+	printf("Después de incrementar: %d (dentro de la función)\n", a);
+}
+
+int main(){
+	int a = 1;
+	printf("Antes de llamar a la función: %d\n",a);
+	porValor(a);
+	printf("Después de llamar a la función: %d\n", a);
+
+}
+```
+
+Ejecución del código anterior:
+```
+./pasoPorValor 
+Antes de llamar a la función: 1
+Antes de incrementar:  1 (dentro de la función)
+Después de incrementar: 2 (dentro de la función)
+Después de llamar a la función: 1
+```
+
+Al inicio del `main` se imprime el valor de la variable `a`: `Antes de llamar a la función 1` . Se puede apreciar que la función recibe `a=1`,  al inicio de la función se  imprime el valor `Antes de incrementar  1 (dentro de la función)` y lo incrementa, para después imprimirlo nuevamente con su nuevo valor `Después de incrementar 2 (dentro de la función)`.
+
+Después de ejecutar la función se vuelve a imprimir la variable original desde el `main`, mostrando que aunque el valor de la variable cambio dentro de la función, ésta se perdió al ser una copia, sin afectar el valor original en el `main`.
+
