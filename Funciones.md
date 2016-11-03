@@ -17,12 +17,7 @@ int main(){
 }
 ```
 
-Analizando por partes, el siguiente fragmento de código tiene la declaración de la función, en donde podemos encontrar:
-* El tipo de dato retornado por la función:  **void**  - que significa que no regresa valores.
-* Nombre de la función: **hola** -  se sugiere que sea un nombre con información acerca de lo que hace la función y usando la notación camellCase; es decir,  todas las letras en minúsculas excepto la primer letra de cada paralabra intermedia como: holaMundo, calcularPrimos, sumaNumeros, etc.
-* Lista de parámetros encerrados en paréntesis:  en este caso los paréntesis al no tener una lista, no recibe parámetros.
-
-
+Analizando por partes, el siguiente fragmento de código tiene la declaración de la función **hola**
 
 
 ```C  
@@ -30,4 +25,11 @@ void hola(){
   printf("Hola funciones en C\n");
 }
 ```
+
+en donde podemos encontrar:
+* El tipo de dato retornado por la función:  **void**  - que significa que no regresa valores.
+* Nombre de la función: **hola** -  se sugiere que sea un nombre con información acerca de lo que hace la función y usando la notación camellCase; es decir,  todas las letras en minúsculas excepto la primer letra de cada paralabra intermedia como: holaMundo, calcularPrimos, sumaNumeros, etc.
+* Lista de parámetros encerrados en paréntesis:  en este caso los paréntesis al no tener una lista, no recibe parámetros.
+
+
 
