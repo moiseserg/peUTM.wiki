@@ -1,3 +1,5 @@
+# Juego del gato
+
 El problema consiste en desarrollar un programa que funcione como jugador 1 (el primero en tirar siempre) en el juego del Gato. El usuario será en todos los casos el jugador 2 (el segundo en tirar y por lo tanto tendrá turnos pares).
 
 El tablero es modelado con una matriz de 3 x 3.  Al tirar al inicio el jugador 1, podría tener un escenario como el siguiente.
@@ -10,6 +12,7 @@ El tablero es modelado con una matriz de 3 x 3.  Al tirar al inicio el jugador 1
 | fil 3|         |         |         |
 
 Note que si el jugador 1 siempre tira primero se reduce el número de jugadas. Para facilitar el problema considere que siempre tirará en el mismo lugar la primera vez.
+  
 
 En este punto se deberá pedir al usuario que haga su tirada. Se pueden enumerar las casillas (1,2,3, ... 9) o pedirlas por coordenadas (filas-columnas, o X-Y, esa parte es libre). En este punto existen 8 posibles escenarios:
 
@@ -98,6 +101,7 @@ Note que en este caso el jugador 2 aún tiene 4 posibles escenarios, en donde el
 
 Note que existen  8x6x4x2  posibles escenarios a validar. A este sencillo análisis se le llama <b> análisis de complejidad</b>, para esto existen cursos más avanzados donde se revisará a detalle.
 
+***
 En resumen, el programa deberá considerar:
 
 * Manejo de matrices y funciones (se recomienda para abstraer los escenarios y las respuestas posibles)
