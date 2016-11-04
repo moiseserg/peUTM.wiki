@@ -106,10 +106,10 @@ Es un tríangulo isósceles!
 
 
 
-**P10.** Leer 3 números por teclado: a,b y c  mismos que corresponden a los coeficientes de una equación cuadrática de 2 grado. A partir de estos datos imprimir cuales quiera de los 3 casos: 
-*  2 raíces 
+**P10.** Leer 3 números por teclado: a,b y c  mismos que corresponden a los coeficientes de una equación cuadrática de 2 grado. A partir de estos datos imprimir cualesquiera de los 3 casos: 
+*  2 raíces en los reales
 *  1 raíz 
-*  No existe raíz entera
+*  2 raíces en los imaginarios
 ```
 Ingrese a, b y c: 1.0  0.0  -1
 
