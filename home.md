@@ -28,3 +28,6 @@ Tabla de contenido
 * [[Problemas propuestos| https://github.com/moiseserg/peUTM/wiki/Ejercicios-de-funciones#funciones-en-c]]
 * [[Problemas propuestos con recursividad| https://github.com/moiseserg/peUTM/wiki/Ejercicios-de-funciones#problemas-con-recursividad]]
 * [[ Proyecto 01: juego del gato | https://github.com/moiseserg/peUTM/wiki/Proyecto-01.-Gato#juego-del-gato]]
+
+
+# Liga de calificaciones: [[ Link | https://drive.google.com/open?id=1vZj4WW4jJB_ww-QMRqtp0FMRheluzHFh40fHdYoRzuc ]]
