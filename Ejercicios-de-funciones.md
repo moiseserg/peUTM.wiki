@@ -597,6 +597,11 @@ f(1) = 1 + f(0)
 f(0) = 0             <-- caso base
 ```
 
+En la siguiente imagen se aprecia la recursividad para calcular fibonacci de 6  **f(6)**.
+![Fibonacci de 6](https://github.com/moiseserg/peUTM/blob/master/images/fibo6.png)
+
+
+
 Nota: usar recursividad para este problema
 
 ```
@@ -614,6 +619,7 @@ Nota: usar recursividad para este problema
 10
   suma = 55
 ```
+
 
 
 
