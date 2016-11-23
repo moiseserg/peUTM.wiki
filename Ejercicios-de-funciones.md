@@ -614,3 +614,7 @@ Nota: usar recursividad para este problema
 10
   suma = 55
 ```
+
+
+
+* **P04.** Combinaciones sin repetición:  [ver liga](http://www.sangakoo.com/es/temas/combinaciones-sin-repeticion)
