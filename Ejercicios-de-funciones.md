@@ -618,3 +618,13 @@ Nota: usar recursividad para este problema
 
 
 * **P04.** Combinaciones sin repetición:  [ver liga](http://www.sangakoo.com/es/temas/combinaciones-sin-repeticion)
+
+Las combinaciones sin repetición de *n* elementos tomados de *k*  en *k* son los diferentes grupos de  *k* elementos que se pueden formar a partir de estos *n*  elementos, de modo que dos grupos se diferencian solamente si tienen elementos distintos (es decir, no importa el orden). Se representan por *C<sub>n,k</sub>*
+Que puede calcularse con la siguiente expresión:
+
+![formula combinatoria](https://github.com/moiseserg/peUTM/blob/master/images/formulaCombinatoria.png)
+
+
+El problema consiste en calcular los coeficientes de la fórmula de combinatoria usando recursividad, tome como referencia la siguiente ilustración:
+
+![combinatoria](https://github.com/moiseserg/peUTM/blob/master/images/combinatoria.png)
