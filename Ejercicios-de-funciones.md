@@ -684,5 +684,94 @@ La función deberá regresar 1 si ambos vectores contienen los mismos elementos.
 
 
 
+* **P14**  Programar un algoritmo recursivo que permita hacer la división por restas sucesivas.
+
+``` 
+    int division (int a, int b)
+    {
+	if(b > a) return 0;
+	else
+	    return division(?, ?) + ?;
+    }
+```
+
+* **P15**  Programar un algoritmo recursivo que permita invertir un número. Ejemplo: Entrada: 123 Salida: 321
 
 
+``` 
+     int invertir (int n)
+    {
+	if (n < 10)         //caso base
+	    return n;
+	else
+	    return (?) + invertir (?  ) * 10;
+    }
+```
+
+
+* **P16**   Programar un algoritmo recursivo que permita hacer una multiplicación, utilizando el método Ruso.
+[Link](https://es.wikipedia.org/wiki/Multiplicaci%C3%B3n_por_duplicaci%C3%B3n)
+
+``` 
+     int mult_rusa(int A, int B)
+    { 
+        if(A==1){
+	    return (B);
+	}
+	if(A%2!=0){
+	     return(B+mult_rusa( A/2 , B*2));
+	}	 
+	return(mult_rusa( A/2 , B*2));	                                
+    } 
+```
+
+
+
+
+
+* **P17**    Programar un algoritmo recursivo que determine si un número es impar utilizando recursividad cruzada.
+
+``` 
+      int esPar(int n){
+		if(n==0) 
+                     return 1;		
+                return impar(n-1);
+	}
+ 
+	int esImpar(int n){
+		if(n==0) 
+                    return 0;
+		return par(n-1);
+	}
+```
+
+
+
+
+
+* **P18**   Programar un algoritmo recursivo que permita sumar todos los elementos de una matriz de *nxm*.
+
+
+
+
+* **P19**   Programar un algoritmo recursivo que permita generar la siguiente matriz:
+
+``` 
+0 0 0 0 1
+0 0 0 1 2
+0 0 1 2 3
+0 1 2 3 4
+1 2 3 4 5   
+```
+
+
+
+* **P20**   Programar un algoritmo recursivo que permita generar la siguiente matriz:
+
+``` 
+1 1 1 1 1
+1 2 2 2 2
+1 2 4 4 4
+1 2 4 8 8
+1 2 4 8 16  
+```
