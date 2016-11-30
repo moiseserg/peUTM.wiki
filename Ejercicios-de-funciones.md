@@ -642,6 +642,7 @@ El problema consiste en calcular los coeficientes de la fórmula de combinatoria
 * strncpy
 * strcmp
 * strlen
+* strtok
 
 
 * **P06.** Escribir un programa que calcule las siguientes sumatorias usando para cada una, una función recursiva. Las fórmulas a la derecha serán usadas para comprobar sus resultados.
@@ -649,6 +650,11 @@ El problema consiste en calcular los coeficientes de la fórmula de combinatoria
 ![sumatorias](https://github.com/moiseserg/peUTM/blob/master/images/sumatorias.png)
 
 
+* **P07** Conteo de manchas
+
+Escriba un programa que dada una matriz con valores en binario, calcule y muestre el grupo más grande de valores, considerando una 4-vecindad.
+
+![conteo](https://github.com/moiseserg/peUTM/blob/master/images/conteo.png)
 
 
 
