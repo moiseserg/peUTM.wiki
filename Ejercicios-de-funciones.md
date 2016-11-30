@@ -634,3 +634,22 @@ Que puede calcularse con la siguiente expresión:
 El problema consiste en calcular los coeficientes de la fórmula de combinatoria usando recursividad, tome como referencia la siguiente ilustración:
 
 ![combinatoria](https://github.com/moiseserg/peUTM/blob/master/images/combinatoria.png)
+
+
+* **P05.** Escribir de manera recursiva las siguientes funciones de cadenas y hacer un programa que muestre su uso:
+* strcat
+* strcpy
+* strncpy
+* strcmp
+* strlen
+
+
+* **P06.** Escribir un programa que calcule las siguientes sumatorias usando para cada una, una función recursiva. Las fórmulas a la derecha serán usadas para comprobar sus resultados.
+
+![sumatorias](https://github.com/moiseserg/peUTM/blob/master/images/sumatorias.png)
+
+
+
+
+
+
