@@ -649,6 +649,7 @@ El problema consiste en calcular los coeficientes de la fórmula de combinatoria
 
 ![sumatorias](https://github.com/moiseserg/peUTM/blob/master/images/sumatorias.png)
 
+Introducir un valor para **n** por teclado, y ejecutar cada una de las cuatro funciones por separado para calcular y mostrar las sumatorias, respectivamente. Sugerencia para mejorar el ejercicio: para calcular las potencias usar exponenciación rápida (**P09**).
 
 * **P07** Conteo de manchas
 
@@ -735,17 +736,17 @@ La función deberá regresar 1 si ambos vectores contienen los mismos elementos.
       int esPar(int n){
 		if(n==0) 
                      return 1;		
-                return impar(n-1);
+                return esImpar(n-1);
 	}
  
 	int esImpar(int n){
 		if(n==0) 
                     return 0;
-		return par(n-1);
+		return esPar(n-1);
 	}
 ```
 
-
+Mostrar cómo se van haciendo las llamadas, para entender la recursividad.
 
 
 
