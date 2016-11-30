@@ -680,7 +680,7 @@ La función deberá regresar 1 si ambos vectores contienen los mismos elementos.
 
 * **P12**  Hacer un programa con una función que reciba un vector (y los parámetros adicionales que requiera), la función deberá calcular el valor máximo y mínimo contenido en el vector.
 
-* **P13**  Recibir un vector con valores enteros e indicar con una función recursiva si el vector contiene una secuencia de valores creciente (regresar 1), decreciente (regresar -1) o si existe dicha secuencia (regresar 0).
+* **P13**  Recibir un vector con valores enteros e indicar con una función recursiva si el vector contiene una secuencia de valores creciente (regresar 1, por ejemplo: 2, 4, 5, 6, 10), decreciente (regresar -1, por ejemplo 10, 5, 2 , 1) o si no es creciente ni decreciente (regresar 0, casos en que no sean crecientes en todos los valores ni decrecientes por ejemplo: 0 1 2 3 2).
 
 
 
