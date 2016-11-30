@@ -657,5 +657,32 @@ Escriba un programa que dada una matriz con valores en binario, calcule y muestr
 ![conteo](https://github.com/moiseserg/peUTM/blob/master/images/conteo.png)
 
 
+* **P08** Suma de elementos en un vector
+
+Escriba un programa en donde mantenga un vector con valores enteros. Escriba una función recursiva que calcule la suma de los valores contenidos en el vector.
+
+* **P09** Exponenciación rápida
+
+Escriba un programa para calcular X<sup>n </sup> usando exponenciación rápida, use la siguiente aproximación
+
+* X<sup>n </sup> = X<sup> n/2 </sup> * X<sup> n/2 </sup> cuando n es par
+* X<sup>n </sup> = X<sup> n/2 </sup> * X<sup> n/2 </sup> * X cuando n es impar
+
+considere n/2 como el piso o cociente  de la división entera.
+
+
+* **P10** Escribir un programa que contenga una función que reciba dos vectores con valores numéricos enteros. 
+La función deberá regresar 1 si ambos vectores contienen los mismos elementos. Los vectores no necesariamente tienen los elementos en el mismo orden.
+
+
+
+* **P11** Hacer los problemas 12 y 13 (union e intersección de conjuntos) usando recursividad
+
+* **P12**  Hacer un programa con una función que reciba un vector (y los parámetros adicionales que requiera), la función deberá calcular el valor máximo y mínimo contenido en el vector.
+
+* **P13**  Recibir un vector con valores enteros e indicar con una función recursiva si el vector contiene una secuencia de valores creciente (regresar 1), decreciente (regresar -1) o si existe dicha secuencia (regresar 0).
+
+
+
 
 
