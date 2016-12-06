@@ -30,4 +30,9 @@ Tabla de contenido
 * [[ Proyecto 01: juego del gato | https://github.com/moiseserg/peUTM/wiki/Proyecto-01.-Gato#juego-del-gato]]
 
 
+# [[Ordenamiento]]
+* [Merge/Quick .. sort (animaciones)](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
+* [Merge/Quick .. sort (animaciones)](https://visualgo.net/sorting)
+
+
 # Liga de calificaciones: [[ Link | https://drive.google.com/open?id=1vZj4WW4jJB_ww-QMRqtp0FMRheluzHFh40fHdYoRzuc ]]
