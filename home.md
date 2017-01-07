@@ -37,7 +37,7 @@ Tabla de contenido
 * Football aka soccer [entrada grande](https://github.com/moiseserg/peUTM/blob/master/estructuras/football.in) [ - su salida ](https://github.com/moiseserg/peUTM/blob/master/estructuras/football.out) 
 
 #[[Ejemplos ]]
-* Sudoku [ejemplo de sudoku](https://github.com/moiseserg/peUTM/blob/master/images/01sudoku.png) [Conteo de valores por fila](https://github.com/moiseserg/peUTM/blob/master/images/02filas.png) [Conteo de valores por columna] (https://github.com/moiseserg/peUTM/blob/master/images/03columnas.png)
+* Sudoku : [Ejemplo de sudoku](https://github.com/moiseserg/peUTM/blob/master/images/01sudoku.png) / [Conteo de valores por fila](https://github.com/moiseserg/peUTM/blob/master/images/02filas.png) / [Conteo de valores por columna] (https://github.com/moiseserg/peUTM/blob/master/images/03columnas.png) / [Conteo en regiones de 3x3] (https://github.com/moiseserg/peUTM/blob/master/images/04regiones.png) / [Tabla que reune todos los datos] (https://github.com/moiseserg/peUTM/blob/master/images/05general.png)
 
 # Liga de calificaciones: [[ Link | https://drive.google.com/open?id=1vZj4WW4jJB_ww-QMRqtp0FMRheluzHFh40fHdYoRzuc ]]
 
