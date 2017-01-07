@@ -33,9 +33,8 @@ Tabla de contenido
 # [[Ordenamiento]]
 * [Merge/Quick .. sort (animaciones)](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
 * [Merge/Quick .. sort (animaciones)](https://visualgo.net/sorting)
-* Football aka soccer [entrada básica](https://github.com/moiseserg/peUTM/blob/master/estructuras/footballSmall.in) [ - salida ](https://github.com/moiseserg/peUTM/blob/master/estructuras/footballSmall.out)
-
-
+* Football aka soccer [entrada básica](https://github.com/moiseserg/peUTM/blob/master/estructuras/footballSmall.in) [ - su salida ](https://github.com/moiseserg/peUTM/blob/master/estructuras/footballSmall.out) 
+* Football aka soccer [entrada grande](https://github.com/moiseserg/peUTM/blob/master/estructuras/football.in) [ - su salida ](https://github.com/moiseserg/peUTM/blob/master/estructuras/football.out) 
 
 
 # Liga de calificaciones: [[ Link | https://drive.google.com/open?id=1vZj4WW4jJB_ww-QMRqtp0FMRheluzHFh40fHdYoRzuc ]]
