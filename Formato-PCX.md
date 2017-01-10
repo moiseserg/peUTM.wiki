@@ -9,8 +9,7 @@
 |4	|8	|Coordenadas de imagen <br> Xmin, Ymin, Xmax, Ymax (el ancho será Xmax-Xmin+1 y el alto será Ymax-Ymin+1)|
 |12	|2|	Resolución horizontal en ppp (puntos por pulgada)|
 |14	|2	|Resolución vertical en ppp (puntos por pulgada)|
-|16	|48	|Mapa de colores con la definición de la paleta, si es una imagen de 16 colores o menos.
-Organizado en campos bytes de 16*3|
+|16	|48	|Mapa de colores con la definición de la paleta, si es una imagen de 16 colores o menos. <br>Organizado en campos bytes de 16*3|
 |64	|1	|Reservado|
 |65	|1	|Cantidad de planos, max. 4|
 |66	|2	|Bytes por línea de imagen (el ancho de la imgen en bytes)|
