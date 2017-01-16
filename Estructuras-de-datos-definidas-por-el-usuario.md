@@ -21,31 +21,31 @@ Ejercicios
 
 * ¿Qué diferencia existe entre los siguientes programas?
 
-    A.   #include <stdio.h>
+    A. ```  #include <stdio.h>
           struct point { double x; double y; };
           int main(void) {
              struct point test;
              test.x = .25; test.y = .75;
              printf("[%f %f]\n", test.x, test.y);
              return 0;
-          }
+          }```
 
-    B.   #include <stdio.h>
+    B.  ``` #include <stdio.h>
           typedef struct { double x; double y; } Point;
           int main(void) {
              Point test;
              test.x = .25; test.y = .75;
              printf("[%f %f]\n", test.x, test.y);
              return 0;
-          }
+          }```
 
-    C.   #include <stdio.h>
+    C. ```  #include <stdio.h>
           typedef struct { double x; double y; } Point;
           int main(void) {
              Point test = {.25, .75};
              printf("[%f %f]\n", test.x, test.y);
              return 0;
-          }
+          }```
 
 
  4. Provide an implementation of a function POINTshow() so that the following
