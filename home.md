@@ -41,3 +41,5 @@ Tabla de contenido
 Archivos del sudoku (cómo va procesando los datos el algoritmo)  [01](https://github.com/moiseserg/peUTM/blob/master/images/so01.png),  [02](https://github.com/moiseserg/peUTM/blob/master/images/su02.png),   [03](https://github.com/moiseserg/peUTM/blob/master/images/su03.png),   [04](https://github.com/moiseserg/peUTM/blob/master/images/su04.png),   [05](https://github.com/moiseserg/peUTM/blob/master/images/su05.png),   [06](https://github.com/moiseserg/peUTM/blob/master/images/su06.png),   [07](https://github.com/moiseserg/peUTM/blob/master/images/su07.png),   [08](https://github.com/moiseserg/peUTM/blob/master/images/su08.png). 
 * [Formato PCX] (https://github.com/moiseserg/peUTM/wiki/Formato-PCX) [RLE] (https://es.wikipedia.org/wiki/Run-length_encoding)
 
+#[[Estructuras de datos]]
+* [Ejercicios](https://github.com/moiseserg/peUTM/wiki/Estructuras-de-datos-definidas-por-el-usuario)
