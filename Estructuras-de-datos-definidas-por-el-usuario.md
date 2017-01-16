@@ -66,8 +66,8 @@ int main(void) {
 ***
 
 
-Provide an implementation of a function POINTshow() so that the following
-    program is functionally equivalent to the three programs above.
+Escribe el prototipo y una implementación para la función POINTshow(??) de tal forma que tenga un comportamiento equivalente a los programas del ejercicio anterior.
+
 ```C 
 #include <stdio.h>
 typedef struct { double x; double y; } Point;
