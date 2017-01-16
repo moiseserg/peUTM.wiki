@@ -1,26 +1,38 @@
 Ejercicios
 
 
+ 
 
 ***
 
-* 1. Identifica los errores (si los hay) en las siguientes declaraciones.
+* **1.** Identifica los errores (si los hay) en las siguientes declaraciones.
  
-        A.   struct point ( double x, y )
-        B.   struct point { double x, double y };
-        C.   struct point { double x; double y }
-        D.   struct point { double x; double y; };
-        E.   struct point { double x; double y; }
+      A.   ```struct point ( double x, y ) ```
+
+      B.    ```struct point { double x, double y }; ```
+
+        C.    ```struct point { double x; double y } ```
+
+        D.    ```struct point { double x; double y; }; ```
+
+        E.    ```struct point { double x; double y; } ```
+
+
 
 ***
 
-
-* 2. Identifica los errores (si los hay) en las siguientes declaraciones.
+* **2.**  Identifica los errores (si los hay) en las siguientes declaraciones.
  
-        A.   typedef struct { double x; double y } Point;
-        B.   typedef { double x; double y; } Point;
-        C.   typedef struct { double x; double y; };
-        D.   typedef struct { double x; double y; } Point;
+ 
+        A.   ```struct point ( double x, y ) ```
+
+        B.    ```struct point { double x, double y }; ```
+
+        C.    ```struct point { double x; double y } ```
+
+        D.    ```struct point { double x; double y; }; ```
+
+        E.    ```struct point { double x; double y; } ```
 
 
 ***
