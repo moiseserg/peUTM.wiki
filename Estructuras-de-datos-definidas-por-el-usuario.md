@@ -95,12 +95,12 @@ int main(void) {
 
 ***
 
-* 8. Escribe una función RECTarea () que calcula el área de un rectángulo. Debe recibir un elemento de tipo **Rect**.
+*  8. Escribe una función RECTarea () que calcula el área de un rectángulo. Debe recibir un elemento de tipo **Rect**.
  
+
 ***
 
-* 9. Escribe una función que devuelve 1 si un punto cae dentro de un rectángulo,
-    0 en caso contrario. Utilice los tipos Punto y Rectángulo anteriores.
+*  9. Escribe una función que devuelve 1 si un punto cae dentro de un rectángulo, 0 en caso contrario. Utilizar los tipos Punto y Rectángulo anteriores.
 
 ***
 
