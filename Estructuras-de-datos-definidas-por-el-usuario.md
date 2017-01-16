@@ -122,3 +122,6 @@ int main(void) {
 
 * 11. Escriba un programa que lea en una lista de puntos (dados por sus **x** y   **y**) y determina el par que es el más alejado.
     _Sugerencia_: guardarlos en una matriz y utilizar la función POINTdist ().
+
+
+[Referecia](http://www.cs.princeton.edu/courses/archive/fall02/cos126/exercises.html)
