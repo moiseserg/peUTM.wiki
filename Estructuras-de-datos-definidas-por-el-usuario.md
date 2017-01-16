@@ -7,15 +7,15 @@ Ejercicios
 
 * **1.** Identifica los errores (si los hay) en las siguientes declaraciones.
  
-      A.   ```struct point ( double x, y ) ```
+A.   ```struct point ( double x, y ) ```
 
-      B.    ```struct point { double x, double y }; ```
+B.    ```struct point { double x, double y }; ```
 
-        C.    ```struct point { double x; double y } ```
+C.    ```struct point { double x; double y } ```
 
-        D.    ```struct point { double x; double y; }; ```
+D.    ```struct point { double x; double y; }; ```
 
-        E.    ```struct point { double x; double y; } ```
+E.    ```struct point { double x; double y; } ```
 
 
 
@@ -24,15 +24,15 @@ Ejercicios
 * **2.**  Identifica los errores (si los hay) en las siguientes declaraciones.
  
  
-        A.   ```struct point ( double x, y ) ```
+A.   ```struct point ( double x, y ) ```
 
-        B.    ```struct point { double x, double y }; ```
+B.    ```struct point { double x, double y }; ```
 
-        C.    ```struct point { double x; double y } ```
+C.    ```struct point { double x; double y } ```
 
-        D.    ```struct point { double x; double y; }; ```
+D.    ```struct point { double x; double y; }; ```
 
-        E.    ```struct point { double x; double y; } ```
+E.    ```struct point { double x; double y; } ```
 
 
 ***
