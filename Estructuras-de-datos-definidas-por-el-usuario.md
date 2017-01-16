@@ -2,6 +2,8 @@ Ejercicios
 
 
 
+***
+
 * Identifica los errores (si los hay) en las siguientes declaraciones.
  
         A.   struct point ( double x, y )
@@ -9,6 +11,8 @@ Ejercicios
         C.   struct point { double x; double y }
         D.   struct point { double x; double y; };
         E.   struct point { double x; double y; }
+
+***
 
 
 * Identifica los errores (si los hay) en las siguientes declaraciones.
@@ -19,9 +23,11 @@ Ejercicios
         D.   typedef struct { double x; double y; } Point;
 
 
+***
+
 * ¿Qué diferencia existe entre los siguientes programas?
 
- A.
+A.
 ```C
 #include <stdio.h>
 struct point { double x; double y; };
@@ -33,7 +39,7 @@ int main(void) {
 }
 ```
 
-    B.  
+B.  
 ```C 
 #include <stdio.h>
 typedef struct { double x; double y; } Point;
@@ -45,7 +51,7 @@ int main(void) {
 }
 ```
 
-    C.
+C.
 ```C 
 #include <stdio.h>
 typedef struct { double x; double y; } Point;
@@ -56,3 +62,18 @@ int main(void) {
 }
 ```
 
+
+***
+
+
+Provide an implementation of a function POINTshow() so that the following
+    program is functionally equivalent to the three programs above.
+```C 
+#include <stdio.h>
+typedef struct { double x; double y; } Point;
+int main(void) {
+  Point test = {.25, .75};
+  POINTshow(test);
+  return 0;
+}
+```  
