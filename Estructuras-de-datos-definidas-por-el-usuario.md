@@ -22,17 +22,18 @@ E.    ```struct point { double x; double y; } ```
 ***
 
 * **2.**  Identifica los errores (si los hay) en las siguientes declaraciones.
+
+ 
+
  
  
-A.   ```struct point ( double x, y ) ```
+A.   ```typedef struct { double x; double y } Point; ```
 
-B.    ```struct point { double x, double y }; ```
+B.    ```typedef { double x; double y; } Point; ```
 
-C.    ```struct point { double x; double y } ```
+C.    ```typedef struct { double x; double y; }; ```
 
-D.    ```struct point { double x; double y; }; ```
-
-E.    ```struct point { double x; double y; } ```
+D.    ```typedef struct { double x; double y; } Point; ```
 
 
 ***
