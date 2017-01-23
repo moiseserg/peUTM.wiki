@@ -1,7 +1,7 @@
 Curso de programación estructurada @ UTM
 
+**El jefe de carrera les pide que metan su solicitud de beca de alimentación para el próximo semestre lo antes posible (antes de terminar este semestre).**
 
-Tabla de contenido
 # [[Introducción]]
 * [Estructura general de un programa en C](#estructura-general-de-un-programa-en-c)
 * [Proceso de compilación](#proceso-de-compilaci%C3%B3n)
