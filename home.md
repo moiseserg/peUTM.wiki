@@ -1,6 +1,6 @@
 Curso de programación estructurada @ UTM
 
-**El jefe de carrera les pide que metan su solicitud de beca de alimentación para el próximo semestre lo antes posible (antes de terminar este semestre).**
+ ![coder](https://github.com/moiseserg/peUTM/blob/master/images/puroCodigo.jpg)
 
 # [[Introducción]]
 * [Estructura general de un programa en C](#estructura-general-de-un-programa-en-c)
