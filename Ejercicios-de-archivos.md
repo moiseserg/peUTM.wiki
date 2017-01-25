@@ -1,4 +1,4 @@
-* 1 Hacer un programa para leer desde un archivo de texto el siguiente conjunto de datos y mostrar los datos en pantalla. Usar una estructura (F) para almacenar las cuatro propiedades de cada flor.
+* **1** Hacer un programa para leer desde un archivo de texto el siguiente conjunto de datos y mostrar los datos en pantalla. Usar una estructura (F) para almacenar las cuatro propiedades de cada flor.
 
 |Ancho sépalo| Alto sépalo | Ancho Pétalo | Alto Pétalo| Tipo |
 | --- | --- | --- | --- | --- |
@@ -21,9 +21,9 @@
 * v = Iris Versicolour 
 * a = Iris Virginica
 
-* 2 Hacer una función para guardar en un archivo binario los datos extraídos del archivo del problema 1.
+* **2** Hacer una función para guardar en un archivo binario los datos extraídos del archivo del problema 1.
 
-* 3 Crear un programa que lea el archivo binario del problema 2 y lo almacene en un vector de estructuras definidas en el problema 1.
+* **3** Crear un programa que lea el archivo binario del problema 2 y lo almacene en un vector de estructuras definidas en el problema 1.
 
  * Hacer una función que abra el archivo binario y regrese un vector de datos tipo F.
 
