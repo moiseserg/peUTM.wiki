@@ -50,3 +50,4 @@ Archivos del sudoku (cómo va procesando los datos el algoritmo)  [01](https://g
 #[[HTML + CSS]]
 * [Intro a HTML](https://www.w3.org/Style/Examples/011/firstcss.es.html)
 * [Intro a CSS](http://www.spanish-translator-services.com/espanol/t/CSS.htm)
+* [HTML CSS JS (en)](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web)
