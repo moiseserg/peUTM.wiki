@@ -43,3 +43,6 @@ Archivos del sudoku (cómo va procesando los datos el algoritmo)  [01](https://g
 
 #[[Estructuras de datos]]
 * [Ejercicios](https://github.com/moiseserg/peUTM/wiki/Estructuras-de-datos-definidas-por-el-usuario)
+
+#[[Archivos]]
+* [Ejercicios](https://github.com/moiseserg/peUTM/wiki/Ejercicios-de-archivos)
