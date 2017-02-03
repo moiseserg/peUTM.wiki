@@ -52,3 +52,6 @@ Archivos del sudoku (cómo va procesando los datos el algoritmo)  [01](https://g
 * [Intro a CSS](http://www.spanish-translator-services.com/espanol/t/CSS.htm)
 * [HTML CSS JS (en)](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web)
 * [Ejemplo HTML](https://github.com/moiseserg/peUTM/blob/master/html/index.html)
+
+[Notas para examen final (acordeón)](https://docs.google.com/document/d/1RFyBG9OLZ21MXFKGHvfy0UfdmDjlUhIvGMq3qUnmT90/edit?usp=sharing)
+
