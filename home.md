@@ -6,7 +6,8 @@ Curso de programación estructurada @ UTM
 
 [Plan de estudios de Ingeniería en Computación ](http://mixteco.utm.mx/~computacion/)
 
- ![coder](https://github.com/moiseserg/peUTM/blob/master/images/puroCodigo.jpg)
+ ![team](https://github.com/moiseserg/peUTM/blob/master/images/proyectosEquipo.jpg)
+
 
 # [[Introducción]]
 * [Estructura general de un programa en C](#estructura-general-de-un-programa-en-c)
