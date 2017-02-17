@@ -1,7 +1,9 @@
 Curso de programación estructurada @ UTM
 
+<b> El examen será en el aula 7 de 9 a 11 hrs </b> y ya no en el SMA-1, esto porque le asignaron el aula a otro grupo a la misma hora y mismo lugar.
 
-[Notas para examen extraordinario (acordeón)](https://docs.google.com/document/d/1RFyBG9OLZ21MXFKGHvfy0UfdmDjlUhIvGMq3qUnmT90/edit?usp=sharing) Límite jueves 18 hrs.
+
+[<b>Notas</b> para examen extraordinario (acordeón)](https://docs.google.com/document/d/1RFyBG9OLZ21MXFKGHvfy0UfdmDjlUhIvGMq3qUnmT90/edit?usp=sharing) Límite jueves 18 hrs.
 
 
 [Plan de estudios de Ingeniería en Computación ](http://mixteco.utm.mx/~computacion/)
