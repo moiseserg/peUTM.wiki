@@ -1,9 +1,6 @@
 Curso de programación estructurada @ UTM
 
-<b> El primer examen extraordinario será en el aula 7 de 9 a 11 hrs </b> y ya no en el SMA-1, esto porque le asignaron el aula a otro grupo a la misma hora y mismo lugar.
-
-
-[<b>Notas</b> para examen extraordinario (acordeón)](https://docs.google.com/document/d/1RFyBG9OLZ21MXFKGHvfy0UfdmDjlUhIvGMq3qUnmT90/edit?usp=sharing) Límite jueves 18 hrs.
+<b>Resultados del primer examen extraordinario ya están en la página de servicios escolares.</b> 
 
 
 [Plan de estudios de Ingeniería en Computación ](http://mixteco.utm.mx/~computacion/)
