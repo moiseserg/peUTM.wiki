@@ -5,7 +5,7 @@ Curso de programación estructurada @ UTM
 
 [Plan de estudios de Ingeniería en Computación ](http://mixteco.utm.mx/~computacion/)
 
- ![team](https://github.com/moiseserg/peUTM/blob/master/images/proyectosEquipo.jpg)
+ ![team](https://github.com/moiseserg/peUTM/blob/master/images/puroCodigo.jpg)
 
 
 # [[Introducción]]
