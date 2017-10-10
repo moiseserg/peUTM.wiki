@@ -163,10 +163,10 @@ Se pueden usar caracteres especiales como:
 | <tt>\r</tt> | 0D | Retorno de carro |
 | <tt>\t</tt> | 09 | Tabulación horizontal|
 | <tt>\v</tt> | 0B | Tabulación vertical |
-| <tt>\\</tt> | 5C | Backslash |
-| <tt>\'</tt> | 27 | Apóstrofe o comilla simple|
-| <tt>\"</tt> | 22 | Doble comilla |
-| <tt>\?</tt> | 3F | Pregunta |
+| <tt>\\\\</tt> | 5C | Backslash |
+| <tt>\\'</tt> | 27 | Apóstrofe o comilla simple|
+| <tt>\\"</tt> | 22 | Doble comilla |
+
 
 Por ejemplo el siguiente código
 ```C
@@ -217,8 +217,8 @@ El valor de a es 5
 
 Una tabla y ejemplos de este apartado pueden consultarse en  [Referencia printf](http://www.cplusplus.com/reference/cstdio/printf/). 
 
-|Especificador	Tipo de dato | 	Ejemplo de respuesta |
-| :-------:| --------- | ---------: |
+|Especificador|	Tipo de dato | 	Ejemplo de respuesta |
+| :-------:| ------------- | ----------------: |
 |%d o %i |Entero con signo	|392|
 |%u	|Entero sin signo 	|7235|
 |%o	|Octal sin signo	| 610|
