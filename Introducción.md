@@ -555,3 +555,42 @@ a || b   1
 ```
 
 
+### Precedencia de los operadores
+La tabla muestra las precedencias de los operadores en orden decreciente, los de mayor precedencia en la primera fila. Dentro de la misma fila, la prioridad se decide por el orden de asociatividad.
+
+| Operadores | Asociatividad |
+| ---- | ---- |
+| () [] .      | Izquierda a derecha |  
+| ! ~ - ++ -- &(dirección) |Izquierda a derecha (Operadores unitarios) |
+| * / %   | Izquierda a derecha | 
+| + -     | Izquierda a derecha | 
+|<< >> | Izquierda a derecha (Operadores a nivel de bits) | 
+|< <= > >= | Izquierda a derecha | 
+| == !=   | Izquierda a derecha | 
+| &  |   Izquierda a derecha |  
+| ^  |   Izquierda a derecha |  
+| |  |   Izquierda a derecha |  
+| &&  |   Izquierda a derecha |  
+| ||  |   Izquierda a derecha |  
+| ?:  |   Derecha a izquierda |  
+| = *= /= %= &= ^= |= <<= >>= |  Derecha a izquierda | 
+| ,  |   Izquierda a derecha | 
+
+Es importante no confundir el operador de comparación *==* con el de asignación *=*
+
+La asociatividad nos dice en que orden se aplican los operadores en expresiones complejas, por ejemplo:
+
+
+```C
+int a, b, c, d, e; 
+b = c = d = e = 10;
+```
+En este caso a todas las variables se les asigna el mismo valor, empezando con *e* a quien se le asigna el valor 10.
+
+```C
+a = b * c + d * e;
+```
+
+
+El operador * tiene mayor precedencia que * +* e *=*, por lo tanto se aplica antes, después se aplica el operador * + *, y por último el  * = * . El resultado final será asignar a **a** el valor **200**.
+
