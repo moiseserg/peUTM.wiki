@@ -334,6 +334,17 @@ Ejemplos de operaciones combinadas
 | * / % | Son los siguientes en ser evaluados, si hay varias operaciones se evalúan de izquierda a derecha. |
 | + - | Son los últimos en ser evaluados, si hay varias operaciones se evalúan de izquierda a derecha. |
 
+La siguiente imagen muestra una expresión aritmética, el orden en que se evaluará la expresión está indicado por los valores en los círculos.
+
+![precedencia](https://github.com/moiseserg/peUTM/blob/master/images/evalua01.png)
+
+Suponiendo la expresión siguiente, 
+![precedencia](https://github.com/moiseserg/peUTM/blob/master/images/evalua02.png)
+
+el orden de evaluación de las expresiones se muestra en los círculos, así mismo para $a = 2$ , $b = 3$ , $c = 7$ and $x = 5$, la siguiente figura muestra los detalles de la evaluación:
+
+![precedencia](https://github.com/moiseserg/peUTM/blob/master/images/evalua03.png)
+
 
 ### Operadores de post-incremento, pre-incremento, pos-tdecremento y pre-decremento.
 
