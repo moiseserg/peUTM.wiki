@@ -326,6 +326,14 @@ Ejemplos de operaciones combinadas
 | x = A+B*(A+2) | x = 26 |
 | x = A+B*A+2 | x = 22 |
 
+### Precedencia de los operadores aritméticos
+
+| Operación | Explicación |
+| :-----: | -----: |
+| ()    | Se evalúan al inicio, si los paréntesis están anidados, se evalúan primero los que están en un nivel más interno. En caso de que hayan varios en el mismo nivel se evalúan de izquierda a derecha. |
+| * / % | Son los siguientes en ser evaluados, si hay varias operaciones se evalúan de izquierda a derecha. |
+| + - | Son los últimos en ser evaluados, si hay varias operaciones se evalúan de izquierda a derecha. |
+
 
 ### Operadores de post-incremento, pre-incremento, pos-tdecremento y pre-decremento.
 
@@ -534,3 +542,5 @@ a || b   1
 !(a == b)   1
 
 ```
+
+
