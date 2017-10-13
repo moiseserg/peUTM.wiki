@@ -576,21 +576,21 @@ La tabla muestra las precedencias de los operadores en orden decreciente, los de
 | = *= /= %= &= ^= |= <<= >>= |  Derecha a izquierda | 
 | ,  |   Izquierda a derecha | 
 
-Es importante no confundir el operador de comparación *==* con el de asignación *=*
+Es importante no confundir el operador de comparación **==** con el de asignación **=**
 
-La asociatividad nos dice en que orden se aplican los operadores en expresiones complejas, por ejemplo:
+La asociatividad nos dice en qué orden se aplican los operadores en expresiones complejas, por ejemplo:
 
 
 ```C
 int a, b, c, d, e; 
 b = c = d = e = 10;
 ```
-En este caso a todas las variables se les asigna el mismo valor, empezando con *e* a quien se le asigna el valor 10.
+En este caso a todas las variables se les asigna el mismo valor, empezando con **e** a quien se le asigna el valor **10**.
 
 ```C
 a = b * c + d * e;
 ```
 
 
-El operador * tiene mayor precedencia que * +* e *=*, por lo tanto se aplica antes, después se aplica el operador * + *, y por último el  * = * . El resultado final será asignar a **a** el valor **200**.
+El operador ** * ** tiene mayor precedencia que ** + ** e ** = **, por lo tanto se aplica antes, después se aplica el operador ** + **, y por último el  ** = ** . El resultado final será asignar a **a** el valor **200**.
 
