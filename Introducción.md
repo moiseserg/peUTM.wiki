@@ -329,7 +329,7 @@ Ejemplos de operaciones combinadas
 ### Precedencia de los operadores aritméticos
 
 | Operación | Explicación |
-| :-----: | -----: |
+| :-----: | :----- |
 | ()    | Se evalúan al inicio, si los paréntesis están anidados, se evalúan primero los que están en un nivel más interno. En caso de que hayan varios en el mismo nivel se evalúan de izquierda a derecha. |
 | * / % | Son los siguientes en ser evaluados, si hay varias operaciones se evalúan de izquierda a derecha. |
 | + - | Son los últimos en ser evaluados, si hay varias operaciones se evalúan de izquierda a derecha. |
