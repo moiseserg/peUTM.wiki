@@ -219,13 +219,14 @@ Una tabla y ejemplos de este apartado pueden consultarse en  [Referencia printf]
 
 |Especificador|	Tipo de dato | 	Ejemplo de respuesta |
 | :-------:| ------------- | ----------------: |
-|%d o %i |Entero con signo	|392|
-|%u	|Entero sin signo 	|7235|
-|%o	|Octal sin signo	| 610|
-|%x	|Entero en hexadecimal sin signo |	7fa|
-|%X	|Entero en hexadecimal sin signo (mayúscula)	|7FA|
-|%f	|Valor en punto decimal, minúscula	|392.65|
-|%F	|Valor en punto decimal, mayúscula	|392.65|
+|%d o %i |Entero con signo (int)	|392|
+|%u	|Entero sin signo  (unsigned int) 	|7235|
+|%o	|Octal sin signo   (int)	| 610|
+|%x	|Entero en hexadecimal sin signo  (int) |	7fa|
+|%X	|Entero en hexadecimal sin signo (letras en mayúsculas) (int)	|7FA|
+|%f	|Valor en punto decimal, minúscula (float)	 |392.65|
+|%F	|Valor en punto decimal, mayúscula (float)	|392.65|
+|%lf	|Valor en punto decimal, mayúscula (double)	|392.65|
 |%e	|Notación científica (mantissa/exponent), *e* minúscula	|3.9265e+2|
 |%E	|Notación científica (mantissa/exponent), *E* mayúscula	|3.9265E+2|
 |%g	|Usar la representación más corta entre: %e or %f	|392.65|
@@ -234,7 +235,7 @@ Una tabla y ejemplos de este apartado pueden consultarse en  [Referencia printf]
 |%A	|Hexadecimal en punto flotante, uppercase | 	-0XC.90FEP-2|
 |%c	|Caracter	| a|
 |%s	|Cadena de caracteres	|sample|
-|%p	|Apuntador a una dirección	|b8000000|
+|%p	|Apuntador a una dirección	|0xb8000000|
 |%%	| Dos % mostrarán en pantalla un único  %  |%|
 
 
@@ -479,7 +480,7 @@ La primer expresión generalmente es lógica, después del operador **?** se esc
 | Operador| Descripción| Ejemplo | Resultado |
 | :----: | :---- |  :----: | :----: |
 | & |  AND  a nivel de bits  |  5 & 6  |  4  |   
-| \| |  OR  a nivel de bits  |  5 | 6  |  7  |   
+| \| |  OR  a nivel de bits  |  5 \| 6  |  7  |   
 | ^ |  XOR  a nivel de bits  |  5 ^ 6  | 3   |   
 | >> |  Desplazamiento en bits a la derecha  |  5 >>  1 | 2  |   
 | << |  Desplazamiento en bits a la izquierda  |  5 << 1 | 10   |   
@@ -592,5 +593,5 @@ a = b * c + d * e;
 ```
 
 
-El operador ** * ** tiene mayor precedencia que ** + ** e ** = **, por lo tanto se aplica antes, después se aplica el operador ** + **, y por último el  ** = ** . El resultado final será asignar a **a** el valor **200**.
+El operador * tiene mayor precedencia que **+** e **=**, por lo tanto se aplica antes, después se aplica el operador **+**, y por último el  **=** . El resultado final será asignar a **a** el valor **200**.
 
