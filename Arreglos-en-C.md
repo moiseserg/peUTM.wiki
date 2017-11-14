@@ -26,9 +26,70 @@ int v[7];
 char letras[4];
 ```
 
+Las siguientes declaraciones de arreglos inicializan su contenido:
+```
+int v[7]={1, 3, -5};
+char letras[4]= {'a', '-', '8', '*'};
+```
+
+* Los arreglos se inicializan con los valores indicados entre llaves:  **{ }**. Los valores no inicializados toman un valor de cero, siempre y cuando se haya indicado al menos un valor.
+* Los arreglos no inicializados (como el ejemplo anterior) tienen valores iniciales indeterminados.
+
+* Los elementos del arreglo **v** se inicializan con los siguientes valores:
+
+| Elemento | valor |
+| ----- | ----- |
+| `v[0]`|  1 |
+| `v[1]`|  3 |
+| `v[2]`|  -5 |
+| `v[3]`|  0 |
+| `v[4]`|  0 |
+| `v[5]`|  0 |
+| `v[6]`|  0 |
+
+* recuerde que si al menos un elemento se inicializa, el resto de elementos toman un valor de 0.
+
+Los elementos del arreglo  **letras**,  toman los siguientes valores:
+| Elemento | valor |
+| ----- | ----- |
+| `letras[0]`|  'a' |
+| `letras[1]`|  '-' |
+| `letras[2]`|  '8' |
+| `letras[3]`|  '*' |
+
+
+Se pueden combinar declaraciones de arreglos y variables normales, por ejemplo:
+
+```
+unsigned int v[7]={1, 3}, x, y[5];
+```
+
+## Inicialización de cadenas
+
+Los arreglos de elementos tipo *char* se usan para procesar texto. La siguiente inicialización:
+
+```
+char palabra[7]="hola";
+```
+
+Es equivalente a:
+
+```
+char palabra[7]={'h', 'o', 'l','a', '\0'};
+```
+Note:
+* En el primer ejemplo se usan comillas dobles: **"**
 
 
 ## Ejemplo de acceso a un elemento del arreglo.
+
+
+La posición numérica que se encuentra entre corchetes se denomina, de manera formal, subíndice. Un
+subíndice debe ser un entero o una expresión entera. Si un programa utiliza una expresión como subíndice,
+entonces la expresión es evaluada para determinar el subíndice. Por ejemplo, si a = 5 y b = 6, entonces la
+instrucción
+c[ a + b ] +=2;
+
 
 Ejemplo 
 
