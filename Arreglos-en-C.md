@@ -21,13 +21,13 @@ En el siguiente ejemplo se declaran dos arreglos:
 * El primero cuyo identificador es **v** tiene 7 elementos cuyos miembros son: `v[0]`, `v[1]`,... , `v[6]`. 
 * El arreglo **letras** es de tipo *char* y contiene 4 elementos:  `letras[0]`, `letras[1]`, `letras[2]` y  `letras[3]`.
 
-```
+```C
 int v[7];
 char letras[4];
 ```
 
 Las siguientes declaraciones de arreglos inicializan su contenido:
-```
+```C
 int v[7]={1, 3, -5};
 char letras[4]= {'a', '-', '8', '*'};
 ```
@@ -50,6 +50,7 @@ char letras[4]= {'a', '-', '8', '*'};
 * recuerde que si al menos un elemento se inicializa, el resto de elementos toman un valor de 0.
 
 Los elementos del arreglo  **letras**,  toman los siguientes valores:
+
 | Elemento | valor |
 | ----- | ----- |
 | `letras[0]`|  'a' |
@@ -60,7 +61,7 @@ Los elementos del arreglo  **letras**,  toman los siguientes valores:
 
 Se pueden combinar declaraciones de arreglos y variables normales, por ejemplo:
 
-```
+```C
 unsigned int v[7]={1, 3}, x, y[5];
 ```
 
@@ -68,13 +69,13 @@ unsigned int v[7]={1, 3}, x, y[5];
 
 Los arreglos de elementos tipo *char* se usan para procesar texto. La siguiente inicialización:
 
-```
+```C
 char palabra[7]="hola";
 ```
 
 Es equivalente a:
 
-```
+```C
 char palabra[7]={'h', 'o', 'l','a', '\0'};
 ```
 **Note**:
@@ -85,7 +86,7 @@ char palabra[7]={'h', 'o', 'l','a', '\0'};
 
 
 Es posible hacer una declaración como la siguiente:
-```
+```C
 char palabra[]={'h', 'o', 'l','a', '\0'};
 char otro[]="otro";
 ```
@@ -95,7 +96,7 @@ El compilador calcula directamente el tamaño, en este caso de 5 para ambas cade
 
 Otro caso muy peculiar es el siguiente:
 
-```
+```C
 char palabra[10]={'\0'};
 char otro[10]="";
 ```
@@ -108,7 +109,7 @@ Ambos arreglos son de tamaño 10, con todos sus elementos inicializados en `'\0'
 La posición numérica de un elemento de un arreglo se denomina **subíndice**, éste debe ser un entero o una expresión numérica que genere un entero. Si se desea acceder a un elemento de un arreglo usando una expresión, ésta se evalúa primero para generar el subíndice al que se accesará.
 
 Por ejemplo, si las variables `i=4` y `j=1` se usan para acceder al arreglo **v** en el siguiente ejemplo:
-```
+```C
 v[ i + j * 2 ] = 25;
 ```
 
@@ -117,7 +118,7 @@ Se evaluará la expresión: `4+1*2 = 6`, por lo que se estaría escribiendo un *
 ## Arreglos para acceder a arreglos
 Suponga el siguiente fragmento de código:
 
-```
+```C
 int v[4]={1,2,3,4};
 int g[200]={100,200,300};
 g[ v[0]+1 ]++;
@@ -130,7 +131,7 @@ En la tercer línea de código, se estaría evaluando en primer lugar la expresi
 
 Suponga el siguiente fragmento de código:
 
-```
+```C
 int i;
 int cont=0;
 char texto[]="abandonado";
@@ -138,7 +139,7 @@ char texto[]="abandonado";
 
 Se usará el siguiente ciclo para contar la cantidad de veces que el caracter **'a'** aparece en el arreglo **texto**:
 
-```
+```C
 for(i=0; texto[i] != '\0'; i++){
   if(texto[i] == 'a')
     cont++;
@@ -149,7 +150,7 @@ printf("Número de veces = %d\n", cont);
 * ¿Qué valor imprimirá?
 * Es importante notar que todas las cadenas deben tener el caracter de final de cadena al final, de esta forma se pueden usar instrucciones como:
 
-```
+```C
 printf("%s", texto);
 puts(texto);
 ```
@@ -162,13 +163,13 @@ El no considerar el final de cadena puede llevar a comportamientos *indeterminad
 ### Impresión de los elementos de un arreglo.
 
 Si se declara el arreglo de caracteres **texto** de la siguiente forma:
-```
+```C
 char texto[]= "hola";
 ```
 
 Se pueden usar algunas  funciones como para imprimir la cadena.
 
-```
+```C
 puts(texto);
 printf("%s", texto);
 ```
@@ -176,7 +177,7 @@ printf("%s", texto);
 
 Si se desea imprimir caracter por caracter, una opción es:
 
-```
+```C
 for(i =0; texto[i] != '\0'; i++)
   printf("%d %c\n", i, texto[i]);
 ```
@@ -190,7 +191,7 @@ Esto generaría la impresión del subíndice y el caracter contenido en cada pos
 ```
 
 Si se desea imprimir al revez elemento a elemento de la cadena:
-```
+```C
 for(i =0; texto[i] != '\0'; i++);
 
 for(i--  ; i>=0 ; i--)
