@@ -77,19 +77,140 @@ Es equivalente a:
 ```
 char palabra[7]={'h', 'o', 'l','a', '\0'};
 ```
-Note:
-* En el primer ejemplo se usan comillas dobles: **"**
+**Note**:
+* En el primer ejemplo se usan comillas dobles: **"**, ... esto permite declarar un vector de manera más natural sin necesidad de escribir elemento por elemento usando comillas simples. Estos arreglos se les denomina cadenas.
+* De manera automática, después de el último caracter se agrega un `'\0'`, se le llama **final de cadena**, cuyo valor en ASCII es **0**.
+* En el segundo ejemplo se agrega explícitamente el `'\0'` aunque no es necesario, ya que recordamos que los elementos no inicializados se toman como **0**.
+* Recuerde que si se desea inicializar elemento por elemento, se deben usar comillas simples. En caso contrario, usar comillas dobles.
+
+
+Es posible hacer una declaración como la siguiente:
+```
+char palabra[]={'h', 'o', 'l','a', '\0'};
+char otro[]="otro";
+```
+El compilador calcula directamente el tamaño, en este caso de 5 para ambas cadenas.
+* Recuerde que la cadena **otro** tiene al final de manera implícita el caracter `'\0'`.
+
+
+Otro caso muy peculiar es el siguiente:
+
+```
+char palabra[10]={'\0'};
+char otro[10]="";
+```
+
+Ambos arreglos son de tamaño 10, con todos sus elementos inicializados en `'\0'`.
 
 
 ## Ejemplo de acceso a un elemento del arreglo.
 
+La posición numérica de un elemento de un arreglo se denomina **subíndice**, éste debe ser un entero o una expresión numérica que genere un entero. Si se desea acceder a un elemento de un arreglo usando una expresión, ésta se evalúa primero para generar el subíndice al que se accesará.
 
-La posición numérica que se encuentra entre corchetes se denomina, de manera formal, subíndice. Un
-subíndice debe ser un entero o una expresión entera. Si un programa utiliza una expresión como subíndice,
-entonces la expresión es evaluada para determinar el subíndice. Por ejemplo, si a = 5 y b = 6, entonces la
-instrucción
-c[ a + b ] +=2;
+Por ejemplo, si las variables `i=4` y `j=1` se usan para acceder al arreglo **v** en el siguiente ejemplo:
+```
+v[ i + j * 2 ] = 25;
+```
+
+Se evaluará la expresión: `4+1*2 = 6`, por lo que se estaría escribiendo un *25* en la posición 6 del vector.
+
+## Arreglos para acceder a arreglos
+Suponga el siguiente fragmento de código:
+
+```
+int v[4]={1,2,3,4};
+int g[200]={100,200,300};
+g[ v[0]+1 ]++;
+```
+
+En la tercer línea de código, se estaría evaluando en primer lugar la expresión `v[0]+1 = 1+1 = 2`, por lo que se accede al elemento del arreglo **g**, `g[2]` y se incrementa su valor en 1, por lo que `g[2]` tomaría como valor: `g[2]=301`
 
 
-Ejemplo 
+### Ejemplo de acceso a cadenas
+
+Suponga el siguiente fragmento de código:
+
+```
+int i;
+int cont=0;
+char texto[]="abandonado";
+```
+
+Se usará el siguiente ciclo para contar la cantidad de veces que el caracter **'a'** aparece en el arreglo **texto**:
+
+```
+for(i=0; texto[i] != '\0'; i++){
+  if(texto[i] == 'a')
+    cont++;
+}
+printf("Número de veces = %d\n", cont);
+```
+
+* ¿Qué valor imprimirá?
+* Es importante notar que todas las cadenas deben tener el caracter de final de cadena al final, de esta forma se pueden usar instrucciones como:
+
+```
+printf("%s", texto);
+puts(texto);
+```
+para imprimir el contenido de la cadena **texto**.
+
+
+El no considerar el final de cadena puede llevar a comportamientos *indeterminados* (no deseados).
+
+
+### Impresión de los elementos de un arreglo.
+
+Si se declara el arreglo de caracteres **texto** de la siguiente forma:
+```
+char texto[]= "hola";
+```
+
+Se pueden usar algunas  funciones como para imprimir la cadena.
+
+```
+puts(texto);
+printf("%s", texto);
+```
+
+
+Si se desea imprimir caracter por caracter, una opción es:
+
+```
+for(i =0; texto[i] != '\0'; i++)
+  printf("%d %c\n", i, texto[i]);
+```
+Esto generaría la impresión del subíndice y el caracter contenido en cada posición (sin mostrar el final de cadena, éste es un caracter no imprimible):
+
+```
+0 h
+1 0
+2 l
+3 a
+```
+
+Si se desea imprimir al revez elemento a elemento de la cadena:
+```
+for(i =0; texto[i] != '\0'; i++);
+
+for(i--  ; i>=0 ; i--)
+  printf("%d %c\n", i, texto[i]);
+```
+
+El primer ciclo **for** calcula el tamaño de la cadena (la posición del final de cadena). En el segundo ciclo, se regresa una posición (el último caracter) y de ahí se empieza a imprimir.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
