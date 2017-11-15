@@ -301,7 +301,93 @@ O también podría calcularse al mismo tiempo que se imprimen los datos. En este
 ```
 
 
+## Ejemplo 02: Impresión y recorrido sobre los datos de un arreglo 
 
+```C
+#include<stdio.h> 
+int main () 
+{ 
+  int A[]={2,-3,4,5,8, 6,7,-4,3,2}, i; 
+
+    //ciclo para recorrer el arreglo e imprimir cada elemento
+    for(i=0; i<10; i++)
+        printf("A[%d] = %d \n", i, A[i]);
+
+  return 0; 
+} 
+```
+
+Note que se imprime el índice del elemento dentro del arreglo y su valor.
+La ejecución del programa sería:
+
+```
+./programa
+A[0] = 2 
+A[1] = -3 
+A[2] = 4 
+A[3] = 5 
+A[4] = 8 
+A[5] = 6 
+A[6] = 7 
+A[7] = -4 
+A[8] = 3 
+A[9] = 2 
+```
+
+## Ejemplo 03: Mostrar y capturar elementos de un arreglo
+
+
+```C
+#include<stdio.h> 
+int main () 
+{ 
+  int A[5]={2,-3}, i; 
+
+    printf("\nValores contenidos en el arreglo\n");
+    for(i=0; i<5; i++)
+        printf("A[%d] = %d \n", i, A[i]);
+
+    //ciclo para leer los elementos del arreglo
+    printf("\nCaptura de cada elemento del arreglo\n");
+    for(i=0; i<5; i++)
+    {
+            printf("A[%d] = ?", i);
+            scanf("%d", &A[i]);
+    }
+
+    printf("\nValores leídos por teclado\n");
+    for(i=0; i<5; i++)
+        printf("A[%d] = %d \n", i, A[i]);
+  return 0; 
+} 
+```
+En este ejemplo se inicializan 2 elementos, de un arreglo de 5 elementos - acá lo importante es que recuerden que si se inicializa al menos un elemento, el resto se inician por default en cero. Se imprime dicho arreglo para mostrar lo anterior.
+Se captura cada uno de los elementos del arreglo. Finalmente se imprimen los valores que sustituyen a los que estaban originalmente almacenados en el arreglo.
+
+```
+./programa
+
+Valores contenidos en el arreglo
+A[0] = 2 
+A[1] = -3 
+A[2] = 0 
+A[3] = 0 
+A[4] = 0 
+
+Captura de cada elemento del arreglo
+A[0] = ?9
+A[1] = ?2
+A[2] = ?-3
+A[3] = ?2
+A[4] = ?3
+
+Valores leídos por teclado
+A[0] = 9 
+A[1] = 2 
+A[2] = -3 
+A[3] = 2 
+A[4] = 3 
+```
 
 
 
