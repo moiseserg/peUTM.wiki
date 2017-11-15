@@ -200,7 +200,31 @@ for(i--  ; i>=0 ; i--)
 
 El primer ciclo **for** calcula el tamaño de la cadena (la posición del final de cadena). En el segundo ciclo, se regresa una posición (el último caracter) y de ahí se empieza a imprimir.
 
+```
+3 a
+2 l
+1 0
+0 h
+```
 
+### Cálculo de la longitud de una cadena
+
+Este caso ya se había usado en el siguiente código:
+
+```C
+for(i =0; texto[i] != '\0'; i++);
+```
+
+Al terminar el ciclo, i quedará con la posición del final de cadena que corresponde con la longitud de la cadena.
+
+El código anterior puede verse como:
+
+```C
+for(i =0; texto[i] != '\0'; i++){ }
+```
+
+Nota:
+* Debe tener cuidado al usar el for con **;** después de él.
 
 
 
