@@ -224,10 +224,81 @@ for(i =0; texto[i] != '\0'; i++){ }
 ```
 
 Nota:
-* Debe tener cuidado al usar el for con **;** después de él.
+* Debe tener cuidado al usar el **for** con **;** después de él. Por ejemplo, un código como:
+
+```C
+for(i =0; texto[i] != '\0'; i++);{ 
+   /*   codigo */
+}
+```
+
+Siempre ejecutaría el código entre las llaves una vez, y no las veces que podría ser la intensión, debido a que el código anterior puede verse como:
+
+```C
+for(i =0; texto[i] != '\0'; i++){
+}
+{ 
+   /*   codigo */
+}
+```
 
 
+## Ejemplo 01: Lectura de elementos en un vector. Y calculo del promedio.
 
+Suponga que se tiene un problema en donde se indica al inicio cuántos elementos se leerán y se desea imprimir todos  los elementos y el promedio. Suponga que los valores numéricos introducidos son de tipo real.
+
+```C
+#include <stdio.h>
+
+int main(){
+  int n, i;
+  double datos[100], suma=0;
+  //cuántos elementos
+  scanf("%d", &n); 
+
+  //ciclo para lectura de los datos.
+  for(i=0; i<n ; i++){
+    scanf("%lf", &datos[i]);
+  }
+  
+  //ciclo para mostrar los datos.
+  for(i=0; i<n ; i++){
+    printf("%0.2lf\n", datos[i]);
+  }
+  
+  //ciclo para calcular la suma de todos los elementos.
+  for(i=0; i<n ; i++){
+     suma += datos[i];
+  }
+  //mostrar promedio
+  printf("%.2lf", suma/n);
+  
+  return 0;
+}
+```
+
+Note que el ciclo para la lectura de los datos accesa a las direcciones requeridas por el **scanf** con el **&** antes de la variable y su subíndice. 
+
+Para la impresión de los datos se usa únicamente el subíndice y el nombre de la variable sin el **&**. 
+
+El ciclo para calcular la suma podría escribirse también de otras formas más abreviadas, una de ellas puede ser:
+
+
+```C
+  for(i=0; i<n ; suma+=datos[i],  i++);
+```
+
+O también podría calcularse al mismo tiempo que se imprimen los datos. En este caso la última parte del código podría escribirse como:
+
+```C
+  //ciclo para mostrar los datos.
+  for(i=0, suma=0; i<n ; suma+=datos[i],  i++){
+    printf("%0.2lf\n", datos[i]);
+  }
+
+  //mostrar promedio
+  printf("%.2lf", suma/n);
+```
 
 
 
