@@ -416,7 +416,7 @@ void lectura1(double v[], int *n){
 		scanf("%d", &v[i]);
 	}
 
-	*n = nn;
+	*n = nn; //se guarda la respuesta
 }
 ```
 
@@ -470,10 +470,55 @@ int main(){
 	//variable para mantener el total de valores  en v[]
 	int n;
 
-	n= lectura1(v);
+	n= lectura2(v);
 
 	return 0;
 }
 ```
 
-Al igual que `lectura1`, `lectura2` recibe la *dirección en memoria* donde está el vector `v`. La diferencia es que obtiene como respuesta un valor, que corresponde a la cantidad de elementos leídos dentro del vector. Recordar que los índices de estos elementos inician en el índice `0` y terminan en  `n-1`.
+Al igual que en la función anterior, `lectura2` recibe la *dirección en memoria* donde está el vector `v`. La diferencia es que obtiene como respuesta un valor, que corresponde a la cantidad de elementos leídos dentro del vector. Recordar que los índices de estos elementos inician en el índice `0` y terminan en  `n-1`.
+
+
+### Cálculo de la media aritmética sobre el vector 
+
+Para el cálculo de la media, se requiere el vector y la cantidad de elementos que hay en él. Puede enviarse la respuesta usando la instrucción return o usando una variable por referencia, se mostrarán ambos casos.
+
+
+
+
+```C
+double media1(double v[], int n){
+	int i;
+	double suma=0;
+
+	//ciclo controlado por n
+	for(i=0; i<n; i++ ){
+		suma += v[i];
+	}
+
+	return suma/n;
+}
+```
+
+
+Ahora la versión usando apuntadores:
+
+```C
+void media2(double v[], int n, double *media){
+	int i;
+	double suma=0;
+
+	//ciclo controlado por n
+	for(i=0; i<n; i++ ){
+		suma += v[i];
+	}
+
+	//se almacena la respuesta en el apuntador
+	*media =  suma/n;
+}
+```
+
+
+
+
+
