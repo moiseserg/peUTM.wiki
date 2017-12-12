@@ -365,14 +365,115 @@ Después de llamar a la función: 2
 
 ***
 
-## Los vectores y matrices se pasan por referencia
+## Ejemplo con vectores.
 
-. . . . 
+Suponga que se desea hacer un programa para leer un vector de números de punto flotante (máximo 100 elementos) y que calcule la media aritmética.
 
-Ejemplos de paso por referencia:
  
 ```C
-int getArabigo(char r[]); 
-  /// código que depende de la variable r
+int main(){
+	//declaración del vector.
+	double v[100];
+
+	//variable para mantener el total de valores  en v[]
+	int n;
+
+
+
+
+	return 0;
 }
 ```
+
+
+Se puede crear una función que se encargue únicamente de leer los datos desde el teclado. Para ello, se deberá recibir la cantidad de elementos y los elementos como tal.
+
+Suponga una entrada como la siguiente:
+
+
+```
+5
+1.25
+1.82
+1.69
+1.48
+1.26
+```
+
+Entonces la función deberá leer al inicio la cantidad de elementos **n** y enseguida se puede usar un ciclo controlado por **n** para leer cada uno de los elementos del vector. 
+
+La función puede además recibir una variable por referencia para guardar la cantidad de elementos leídos. 
+
+```C
+void lectura1(double v[], int *n){
+	int i;
+	int nn;
+	//lectura de la cantidad de elementos en el vector.
+	scanf("%d", &nn);
+
+	//ciclo controlado por nn
+	for(i=0; i<nn; i++ ){
+		scanf("%d", &v[i]);
+	}
+
+	*n = nn;
+}
+```
+
+Otra alternativa es regresar la cantidad de elementos leídos y no usar la variable **n** por referencia, sino regresar dicho valor usando la instrucción `return`.
+
+
+```C
+int  lectura2(double v[]){
+	int i;
+	int n;
+	//lectura de la cantidad de elementos en el vector.
+	scanf("%d", &n);
+
+	//ciclo controlado por n
+	for(i=0; i<n; i++ ){
+		scanf("%d", &v[i]);
+	}
+
+	return n;
+}
+```
+
+
+La llamada en la función `main` para usar la función `lectura1` tendría que ser de la siguiente manera:
+
+```C
+int main(){
+	//declaración del vector.
+	double v[100];
+
+	//variable para mantener el total de valores  en v[]
+	int n;
+
+	lectura1(v, &n);
+
+	return 0;
+}
+```
+
+Note que `lectura1` recibe como primer parámetro `v` esto es la *dirección en memoria* en que inicia el vector. Así mismo, el segundo parámetro es `&n`, que es también una dirección de memoria, sólo que corresponde a la dirección de la variable `n`.
+
+
+
+La llamada en la función `main` para usar la función `lectura2` tendría que ser de la siguiente manera:
+
+```C
+int main(){
+	//declaración del vector.
+	double v[100];
+
+	//variable para mantener el total de valores  en v[]
+	int n;
+
+	n= lectura1(v);
+
+	return 0;
+}
+```
+
+Al igual que `lectura1`, `lectura2` recibe la *dirección en memoria* donde está el vector `v`. La diferencia es que obtiene como respuesta un valor, que corresponde a la cantidad de elementos leídos dentro del vector. Recordar que los índices de estos elementos inician en el índice `0` y terminan en  `n-1`.
