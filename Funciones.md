@@ -585,7 +585,7 @@ void imprimir(int m[10][10], int filas, int cols){
 
 En esta función, **filas** y **cols** se pasan por valor, **m** se pasa por referencia.
 
-Se invoca desde el main de la siguente forma:
+Se invoca desde el *main* de la siguiente forma:
 
 ```C
 int main(){
@@ -599,5 +599,52 @@ int main(){
 	return 0;
 }
 ```
+
+
+Generando la siguiente salida:
+
+```
+    1    2    3    0    0    0    0    0    0    0
+    4    0    0    0    0    0    0    0    0    0
+    5    6    7    8    9    0    0    0    0    0
+    0    0    0    0    0    0    0    0    0    0
+    0    0    0    0    0    0    0    0    0    0
+    0    0    0    0    0    0    0    0    0    0
+    0    0    0    0    0    0    0    0    0    0
+    0    0    0    0    0    0    0    0    0    0
+    0    0    0    0    0    0    0    0    0    0
+    0    0    0    0    0    0    0    0    0    0
+```
+
+Recuerde que los elementos no inicializados explicitamente toman un valor de `0`.
+
+### Otra forma de escribir la función imprimir
+Como ejemplo, se realizará la misma función de imprimir usando una función que recibe un arreglo de una dimensión ( adelante, se enviará una fila de la matriz, la cual se puede accesar como m[**i**]) y lo imprime.
+
+
+```C
+void imprimirFila(int f[10], int cols){
+	int j;
+	for(j=0; j<cols; j++ ){
+		printf("%5d", f[j]);	
+}
+```
+
+Supongamos que se desea usar la función `imprimirFila` para imprimir los elementos de cada fila de la matriz, esto puede hacerse así:
+
+```C
+void imprimirMatriz(int m[10][10], int filas, int cols){
+	int i, j;
+	for(i=0; i<filas; i++ ){
+		imprimirFila(m[i], cols);
+		printf("\n");
+	}
+}
+```
+
+
+Note que al usar `imprimirFila` requiere que se envíe un arreglo de enteros, su **prototipo** indica que tiene como parámetros: `int f[10], int cols`, que corresponden a un vector de tipo `int` y un entero. Las matrices se accesan de la misma forma en la función `main`  y en la función `imprimirMatriz`. Por ello se envía como parámetro `m[i]`, de igual forma se podría enviar `&m[i][0]` -compruébalo tú mismo.
+
+
 
 
