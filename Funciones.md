@@ -517,6 +517,87 @@ void media2(double v[], int n, double *media){
 ```
 
 
+## Ejemplo usando matrices
 
+Suponga que en `main` está declarada la siguiente matriz 
+
+```C
+int main(){
+	//declaración del vector.
+	int  m[10][10]={
+		{1,2,3},
+		{4},
+		{5,6,7,8,9}
+	};
+	return 0;
+}
+```
+
+Con respecto a la matriz, suponiendo que la matriz está localizada en la dirección de memoria *0x1000*, responda las siguientes preguntas:
+
+* ¿Qué imprime `printf("%p\n", m);`?
+* ¿Qué imprime `printf("%p\n", m[0]);`?
+* ¿Qué imprime `printf("%p\n", m[1]);`?
+* ¿Qué imprime `printf("%p\n", m[9]);`?
+* ¿Qué imprime `printf("%p\n", m+1);`?
+* ¿Qué imprime `printf("%p\n", m[0]+2);`?
+* ¿Qué imprime `printf("%p\n", m[1]+2);`?
+* ¿Qué imprime `printf("%p\n", &m[0][2]);`?
+* ¿Qué imprime `printf("%p\n", &m[1][2]);`?
+* ¿Qué imprime `printf("%p\n", &m[4][2]);`?
+* ¿Qué imprime `printf("%d\n", m[0][2]);`?
+* ¿Qué imprime `printf("%d\n", m[2][0]);`?
+* ¿Qué imprime `printf("%d\n", m[2][3]);`?
+* ¿Qué imprime `printf("%d\n", m[1][2]);`?
+* ¿Qué imprime `printf("%d\n", m[1][10]);`?
+
+
+Suponga que se desea crear una función para mostrar los valores de la matriz.
+
+### Mandando la matriz completa y mostrar todos los elementos
+
+La función, debido a que no regresa valores, sería de tipo *void*.
+
+
+```C
+void imprimir(int m[10][10], int filas, int cols){
+
+}
+```
+
+Notar que se envía como parámetro la matriz, ésta se pasa por referencia (se envía realmente la dirección de memoria donde están los datos, **C** entiende que es una matriz de ciertas dimensiones -por ello es necesario enviar las dimensiones en los corchetes- y el acceso a los elementos de la matriz es igual que en donde se envió la matriz como parámetro).  Con esto, cualquier cambio a los valores se verán reflejados en la matriz original.
+
+La función se completaría, por ejemplo con el siguiente código.
+
+
+
+```C
+void imprimir(int m[10][10], int filas, int cols){
+	int i, j;
+	for(i=0; i<filas; i++ ){
+		for(j=0; j<cols; j++ ){
+			printf("%5d", m[i][j]);	
+		}
+		printf("\n");
+	}
+}
+```
+
+En esta función, **filas** y **cols** se pasan por valor, **m** se pasa por referencia.
+
+Se invoca desde el main de la siguente forma:
+
+```C
+int main(){
+	//declaración del vector.
+	int  m[10][10]={
+		{1,2,3},
+		{4},
+		{5,6,7,8,9}
+	};
+	imprimir(m, 10, 10);
+	return 0;
+}
+```
 
 
