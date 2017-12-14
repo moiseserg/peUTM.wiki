@@ -645,6 +645,51 @@ void imprimirMatriz(int m[10][10], int filas, int cols){
 
 Note que al usar `imprimirFila` requiere que se envíe un arreglo de enteros, su **prototipo** indica que tiene como parámetros: `int f[10], int cols`, que corresponden a un vector de tipo `int` y un entero. Las matrices se accesan de la misma forma en la función `main`  y en la función `imprimirMatriz`. Por ello se envía como parámetro `m[i]`, de igual forma se podría enviar `&m[i][0]` -compruébalo tú mismo.
 
+### Cálculo de la suma de los elementos de cada fila y columna.
+
+Suponga que dada la matriz, se desea imprimir la suma de todos los elementos que hay en cada fila
+
+
+```C
+void sumasXfila(int m[10][10], int filas, int cols){
+	int i, j;
+
+	for( i=0; i<n; 	i++ ){
+		int suma=0;
+		for( j=0; j<m; 	j++ ){
+			suma+=m[i][j];
+		}
+		printf("%d\n", suma);
+	}
+}
+```
+Puntos importantes:
+* Recuerdar que cuando se deseen calcular sumas de varios elementos es importante identificar el punto en donde se debe inicializar algún acumulador.
+* Tomar en cuenta que el ámbito de `suma` es dentro del ciclo for más externo, después de terminar el ciclo, dicha variable deja de existir. Tratar de acceder a la variable fuera del ciclo causaría un error.
+
+* Un error común es inicializar suma de la siguiente forma:
+
+```C
+void sumasXfila(int m[10][10], int filas, int cols){
+	int i, j;
+	int suma=0;
+	for( i=0; i<n; 	i++ ){
+		for( j=0; j<m; 	j++ ){
+			suma+=m[i][j];
+		}
+		printf("%d\n", suma);
+	}
+}
+```
+
+Esto calcularía la suma de todos los elementos de la matriz, siendo que el ejemplo tratado es con respecto a la suma de cada fila, por separado.
+
+
+
+
+
+
+
 
 
 
