@@ -950,10 +950,46 @@ void insertar(char cargas[100][20], char id[20], int *numC){
 }
 ```
 
-* La función `strcpy` permite copiar la cadena que está contenida en `id` y guardarla en la fila `*numC` de la matriz **cargas**, note que esta fila es un arreglo unidimensional de caracteres, por lo tanto son del mismo tipo y strcpy puede operar sobre ellos. No olvide incluir `string.h`.
+* La función `strcpy` permite copiar la cadena que está contenida en `id` y guardarla en la fila `*numC` de la matriz **cargas**, note que esta fila es un arreglo unidimensional de caracteres, por lo tanto son del mismo tipo y [strcpy](http://c.conclase.net/librerias/?ansifun=strcpy) puede operar sobre ellos. No olvide incluir `string.h`.
 * La función `exit(EXIT_FAILURE);` indica que se debe terminar el programa informando que fue por la detección de un fallo. Para usar esta función se debe incluir  la biblioteca `stdlib.h`.
 
+### Función `preguntar`
 
+Note que la función preguntar debe considerar que los datos están en un arreglo de cadenas (de manera abstracta), como ya se indicó anteriormente.
+
+
+| Índice | valor | 
+| :----: | :---- |
+| 0      |   001 |
+| 1      |   007 |
+| 2      |   200 |
+
+* Si se busca `200` la respuesta deberá ser 0, porque no se requiere quitar elementos para poder llegar al contenedor.
+* Si se busca `007` la respuesta deberá ser 1, porque  se requiere quitar 1 elemento para poder llegar al contenedor.
+* Si se busca `001` la respuesta deberá ser 2.
+
+Si se tiene el escenario anterior,  la variable `numContenedores = 3`. Por lo tanto, se puede usar para recorrer la pila desde el *tope* para buscar el elemento indicado. 
+
+Los parámetros son prácticamente los mismos, con la excepción de que no se debe modificar la variable que indica el número de contenedores en la pila, y deberá regresar una respuesta que corresponde al número de contenedores que deben quitarse para llegar al que tiene el identificador recibido como parámetro.
+
+
+```C
+int preguntar(char cargas[100][20], char id[20], int numC){
+	int resp =0;
+	for(numC--; numC>=0 ; numC--, resp++){
+		if(strcmp(cargas[numC], id)==0){
+			return resp;
+		}
+	}
+	return -1; //error el contenedor no está
+}
+```
+
+* La inicialización del `for` indica que `numC` debe disminuirse en 1, para tener el índice en que está el elemento que está en el tope.
+* La función `strcmp` regresa `0` si las cadenas son iguales, vea el siguiente [link ](http://c.conclase.net/librerias/?ansifun=strcmp) para mayores detalles.
+* Se agregó un valor de retorno de `-1` que permite indicar que el contenedor no está en la pila, aunque el problema no contempla este caso.
+
+El resto del código se deja a consideración del lector.
 
 
 
