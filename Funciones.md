@@ -654,9 +654,9 @@ Suponga que dada la matriz, se desea imprimir la suma de todos los elementos que
 void sumasXfila(int m[10][10], int filas, int cols){
 	int i, j;
 
-	for( i=0; i<n; 	i++ ){
+	for( i=0; i<filas; 	i++ ){
 		int suma=0;
-		for( j=0; j<m; 	j++ ){
+		for( j=0; j<cols; 	j++ ){
 			suma+=m[i][j];
 		}
 		printf("%d\n", suma);
@@ -673,8 +673,8 @@ Puntos importantes:
 void sumasXfila(int m[10][10], int filas, int cols){
 	int i, j;
 	int suma=0;
-	for( i=0; i<n; 	i++ ){
-		for( j=0; j<m; 	j++ ){
+	for( i=0; i<filas; 	i++ ){
+		for( j=0; j<cols; 	j++ ){
 			suma+=m[i][j];
 		}
 		printf("%d\n", suma);
@@ -685,11 +685,99 @@ void sumasXfila(int m[10][10], int filas, int cols){
 Esto calcularía la suma de todos los elementos de la matriz, siendo que el ejemplo tratado es con respecto a la suma de cada fila, por separado.
 
 
+Al igual que el ejemplo anterior,  suponga que se desea hacer las sumas, pero por fila, note que puede hacerse una función que reciba un arreglo **uni**-dimensional calcule la suma e   regrese (o imprima, según se considere) la suma: 
+
+```C
+int sumaArreglo(int m[10], int n){
+	int i, suma=0;
+	for( i=0; i<n; 	i++ ){
+		suma+=m[i];
+	}
+	return suma;
+}
+```
+
+Tomando en cuenta la función `sumaArreglo`, una función que haga lo mismo que `sumasXfila` que use `sumaArreglo` puede escribirse como:
+
+```C
+void sumasXfila2(int m[10][10], int filas, int cols){
+	int i, j;
+	for( i=0; i<filas; 	i++ ){
+		printf("%d\n", sumaArreglo(m[i], cols));
+	}
+}
+```
+
+Note que es más compacto y simple el código, lo que generalmente causa confusión en los estudiantes es la llamada a las funciones y la escritura del prototipo de las funciones. Para esto, tome en cuenta que `m[i]` es un arreglo de 1 dimensión. Por otro lado, acceder a `m[i][j]` es el dato en la posición `j` del renglón `i`. y `m` es la matriz completa.
+
+Regresando a la función `main`  puede escribirse:
 
 
+```C
+int main(){
+	//declaración del vector.
+	int  m[10][10]={
+		{1,2,3},
+		{4},
+		{5,6,7,8,9}
+	};
+	imprimir(m, 10, 10);
+	sumasXfila(m, 10,10);
+	return 0;
+}
+```
 
+o usando la función `sumasXfila2`, con los mismos parámetros.
 
+```C
+int main(){
+	//declaración del vector.
+	int  m[10][10]={
+		{1,2,3},
+		{4},
+		{5,6,7,8,9}
+	};
+	imprimir(m, 10, 10);
+	sumasXfila2(m, 10,10);
+	return 0;
+}
+```
 
+Finalmente, suponga que tiene el siguiente `main`
 
+```C
+int main(){
+	//declaración del vector.
+	int  m[5][5]={
+		{1,2,3},
+		{4},
+		{5,6,7,8,9},
+		{1, -7, 2},
+		{18}
+	};
+	int otro[5] = {2,9,3};	
+
+	/**
+	 * Aquí las siguientes llamadas
+	 */
+}
+```
+
+¿Qué imprimirían las siguientes llamadas?
+
+* `sumasXfila (m, 5,5);`
+* `sumasXfila2(m, 3,4);`
+* `sumasXfila (m, 4,3);`
+* `sumasXfila2(m, 2,5);`
+* `sumasXfila2(m, 2,5);`
+
+* `sumaArreglo(m[0], 3);`
+* `sumaArreglo(m[2], 5);`
+* `sumaArreglo(otro, 5);`
+* `sumaArreglo(otro, 3);`
+
+¿Qué valor generaría la siguiente llamada (note que hay errores)?
+* `sumaArreglo(m[1], 7);`
+* `sumaArreglo(otro, 7);`
 
 
