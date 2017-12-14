@@ -903,6 +903,7 @@ Orden 1
 Orden 2 001
 ```
 
+### Función `insertar`
 
 La función `insertar` debe colocar un elemento al final de la pila, note que el valor de `numContenedores` corresponde exactamente con la posición en que debe colocarse el `id`; después de agregarse el contenedor debe incrementarse en 1 `numContenedores`. Note que esta variable contiene la cantidad de elementos que hay en la **pila** y además cuando se quiere insertar indica la posición para insertar el siguiente elemento de la pila.
 
@@ -911,5 +912,49 @@ Basado en lo anterior, la función insertar recibe:
 * La matriz `cargas[100][20]` por referencia, que es el sitio donde se almacenará el identificador.
 * `id[20]` (identificador) por referencia - porque los vectores se pasan por referencia.
 * `numContenedores` por referencia, para poderlo modificar dentro de la función.
+
+
+```C
+void insertar(char cargas[100][20], char id[20], int *numC){
+	
+	int n=*numC;
+	strcpy(cargas[n], id); 
+	n++;
+	*numC = n;
+}
+```
+
+para acceder al valor de `numC`  se antepone un `*`, este permite obtener el valor que está almacenado en la variable `numC`, recuerde que esta variable almacena una dirección en donde se ubica un valor entero. Si no se desea usar la variable `n`, puede usarse directamente el valor en la dirección almacenada en `numC` usando el operador de desreferenciación `*`, como en el siguiente código.
+
+
+```C
+void insertar(char cargas[100][20], char id[20], int *numC){
+	strcpy(cargas[ *numC ], id); 
+	(*numC)++;
+}
+```
+
+Esta implementación tiene la desventaja que siempre se insertan elementos al final de la estructura pila, sin verificar primero si hay espacio. Si se desea verificar antes de insertar elementos, para así no generar fallos en tiempo de ejecución por accesos incorrectos a zonas de memoria, puede hacerse una validación como la siguiente:
+
+
+
+```C
+void insertar(char cargas[100][20], char id[20], int *numC){
+
+	if(*numC < 100){
+		strcpy(cargas[ *numC ], id); 
+		(*numC)++;
+	}
+	else 
+		exit(EXIT_FAILURE);
+}
+```
+
+* La función `strcpy` permite copiar la cadena que está contenida en `id` y guardarla en la fila `*numC` de la matriz **cargas**, note que esta fila es un arreglo unidimensional de caracteres, por lo tanto son del mismo tipo y strcpy puede operar sobre ellos. No olvide incluir `string.h`.
+* La función `exit(EXIT_FAILURE);` indica que se debe terminar el programa informando que fue por la detección de un fallo. Para usar esta función se debe incluir  la biblioteca `stdlib.h`.
+
+
+
+
 
 
