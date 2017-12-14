@@ -803,9 +803,113 @@ La lógica del problema sugiere una estructura que vaya agregando elementos al f
 
 La matriz contendría la siguiente información si se considera como un arreglo de dos dimensiones:
 
-| Fila\columna  |      0  |      1  |      2  |      3  |      4  | 
-| :----:        | ----:   |   ----: |   ----: |   ----: |   ----: |
-| 0             |  '0'    |    '0'  |    '1'  |    '\0' |    '\0' |
-| 1             |  '0'    |    '0'  |    '7'  |    '\0' |    '\0' |
-| 2             |  '2'    |    '0'  |    '0'  |    '\0' |    '\0' |
+| Fila\columna  |      0  |      1  |      2  |      3  |      4  |     ... |        | 
+| :----:        | ----:   |   ----: |   ----: |   ----: |   ----: |  :----: |   ----: |
+| 0             |  '0'    |    '0'  |    '1'  |    '\0' |    '\0' |    ...  |    '\0' |
+| 1             |  '0'    |    '0'  |    '7'  |    '\0' |    '\0' |    ...  |    '\0' |
+| 2             |  '2'    |    '0'  |    '0'  |    '\0' |    '\0' |    ...  |    '\0' |
+
+
+
+El ejemplo de entrada maneja 3 casos: 
+* Descargar un contenedor.
+* Pregunta cuátos contenedores hay que quitar para poder llegar hasta alguno que se indica.
+* Quitar el contenedor que está encima de los demás (en el tope).
+
+La entrada de ejemplo completa es la siguiente:
+
+```
+D 001
+D 007
+D 200
+P 007
+P 001
+T
+T
+P 001
+```
+
+Se empezará procesando la entrada. Este código se hará en el main auxiliándose de una función que tome una cadena de texto como parámetro y regrese un entero indicando la *orden*, por otro lado, usando paso por referencia se regresará el **id** del contenedor (si existe) en una cadena.
+
+```C
+int orden(char linea[], char id[]){
+	char letra;
+	//sscanf para leer datos desde una cadena
+	sscanf(linea, "%c %s", &letra, id);
+	
+	switch(letra){
+		case 'D': return 0;
+		case 'T': return 1;
+		case 'P': return 2;
+	}
+
+	return -1; //por si hubiese alguna orden no reconocida
+}
+```
+
+
+El cuerpo del `main` y la lógica para responder a alguna de las 3 órdenes  puede quedar de la siguiente forma:
+
+
+```C
+int main(){
+	char cargas[100][20], linea[25], id[20];
+	int numContenedores = 0;
+
+	while(1){
+		fgets(linea, 25, stdin);
+
+		//salir si no hay más ordenes
+		if(feof(stdin))
+			break;
+		
+		int opc = orden(linea, id); 
+		switch(opc){
+			case 0: insertar(?);
+					break;
+	
+			case 1: quitar(?);
+					break;
+
+			case 2: preguntar(?);
+					break;
+		}
+	}
+}
+```
+
+
+En los 3 casos de `main` se realiza alguna acción que estamos por definir en las siguientes líneas. Por ahora, para probar que la función `orden` trabaja correctamente puede agregarse después de su llamada algo como: 
+
+```C
+	printf("Orden %d ", opc);
+	if(opc != 1)
+		printf("%s\n", id);
+	else 
+		printf("\n");
+```
+
+con fines únicamente de comprobar el funcionamiento correcto de la función orden - este código después puede comentarse para evitar que se ejecute en la versión final. Si es el caso, se apreciará la siguiente salida.
+
+```
+./descargaPuerto < descargaPuerto.in 
+Orden 0 001
+Orden 0 007
+Orden 0 200
+Orden 2 007
+Orden 2 001
+Orden 1 
+Orden 1 
+Orden 2 001
+```
+
+
+La función `insertar` debe colocar un elemento al final de la pila, note que el valor de `numContenedores` corresponde exactamente con la posición en que debe colocarse el `id`; después de agregarse el contenedor debe incrementarse en 1 `numContenedores`. Note que esta variable contiene la cantidad de elementos que hay en la **pila** y además cuando se quiere insertar indica la posición para insertar el siguiente elemento de la pila.
+
+Basado en lo anterior, la función insertar recibe:
+
+* La matriz `cargas[100][20]` por referencia, que es el sitio donde se almacenará el identificador.
+* `id[20]` (identificador) por referencia - porque los vectores se pasan por referencia.
+* `numContenedores` por referencia, para poderlo modificar dentro de la función.
+
 
