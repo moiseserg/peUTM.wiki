@@ -803,9 +803,9 @@ La lógica del problema sugiere una estructura que vaya agregando elementos al f
 
 La matriz contendría la siguiente información si se considera como un arreglo de dos dimensiones:
 
-| Renglón | $col_0$ | $col_1$ | $col_2$ | $col_3$ | $col_4$ | 
-| :----:  | ----:   |   ----: |   ----: |   ----: |   ----: |
-| 0       |  '0'    |    '0'  |    '1'  |    '\0' |    '\0' |
-| 1       |  '0'    |    '0'  |    '7'  |    '\0' |    '\0' |
-| 2       |  '2'    |    '0'  |    '0'  |    '\0' |    '\0' |
+| Fila\columna  |      0  |      1  |      2  |      3  |      4  | 
+| :----:        | ----:   |   ----: |   ----: |   ----: |   ----: |
+| 0             |  '0'    |    '0'  |    '1'  |    '\0' |    '\0' |
+| 1             |  '0'    |    '0'  |    '7'  |    '\0' |    '\0' |
+| 2             |  '2'    |    '0'  |    '0'  |    '\0' |    '\0' |
 
