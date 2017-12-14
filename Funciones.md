@@ -781,3 +781,31 @@ int main(){
 * `sumaArreglo(otro, 7);`
 
 
+## Problema *Descarga en el puerto*
+Primero revise el texto en este  [link](https://omegaup.com/arena/problem/Descarga-en-el-puerto#problems)
+
+Después de ejecutar las primeras tres instrucciones
+```
+D 001
+D 007
+D 200
+```
+
+La lógica del problema sugiere una estructura que vaya agregando elementos al final de una estructura tipo pila que puede modelarse con un arreglo de cadenas, que en otras palabras es una matriz de 2 dimensiones:
+
+
+| Índice | valor | 
+| :----: | :---- |
+| 0      |   001 |
+| 1      |   007 |
+| 2      |   200 |
+
+
+La matriz contendría la siguiente información si se considera como un arreglo de dos dimensiones:
+
+| Renglón | $col_0$ | $col_1$ | $col_2$ | $col_3$ | $col_4$ | 
+| :----:  | ----:   |   ----: |   ----: |   ----: |   ----: |
+| 0       |  '0'    |    '0'  |    '1'  |    '\0' |    '\0' |
+| 1       |  '0'    |    '0'  |    '7'  |    '\0' |    '\0' |
+| 2       |  '2'    |    '0'  |    '0'  |    '\0' |    '\0' |
+
